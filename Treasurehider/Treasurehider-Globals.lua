@@ -87,18 +87,18 @@ function define_global_sets()
 
     -- Valorous
 
-    gear.Valo_STP_legs = {name="Valor. Hose", augments={'Accuracy+21 Attack+21','"Store TP"+8','Accuracy+15','Attack+11',}}
+    gear.Valo_STP_legs = {name="Valorous Hose", augments={'Accuracy+21 Attack+21','"Store TP"+8','Accuracy+15','Attack+11',}}
 	-- GET STP AUGMENT ON THESE - THIS IS USED FOR LIBERATOR AM3 v
     gear.Valo_STP_feet = { name="Valorous Greaves", augments={'DEX+5','Accuracy+29','Attack+11','"Double Attack"+3%',}}
     
     gear.Valo_DA_body = { name="Valorous Mail", augments={'Accuracy+20 Attack+20','"Dbl.Atk."+4','VIT+4','Attack+6',}}
 
     gear.Valo_TP_body = {name="Valorous Mail", augments={'DEX+5','Accuracy+18 Attack+15','"Dbl.Atk."+5',}}
-    gear.Valo_TP_legs = {name="Valor. Hose", augments={'Accuracy+20','"Dbl.Atk."+5','Attack+13',}}
+    gear.Valo_TP_legs = {name="Valorous Hose", augments={'Accuracy+20','"Dbl.Atk."+5','Attack+13',}}
 
     gear.Valo_WSD_head = {name="Valorous Mask", augments={'Accuracy+18 Attack+18','Weapon skill damage +4%','STR+7','Attack+3',}}
     gear.Valo_WSD_body = {name="Valorous Mail", augments={'Accuracy+22 Attack+22','Weapon skill damage +4%','STR+1','Accuracy+15','Attack+15',}}
-    gear.Valo_WSD_legs = {name="Valor. Hose", augments={'Accuracy+25 Attack+25','Weapon skill damage +4%','STR+12','Attack+6',}}
+    gear.Valo_WSD_legs = {name="Valorous Hose", augments={'Accuracy+25 Attack+25','Weapon skill damage +4%','STR+12','Attack+6',}}
     gear.Valo_WSD_feet = {name="Valorous Greaves", augments={'VIT+5','"Store TP"+4','Weapon skill damage +4%','Accuracy+19 Attack+19','Mag. Acc.+15 "Mag.Atk.Bns."+15',}}
 
     -- Ambuscade Capes

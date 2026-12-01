@@ -191,7 +191,7 @@ function init_gear_sets()
     AF.Body		=	"Runeist coat +3"
     AF.Hands	=	"Runeist mitons +3"
     AF.Legs		=	"Rune. Trousers +3"
-    AF.Feet		=	"Runeist boots +3"
+    AF.Feet		=	"Runeist Bottes +3"
 
     --Futhark
     RELIC.Head		=	"Futhark Bandeau +3"
@@ -420,7 +420,7 @@ function init_gear_sets()
 		head=RELIC.Head,
 		neck="Sanctity Necklace",
 		body=RELIC.Body,
-		ear1="Enchanter Earring +1",
+		ear1="Enchanter's Earring +1",
 		ear2="Dignitary's Earring",
 		hands=RELIC.Hands,
 		ring1="Stikini Ring +1",

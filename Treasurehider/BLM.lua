@@ -155,8 +155,8 @@ function get_sets()
     EMPY.Head		=	"Wicce Petasos"
     EMPY.Body		=	"Wicce Coat"
     EMPY.Hands		=	"Wicce Gloves"
-    EMPY.Legs		=	"Goetia's Chausses +2"
-    EMPY.Feet		=	"Goet. Sabots +2"
+    EMPY.Legs		=	"Wicce Chausses"
+    EMPY.Feet		=	"Wicce Sabots"
 
     -- Capes:
     -- Toutatis's and such
@@ -371,7 +371,7 @@ function get_sets()
         head="Archmage's Petasos +3",
         body="Amalric Doublet +1",
         hands="Archmage's Gloves +3",
-        legs="Archmage's Tonbon +3",
+        legs="Archmage's Tonban +3",
         feet="Spaekona's Sabots +2",
         neck="Incanter's Torque",
         ear1="Barkarole Earring",
@@ -389,7 +389,7 @@ function get_sets()
         head="Spaekona's Petasos +3",
         body="Spaekona's Coat +3",
         hands="Spaekona's Gloves +3",
-        legs="Spaekona's Tonbon +3",
+        legs="Spaekona's Tonban +3",
         feet="Spaekona's Sabots +2",
     })
     sets.midcast.MB.acc = set_combine(sets.midcast.MB.normal, {
@@ -404,7 +404,7 @@ function get_sets()
         head="Spaekona's Petasos +3",
         body="Spaekona's Coat +3",
         hands="Spaekona's Gloves +3",
-        legs="Spaekona's Tonbon +3",
+        legs="Spaekona's Tonban +3",
         feet="Spaekona's Sabots +2",
         neck="Incanter's Torque",
         ear1="Regal Earring",
@@ -434,15 +434,15 @@ function get_sets()
 		sub="Ammurapi Shield",
 		ammo="Pemphredo Tathlum",
         head="Archmage's Petasos +3",
-        body="Spaekona Coat +3",
+        body="Spaekona's Coat +3",
         hands="Archmage's Gloves +3",
-        legs="Spaekona's Tonbon +3",
+        legs="Spaekona's Tonban +3",
         feet="Archmage's Sabots +3",
         neck="Erra Pendant",
         ear1="Hirudinea Earring",
         ear2="Wicce Earring +2",
         ring1="Archon Ring",
-        ring2="Evanescance Ring",
+        ring2="Evanescence Ring",
         waist="Austerity Belt +1",
 		back="Bane Cape",
 	})

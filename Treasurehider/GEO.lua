@@ -401,7 +401,7 @@ function get_sets()
 	
 	-- Fill up with your JSE! 
     sets.precast["Life Cycle"] = {
-    	body = "Geomancy Tunic +3",
+    	body = "Geomancy Tunic +4",
     }
     sets.precast["Bolster"] = {
     	body = "Bagua Tunic +3",
@@ -496,7 +496,7 @@ function get_sets()
 		sub="Enki Strap",
 		ammo="Pemphredo Tathlum",
         head="Geomancy Galero +3",
-        body="Geomancy Tunic +3",
+        body="Geomancy Tunic +4",
         hands="Geomancy Mitaines +3",
         legs="Geomancy Pants +3",
         feet="Geomancy Sandals +3",
@@ -513,7 +513,7 @@ function get_sets()
 		sub="Ammurapi Shield",
 		ammo="Pemphredo Tathlum",
         head="Geomancy Galero +3",
-        body="Geomancy Tunic +3",
+        body="Geomancy Tunic +4",
         hands="Geomancy Mitaines +3",
         legs="Geomancy Pants +3",
         feet="Geomancy Sandals +3",

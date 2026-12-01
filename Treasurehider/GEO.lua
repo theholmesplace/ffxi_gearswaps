@@ -201,7 +201,7 @@ function get_sets()
         range="Dunna",
         head="Azimuth Hood +3",       -- DT-12, Luopan Regen+5
         neck="Loricate Torque +1",    -- DT-6 (was Bagua Charm, which only matters while casting)
-        ear1="Sanare Earring",        -- MDT
+        ear1="Alabaster Earring",     -- DT (replaces Sanare, which is magic DT only)
         ear2="Azimuth Earring +1",    -- DT-5
 		body="Shamash Robe",          -- PDT-10, Refresh+3
         hands="Geomancy Mitaines +3", -- Luopan DT-13, PDT-3

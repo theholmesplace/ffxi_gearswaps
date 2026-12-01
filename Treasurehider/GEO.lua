@@ -219,8 +219,10 @@ function get_sets()
     -- Anything you equip here will overwrite the perpetuation/refresh in that slot.
 	-- No Luopan out
 	-- they end in [idleMode] so it will derive from either the normal or the dt set depending in which mode you are then add the pieces filled in below.
+    -- Idris is your best club: DMG 175, Exudation aftermath (Lv3 occasionally attacks 2-3x), and Luopan DT-25%.
+    -- Swap main to Maxentius by hand if you want Black Halo (it needs Maxentius or Kaja Rod in the main hand).
     sets.me.melee = set_combine(sets.me.idle.normal,{
-		main="Maxentius",
+		main="Idris",
 		sub="Genmei Shield",
 		ammo="Crepuscular Pebble",
         head="Nyame Helm",
@@ -229,29 +231,30 @@ function get_sets()
 		legs="Nyame Flanchard",
         feet="Nyame Sollerets",
         neck="Combatant's Torque",
-        ear1="Dignitary's Earring",
+        ear1="Brutal Earring",        -- Double Attack (you can't dual wield, so multi-attack matters more)
         ear2="Telos Earring",
         ring1={name="Chirich Ring +1", bag="wardrobe3"},
         ring2={name="Chirich Ring +1", bag="wardrobe5"},
-        waist="Olseni Belt",
+        waist="Cornelia's Belt",      -- Haste+10% toward the 25% gear haste cap
     })
 	
     -- Luopan is out
+	-- Same as above, but keeps Geomancy Mitaines so the luopan stays at the -87.5% DT cap.
 	sets.pan.melee = set_combine(sets.pan.idle.normal,{
-		main="Maxentius",
+		main="Idris",
 		sub="Genmei Shield",
 		range="Dunna",
         head="Nyame Helm",
         body="Nyame Mail",
-        hands="Nyame Gauntlets",
+        hands="Geomancy Mitaines +3", -- Luopan DT-13% (Idris -25% + base -50% + this = cap)
 		legs="Nyame Flanchard",
         feet="Nyame Sollerets",
         neck="Combatant's Torque",
-        ear1="Dignitary's Earring",
+        ear1="Brutal Earring",
         ear2="Telos Earring",
         ring1={name="Chirich Ring +1", bag="wardrobe3"},
         ring2={name="Chirich Ring +1", bag="wardrobe5"},
-        waist="Olseni Belt",
+        waist="Cornelia's Belt",
     }) 
     
     -- Weapon Skill sets
@@ -277,43 +280,50 @@ function get_sets()
         hands="Nyame Gauntlets",
         legs="Nyame Flanchard",
         feet="Nyame Sollerets",
-        neck="Caro Necklace",
-        ear1="Moonshade Earring",
-        ear2="Brutal Earring",
+        ammo="Oshasha's Treatise",
+        neck="Republican Platinum Medal", -- STR+10, Attack+30
+        ear1="Moonshade Earring",     -- TP Bonus: Black Halo's fTP rises steeply with TP (3.0 / 7.25 / 9.75)
+        ear2="Regal Earring",         -- MND (Black Halo is 70% MND)
         ring1="Apate Ring",
 		ring2="Epaminondas's Ring",
         waist="Grunfeld Rope",
 		back="Nantosuelta's Cape"
     }
 
+    -- Multi-hit physical club WS: Fotia neck/belt boost every hit; Nyame adds the Accuracy/Attack the Bagua set lacks.
     sets.me["Realmrazer"] = {
-        ammo="Pemphredo Tathlum",
-        head="Bagua Galero +3",
-        body="Bagua Tunic +3",
-        hands="Jhakri Cuffs +2",
-        legs="Bagua Pants +3",
-        feet="Bagua Sandals +3",
+        ammo="Crepuscular Pebble",
+        head="Nyame Helm",
+        body="Nyame Mail",
+        hands="Nyame Gauntlets",
+        legs="Nyame Flanchard",
+        feet="Nyame Sollerets",
         neck="Fotia Gorget",
         ear1="Regal Earring",
-        ear2="Moonshade Earring",     -- (Ishvara Earring not owned)
+        ear2="Telos Earring",         -- Accuracy (Realmrazer's TP raises accuracy, not damage, so no Moonshade)
         ring1="Rufescent Ring",
-        ring2="Epaminondas's Ring",   -- (Karieyh Ring +1 not owned)
+        ring2="Epaminondas's Ring",
         waist="Fotia Belt",
+        back="Nantosuelta's Cape",
     }
 	
+    -- Exudation (BG-Wiki): single-target PHYSICAL club WS, 50% INT / 50% MND, fTP 2.8,
+    -- and TP raises ATTACK (+50% / +262.5% / +375%). So: Attack, WS damage, INT/MND, TP Bonus.
+    -- The old Bagua set had no Attack and no WS damage, which is why it hit soft.
     sets.me["Exudation"] = {
-        ammo="Pemphredo Tathlum",
-        head="Bagua Galero +3",
-        body="Bagua Tunic +3",
-        hands="Jhakri Cuffs +2",
-        legs="Bagua Pants +3",
-        feet="Bagua Sandals +3",
-        neck="Fotia Gorget",
-        ear1="Regal Earring",
-        ear2="Moonshade Earring",     -- (Ishvara Earring not owned)
-        ring1="Rufescent Ring",
-        ring2="Epaminondas's Ring",   -- (Karieyh Ring +1 not owned)
+        ammo="Oshasha's Treatise",
+        head="Nyame Helm",            -- Nyame Path B: Accuracy, Attack and WS damage on every piece
+        body="Nyame Mail",
+        hands="Nyame Gauntlets",
+        legs="Nyame Flanchard",
+        feet="Nyame Sollerets",
+        neck="Republican Platinum Medal", -- Attack+30
+        ear1="Moonshade Earring",     -- TP Bonus +250: more TP = more Attack on Exudation
+        ear2="Regal Earring",         -- INT/MND
+        ring1="Epaminondas's Ring",   -- WS damage
+        ring2="Metamorph Ring +1",
         waist="Fotia Belt",
+        back="Nantosuelta's Cape",
     } 
     -- Feel free to add new weapon skills, make sure you spell it the same as in game.
   

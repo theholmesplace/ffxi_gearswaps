@@ -290,6 +290,24 @@ function get_sets()
 		back="Nantosuelta's Cape"
     }
 
+    -- Judgment (BG-Wiki): single-hit PHYSICAL club WS, 50% STR / 50% MND, fTP 3.5 / 8.75 / 12.0.
+    -- One big hit whose fTP climbs with TP, so: WS damage, TP Bonus, STR/MND and Attack. Works with Idris or Maxentius.
+    sets.me["Judgment"] = {
+        ammo="Oshasha's Treatise",
+        head="Nyame Helm",            -- Nyame: Accuracy, Attack and WS damage on every piece
+        body="Nyame Mail",
+        hands="Nyame Gauntlets",
+        legs="Nyame Flanchard",
+        feet="Nyame Sollerets",
+        neck="Republican Platinum Medal", -- STR+10, Attack+30
+        ear1="Moonshade Earring",     -- TP Bonus +250: pushes fTP toward the 12.0 at 3000 TP
+        ear2="Regal Earring",         -- MND
+        ring1="Epaminondas's Ring",   -- WS damage
+        ring2="Metamorph Ring +1",
+        waist="Grunfeld Rope",
+        back="Nantosuelta's Cape",
+    }
+
     -- Multi-hit physical club WS: Fotia neck/belt boost every hit; Nyame adds the Accuracy/Attack the Bagua set lacks.
     sets.me["Realmrazer"] = {
         ammo="Crepuscular Pebble",

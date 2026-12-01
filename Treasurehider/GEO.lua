@@ -156,8 +156,8 @@ function get_sets()
 	-- sets starting with sets.pan means you DO have a luopan currently out.
 
     -- Your idle set when you DON'T have a luopan out
-    -- DT: Staunch 3 + Hood 12 + Nyame legs 8 + Loricate 6 + Azimuth ear 5 + Murky 10 + Moonlight 6 = DT-50 (cap)
-    -- plus Genmei / Shamash PDT-20 and Etiolation MDT. Refresh: Shamash +3, Bagua Mitaines, Stikini +1.
+    -- Holmes measured DT-57 in game with Nyame legs, so Volte Brais (Refresh) replaces them and lands near the 50 cap.
+    -- Refresh: Shamash +3, Bagua Mitaines, Volte Brais, Stikini +1. Gishdubar: received Refresh lasts longer.
     sets.me.idle.normal = {
         main="Idris",
         sub="Genmei Shield",          -- PDT-10
@@ -165,7 +165,7 @@ function get_sets()
         head="Azimuth Hood +3",       -- DT-12 (slot was empty)
         body="Shamash Robe",          -- PDT-10, Refresh+3
         hands="Bagua Mitaines +4",    -- Refresh (+2 at +3)
-        legs="Nyame Flanchard",       -- DT-8
+        legs="Volte Brais",           -- Refresh (DT was over cap with Nyame)
         feet="Geomancy Sandals +3",   -- Movement speed +18% (slot was empty)
         neck="Loricate Torque +1",    -- DT-6 (Bagua Charm does nothing without a luopan)
         ear1="Etiolation Earring",    -- MDT
@@ -173,7 +173,7 @@ function get_sets()
         ring1="Murky Ring",           -- DT-10
         ring2={name="Stikini Ring +1", bag="wardrobe4"}, -- Refresh+1 (Gelatinous PDT is over cap here)
         back="Moonlight Cape",        -- DT-6
-        waist="Isa Belt",
+        waist="Gishdubar Sash",       -- Refresh received +20s duration (Isa Belt is pet-only, useless with no luopan)
     }
 	
 	-- This or herald gaiters or +1 +2 +3... 

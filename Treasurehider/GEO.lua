@@ -156,8 +156,8 @@ function get_sets()
 	-- sets starting with sets.pan means you DO have a luopan currently out.
 
     -- Your idle set when you DON'T have a luopan out
-    -- Holmes measured DT-57 in game with Nyame legs, so Volte Brais (Refresh) replaces them and lands near the 50 cap.
-    -- Refresh: Shamash +3, Bagua Mitaines, Volte Brais, Stikini +1. Gishdubar: received Refresh lasts longer.
+    -- DT ~57 in game (over the 50 cap); Nyame legs kept for their Defense, Evasion, VIT and Magic Evasion.
+    -- Refresh: Shamash +3, Bagua Mitaines, Stikini +1. Gishdubar: received Refresh lasts longer.
     sets.me.idle.normal = {
         main="Idris",
         sub="Genmei Shield",          -- PDT-10
@@ -165,7 +165,7 @@ function get_sets()
         head="Azimuth Hood +3",       -- DT-12 (slot was empty)
         body="Shamash Robe",          -- PDT-10, Refresh+3
         hands="Bagua Mitaines +4",    -- Refresh (+2 at +3)
-        legs="Volte Brais",           -- Refresh (DT was over cap with Nyame)
+        legs="Nyame Flanchard",       -- DT-8, DEF/Evasion/VIT/Magic Evasion
         feet="Geomancy Sandals +3",   -- Movement speed +18% (slot was empty)
         neck="Loricate Torque +1",    -- DT-6 (Bagua Charm does nothing without a luopan)
         ear1="Etiolation Earring",    -- MDT

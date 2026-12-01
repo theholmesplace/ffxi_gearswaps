@@ -171,7 +171,7 @@ function get_sets()
         ear1="Etiolation Earring",    -- MDT
         ear2="Azimuth Earring +1",    -- DT-5
         ring1="Murky Ring",           -- DT-10
-        ring2={name="Stikini Ring +1", bag="wardrobe4"}, -- Refresh+1 (Gelatinous PDT is over cap here)
+        ring2={name="Stikini Ring +1", bag="wardrobe5"}, -- Refresh+1 (Gelatinous PDT is over cap here)
         back="Moonlight Cape",        -- DT-6
         waist="Gishdubar Sash",       -- Refresh received +20s duration (Isa Belt is pet-only, useless with no luopan)
     }
@@ -205,8 +205,8 @@ function get_sets()
         ear2="Azimuth Earring +1",    -- DT-5
 		body="Shamash Robe",          -- PDT-10, Refresh+3
         hands="Geomancy Mitaines +3", -- Luopan DT-13, PDT-3
-		ring1="Murky Ring",           -- DT-10
-		ring2={name="Stikini Ring +1", bag="wardrobe4"}, -- Refresh+1 (PDT already over cap)
+		ring1={name="Stikini Ring +1", bag="wardrobe4"}, -- Refresh+1 (DT was 59% in game; ~49% without Murky)
+		ring2={name="Stikini Ring +1", bag="wardrobe5"}, -- Refresh+1
         back="Nantosuelta's Cape",    -- Pet Regen
         waist="Isa Belt",
         legs="Nyame Flanchard",       -- DT-8
@@ -481,7 +481,7 @@ function get_sets()
         neck="Bagua Charm +2", --7
         ear1="Etiolation Earring",
         ring1="Murky Ring", -- DT-10
-        ring2={name="Stikini Ring +1", bag="wardrobe4"},
+        ring2={name="Stikini Ring +1", bag="wardrobe5"},
         back="Lifestream Cape", --15
 		-- ~924 combined skill; 900 is the cap, so remaining slots go to DT
     })

@@ -65,7 +65,8 @@ include('Modes.lua')            -- leave this as is
 -- to define sets for idle if you add more modes, name them: sets.me.idle.mymode and add 'mymode' in the group.
 -- to define sets for regen if you add more modes, name them: sets.midcast.regen.mymode and add 'mymode' in the group.
 -- Same idea for nuke modes. 
-idleModes = M('normal', 'dt')
+-- One idle mode: each idle set already caps DT- while keeping refresh / pet stats, so a separate DT mode isn't needed.
+idleModes = M('normal')
 -- To add a new mode to nuking, you need to define both sets: sets.midcast.nuking.mynewmode as well as sets.midcast.MB.mynewmode
 nukeModes = M('normal', 'acc')
 
@@ -155,39 +156,33 @@ function get_sets()
 	-- sets starting with sets.pan means you DO have a luopan currently out.
 
     -- Your idle set when you DON'T have a luopan out
+    -- DT: Staunch 3 + Hood 12 + Nyame legs 8 + Loricate 6 + Azimuth ear 5 + Murky 10 + Moonlight 6 = DT-50 (cap)
+    -- plus Genmei / Shamash PDT-20 and Etiolation MDT. Refresh: Shamash +3, Bagua Mitaines, Stikini +1.
     sets.me.idle.normal = {
         main="Idris",
-        sub="Genmei Shield",
-        ammo="Staunch Tathlum +1",
-        body="Shamash Robe",
-		hands="Bagua Mitaines +4",
-        legs="Volte Brais",
-		neck="Bagua Charm +2",
-		ring1="Murky Ring",
-		ring2="Gelatinous Ring +1",
-        ear1="Etiolation Earring",
-        ear2="Azimuth Earring +1",
-        back="Moonlight Cape",
-        waist="Isa Belt"
+        sub="Genmei Shield",          -- PDT-10
+        ammo="Staunch Tathlum +1",    -- DT-3
+        head="Azimuth Hood +3",       -- DT-12 (slot was empty)
+        body="Shamash Robe",          -- PDT-10, Refresh+3
+        hands="Bagua Mitaines +4",    -- Refresh (+2 at +3)
+        legs="Nyame Flanchard",       -- DT-8
+        feet="Geomancy Sandals +3",   -- Movement speed +18% (slot was empty)
+        neck="Loricate Torque +1",    -- DT-6 (Bagua Charm does nothing without a luopan)
+        ear1="Etiolation Earring",    -- MDT
+        ear2="Azimuth Earring +1",    -- DT-5
+        ring1="Murky Ring",           -- DT-10
+        ring2={name="Stikini Ring +1", bag="wardrobe4"}, -- Refresh+1 (Gelatinous PDT is over cap here)
+        back="Moonlight Cape",        -- DT-6
+        waist="Isa Belt",
     }
 	
 	-- This or herald gaiters or +1 +2 +3... 
 	sets.me.movespeed = {feet="Geomancy Sandals +3"}	
 	
-    -- Your idle MasterDT set (Notice the sets.me, means no Luopan is out)
-    sets.me.idle.dt = set_combine(sets.me.idle.normal,{
-        head="Azimuth Hood +3",
-        body="Shamash Robe",
-		hands="Bagua mitaines +4",
-        legs="Nyame Flanchard",
-        feet="Geomancy Sandals +3",
-        ring1={name="Stikini Ring +1", bag="wardrobe4"},
-        ring2={name="Murky Ring"},
-    })
 
     -- Your MP Recovered Whilst Resting Set
     sets.me.resting = { 
-		main="Chatoyant Staff",
+		-- Chatoyant Staff isn't in your inventory export, so nothing to swap here.
     }
 	
 	sets.me.latent_refresh = {waist="Fucho-no-obi"}
@@ -199,31 +194,24 @@ function get_sets()
       
     -- Luopan's Out --  notice sets.pan 
     -- This is the base for all perpetuation scenarios, as seen below
+    -- Priority: Luopan DT cap (-87.5%, reached by Idris + Geomancy Mitaines), then Luopan regen, then your own DT.
     sets.pan.idle.normal = {
         main="Idris",
-        sub="Genmei Shield",
+        sub="Genmei Shield",          -- PDT-10
         range="Dunna",
-        head="Azimuth Hood +3",
-        neck="Bagua Charm +2",
-        ear1="Sanare Earring",
-        ear2="Azimuth Earring +1",
-		body="Shamash Robe",
-        hands="Geomancy Mitaines +3",
-		ring1="Murky Ring",
-		ring2="Gelatinous Ring +1",
-        back="Nantosuelta's Cape",
+        head="Azimuth Hood +3",       -- DT-12, Luopan Regen+5
+        neck="Loricate Torque +1",    -- DT-6 (was Bagua Charm, which only matters while casting)
+        ear1="Sanare Earring",        -- MDT
+        ear2="Azimuth Earring +1",    -- DT-5
+		body="Shamash Robe",          -- PDT-10, Refresh+3
+        hands="Geomancy Mitaines +3", -- Luopan DT-13, PDT-3
+		ring1="Murky Ring",           -- DT-10
+		ring2={name="Stikini Ring +1", bag="wardrobe4"}, -- Refresh+1 (PDT already over cap)
+        back="Nantosuelta's Cape",    -- Pet Regen
         waist="Isa Belt",
-        legs="Nyame Flanchard",
-        feet="Bagua Sandals +3",
+        legs="Nyame Flanchard",       -- DT-8
+        feet="Bagua Sandals +3",      -- Luopan regen
     }
-	
-	-- This is when you have a Luopan out but want to sacrifice some slot for master DT, put those slots in.
-    sets.pan.idle.dt = set_combine(sets.pan.idle.normal,{
-        head="Nyame helm",
-        body="Nyame Mail",
-        legs="Nyame Flanchard",
-        feet="Nyame Sollerets",
-    })
 
     -- Combat Related Sets
       
@@ -231,8 +219,10 @@ function get_sets()
     -- Anything you equip here will overwrite the perpetuation/refresh in that slot.
 	-- No Luopan out
 	-- they end in [idleMode] so it will derive from either the normal or the dt set depending in which mode you are then add the pieces filled in below.
-    sets.me.melee = set_combine(sets.me.idle[idleMode],{
-		main="Maxentius",
+    -- Idris is your best club: DMG 175, Exudation aftermath (Lv3 occasionally attacks 2-3x), and Luopan DT-25%.
+    -- Swap main to Maxentius by hand if you want Black Halo (it needs Maxentius or Kaja Rod in the main hand).
+    sets.me.melee = set_combine(sets.me.idle.normal,{
+		main="Idris",
 		sub="Genmei Shield",
 		ammo="Crepuscular Pebble",
         head="Nyame Helm",
@@ -241,36 +231,36 @@ function get_sets()
 		legs="Nyame Flanchard",
         feet="Nyame Sollerets",
         neck="Combatant's Torque",
-        ear1="Dignitary's Earring",
+        ear1="Brutal Earring",        -- Double Attack (you can't dual wield, so multi-attack matters more)
         ear2="Telos Earring",
         ring1={name="Chirich Ring +1", bag="wardrobe3"},
         ring2={name="Chirich Ring +1", bag="wardrobe5"},
-        waist="Olseni Belt",
+        waist="Cornelia's Belt",      -- Haste+10% toward the 25% gear haste cap
     })
 	
     -- Luopan is out
-	sets.pan.melee = set_combine(sets.pan.idle[idleMode],{
-		main="Maxentius",
+	-- Same as above, but keeps Geomancy Mitaines so the luopan stays at the -87.5% DT cap.
+	sets.pan.melee = set_combine(sets.pan.idle.normal,{
+		main="Idris",
 		sub="Genmei Shield",
 		range="Dunna",
         head="Nyame Helm",
         body="Nyame Mail",
-        hands="Nyame Gauntlets",
+        hands="Geomancy Mitaines +3", -- Luopan DT-13% (Idris -25% + base -50% + this = cap)
 		legs="Nyame Flanchard",
         feet="Nyame Sollerets",
         neck="Combatant's Torque",
-        ear1="Dignitary's Earring",
+        ear1="Brutal Earring",
         ear2="Telos Earring",
         ring1={name="Chirich Ring +1", bag="wardrobe3"},
         ring2={name="Chirich Ring +1", bag="wardrobe5"},
-        waist="Olseni Belt",
+        waist="Cornelia's Belt",
     }) 
     
     -- Weapon Skill sets
 	-- Example:
+    -- No main/sub in WS sets: changing weapons during a weapon skill wipes your TP.
     sets.me["Flash Nova"] = {
-        main="Bunzi's Rod",
-		sub="Daybreak",
         head="Nyame Helm",
         body="Nyame Mail",
         hands="Nyame Gauntlets",
@@ -278,8 +268,8 @@ function get_sets()
         feet="Nyame Sollerets",
         neck="Baetyl Pendant",
         ear1="Regal Earring",
-        ear2="Malignance Earring",
-        ring1="Karieyh Ring +1",
+        ear2="Moonshade Earring",     -- TP Bonus +250 (Malignance Earring not owned)
+        ring1="Epaminondas's Ring",   -- (Karieyh Ring +1 not owned)
         ring2="Freke Ring",
         waist="Fotia Belt",
     }
@@ -290,43 +280,50 @@ function get_sets()
         hands="Nyame Gauntlets",
         legs="Nyame Flanchard",
         feet="Nyame Sollerets",
-        neck="Caro Necklace",
-        ear1="Moonshade Earring",
-        ear2="Brutal Earring",
+        ammo="Oshasha's Treatise",
+        neck="Republican Platinum Medal", -- STR+10, Attack+30
+        ear1="Moonshade Earring",     -- TP Bonus: Black Halo's fTP rises steeply with TP (3.0 / 7.25 / 9.75)
+        ear2="Regal Earring",         -- MND (Black Halo is 70% MND)
         ring1="Apate Ring",
 		ring2="Epaminondas's Ring",
         waist="Grunfeld Rope",
 		back="Nantosuelta's Cape"
     }
 
+    -- Multi-hit physical club WS: Fotia neck/belt boost every hit; Nyame adds the Accuracy/Attack the Bagua set lacks.
     sets.me["Realmrazer"] = {
-        main="Idris",
-        ammo="Pemphredo Tathlum",
-        head="Bagua Galero +3",
-        body="Bagua Tunic +3",
-        hands="Jhakri Cuffs +2",
-        legs="Bagua Pants +3",
-        feet="Bagua Sandals +3",
+        ammo="Crepuscular Pebble",
+        head="Nyame Helm",
+        body="Nyame Mail",
+        hands="Nyame Gauntlets",
+        legs="Nyame Flanchard",
+        feet="Nyame Sollerets",
         neck="Fotia Gorget",
         ear1="Regal Earring",
-        ear2="Ishvara Earring",
-        ring2="Karieyh Ring +1",
+        ear2="Telos Earring",         -- Accuracy (Realmrazer's TP raises accuracy, not damage, so no Moonshade)
+        ring1="Rufescent Ring",
+        ring2="Epaminondas's Ring",
         waist="Fotia Belt",
+        back="Nantosuelta's Cape",
     }
 	
+    -- Exudation (BG-Wiki): single-target PHYSICAL club WS, 50% INT / 50% MND, fTP 2.8,
+    -- and TP raises ATTACK (+50% / +262.5% / +375%). So: Attack, WS damage, INT/MND, TP Bonus.
+    -- The old Bagua set had no Attack and no WS damage, which is why it hit soft.
     sets.me["Exudation"] = {
-        main="Idris",
-        ammo="Pemphredo Tathlum",
-        head="Bagua Galero +3",
-        body="Bagua Tunic +3",
-        hands="Jhakri Cuffs +2",
-        legs="Bagua Pants +3",
-        feet="Bagua Sandals +3",
-        neck="Fotia Gorget",
-        ear1="Regal Earring",
-        ear2="Ishvara Earring",
-        ring2="Karieyh Ring +1",
+        ammo="Oshasha's Treatise",
+        head="Nyame Helm",            -- Nyame Path B: Accuracy, Attack and WS damage on every piece
+        body="Nyame Mail",
+        hands="Nyame Gauntlets",
+        legs="Nyame Flanchard",
+        feet="Nyame Sollerets",
+        neck="Republican Platinum Medal", -- Attack+30
+        ear1="Moonshade Earring",     -- TP Bonus +250: more TP = more Attack on Exudation
+        ear2="Regal Earring",         -- INT/MND
+        ring1="Epaminondas's Ring",   -- WS damage
+        ring2="Metamorph Ring +1",
         waist="Fotia Belt",
+        back="Nantosuelta's Cape",
     } 
     -- Feel free to add new weapon skills, make sure you spell it the same as in game.
   
@@ -349,13 +346,13 @@ function get_sets()
 		main="Malevolence", --5
         range="Dunna", --3
         head="Amalric Coif +1", --11
-        body="Jhakri Robe +2", --2
-        hands="Jhakri Cuffs +2", --2
+        body="Dalmatica", --5 (augment)
+        hands="Jhakri Cuffs +2",
         legs="Geomancy Pants +3", --15
         feet="Jhakri Pigaches +2", --1
         neck="Incanter's Torque",
         ear1="Etiolation Earring", --1
-		ear2="Azimuth Earring +1", --0
+		ear2="Enchanter's Earring +1", --2 (Azimuth Earring has no Fast Cast)
         ring1="Kishar Ring", --4
 		ring2="Prolix Ring", --2
         back="Lifestream Cape", --7
@@ -376,8 +373,8 @@ function get_sets()
       
     -- Curing Precast, Cure Spell Casting time -
     sets.precast.cure = set_combine(sets.precast.casting,{
-		main="Gada",
-		sub="Sors Shield",
+		main="Serenity", -- "Cure" spellcasting time -10% (Gada is -4%)
+		sub="Enki Strap",
 		ammo="Esper Stone +1",
         head="Amalric Coif +1",
         body="Jhakri Robe +2",
@@ -453,20 +450,25 @@ function get_sets()
     sets.midcast.geo = set_combine(sets.midcast.casting,{
 		--447geo + 412hand = 839 Base
 		main="Idris", --10
+		sub="Genmei Shield", -- PDT-10 (Ammurapi only helps nukes)
         range="Dunna", --5
         head="Azimuth Hood +3", --20
         body="Bagua Tunic +3", --16
         hands="Geomancy Mitaines +3", --19
-        feet="Medium's Sabots", --handbell 5
+        legs="Geomancy Pants +3", -- SIRD 24%
+        feet="Nyame Sollerets", -- DT-7 (you're over 900 without Medium's Sabots)
         neck="Bagua Charm +2", --7
+        ear1="Etiolation Earring",
+        ring1="Murky Ring", -- DT-10
+        ring2={name="Stikini Ring +1", bag="wardrobe4"},
         back="Lifestream Cape", --15
-		--929
+		-- ~924 combined skill; 900 is the cap, so remaining slots go to DT
     })
 	-- For Indi Spells
     sets.midcast.indi = set_combine(sets.midcast.geo,{
-		legs="Bagua Pants +3",
-		feet="Azimuth Gaiters +1",
-        back="Nantosuelta's Cape", --20
+		legs="Bagua Pants +3",  -- Indicolure duration +21
+		-- feet="Azimuth Gaiters +1", -- Indi duration; not in your export (check slips) so feet stay Nyame
+        back="Lifestream Cape", -- Geomancy skill + Indi duration (Nantosuelta's pet-regen cape adds nothing to an Indi)
     })
 
 	sets.midcast.Obi = {
@@ -475,19 +477,28 @@ function get_sets()
 	
 	-- Nuking
     sets.midcast.nuking.normal = set_combine(sets.midcast.casting,{
-		main="Bunzi's Rod"
+		main="Idris", -- Bunzi's Rod isn't owned, so the precast weapon was staying on
+		sub="Ammurapi Shield",
+		head="Azimuth Hood +3", -- MAB+51, Magic Damage+31, M.Acc+61 (vs Bagua Galero MAB+49)
+		legs="Bagua Pants +3",  -- MAB+51, INT+47 (Geomancy Pants have no MAB)
+		neck="Sibyl Scarf",
+		waist="Orpheus's Sash",
     })
 	sets.midcast.MB.normal = set_combine(sets.midcast.nuking.normal, {
 		head="Ea Hat +1",
 		body="Ea Houppe. +1",
+		hands="Bagua Mitaines +4", -- Magic Burst damage +12 (at +3), MAB+50
 		legs="Ea Slops +1",
-		ring1="Mujin Band"
+		-- Mujin Band isn't owned; ring stays Locus Ring
 	})
     sets.midcast.nuking.acc = set_combine(sets.midcast.nuking.normal,{
-
+		ammo="Pemphredo Tathlum",
+		ear2="Azimuth Earring +1",
+		ring2={name="Stikini Ring +1", bag="wardrobe5"},
     })
     sets.midcast.MB.acc = set_combine(sets.midcast.MB.normal, {
-
+		ammo="Pemphredo Tathlum",
+		ear2="Azimuth Earring +1",
     })
 
 	-- Enfeebling
@@ -543,9 +554,9 @@ function get_sets()
 	sets.midcast["Drain"] = set_combine(sets.midcast.IntEnfeebling, {
 		main="Rubicundity",
 		sub="Ammurapi Shield",
-		Ranged="Dunna",
-        head="Bagua Galero +3",
-        body="Jhakri Robe +2",
+		range="Dunna",
+        head="Bagua Galero +3", -- Drain/Aspir potency +35
+        body="Geomancy Tunic +4", -- Dark Magic skill +22
         hands="Jhakri Cuffs +2",
         legs="Geomancy Pants +3",
         feet="Jhakri Pigaches +2",

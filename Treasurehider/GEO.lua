@@ -252,8 +252,9 @@ function get_sets()
         neck="Combatant's Torque",
         ear1="Brutal Earring",
         ear2="Telos Earring",
-        ring1={name="Chirich Ring +1", bag="wardrobe3"},
-        ring2={name="Chirich Ring +1", bag="wardrobe5"},
+        -- DT: Nyame head/body/legs/feet ~31 + Murky 10 + Defending 10 = ~DT-51 (cap 50); Genmei/Mitaines add PDT.
+        ring1="Murky Ring",           -- DT-10
+        ring2="Defending Ring",       -- DT-10
         waist="Cornelia's Belt",
     }) 
     

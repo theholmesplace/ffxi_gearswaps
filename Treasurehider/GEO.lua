@@ -250,11 +250,11 @@ function get_sets()
 		legs="Nyame Flanchard",
         feet="Nyame Sollerets",
         neck="Combatant's Torque",
-        ear1="Brutal Earring",
+        ear1="Azimuth Earring +1",    -- DT-5
         ear2="Telos Earring",
-        -- DT: Nyame head/body/legs/feet ~31 + Murky 10 + Defending 10 = ~DT-51 (cap 50); Genmei/Mitaines add PDT.
+        -- DT: Nyame head/body/legs/feet ~31 + Murky 10 + Azimuth ear 5 = ~DT-46; Genmei/Mitaines push PDT past the cap.
         ring1="Murky Ring",           -- DT-10
-        ring2="Defending Ring",       -- DT-10
+        ring2={name="Chirich Ring +1", bag="wardrobe5"}, -- Store TP / Accuracy
         waist="Cornelia's Belt",
     }) 
     

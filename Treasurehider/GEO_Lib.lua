@@ -483,10 +483,20 @@ function precast(spell)
     if sets.precast[spell.name] then
         equip(sets.precast[spell.name])
     end
+
+    -- Weapon skills: equip the WS set here. GearSwap runs precast and midcast back to back for
+    -- instant actions, so the midcast casting set (Wizard's Rod etc.) must not touch weapon skills.
+    if spell.type == 'WeaponSkill' and sets.me[spell.name] then
+        equip(sets.me[spell.name])
+    end
      
 end
  
 function midcast(spell)
+    -- Weapon skills and job abilities are handled in precast; don't layer casting gear over them.
+    if spell.action_type ~= 'Magic' then
+        return
+    end
     -- Get the spell mapping, since we'll be passing it to various functions and checks.
     local spellMap = get_spell_map(spell)    
     -- No need to annotate all this, it's fairly logical. Just equips the relevant sets for the relevant magic

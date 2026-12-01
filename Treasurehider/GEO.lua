@@ -161,7 +161,7 @@ function get_sets()
     sets.me.idle.normal = {
         main="Idris",
         sub="Genmei Shield",          -- PDT-10
-        ammo="Staunch Tathlum +1",    -- DT-3
+        range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Azimuth Hood +3",       -- DT-12 (slot was empty)
         body="Shamash Robe",          -- PDT-10, Refresh+3
         hands="Bagua Mitaines +4",    -- Refresh (+2 at +3)
@@ -224,7 +224,7 @@ function get_sets()
     sets.me.melee = set_combine(sets.me.idle.normal,{
 		main="Idris",
 		sub="Genmei Shield",
-		ammo="Crepuscular Pebble",
+		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Nyame Helm",
         body="Nyame Mail",
         hands="Nyame Gauntlets",
@@ -281,7 +281,7 @@ function get_sets()
         hands="Nyame Gauntlets",
         legs="Nyame Flanchard",
         feet="Nyame Sollerets",
-        ammo="Oshasha's Treatise",
+        range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         neck="Republican Platinum Medal", -- STR+10, Attack+30
         ear1="Moonshade Earring",     -- TP Bonus: Black Halo's fTP rises steeply with TP (3.0 / 7.25 / 9.75)
         ear2="Regal Earring",         -- MND (Black Halo is 70% MND)
@@ -294,7 +294,7 @@ function get_sets()
     -- Judgment (BG-Wiki): single-hit PHYSICAL club WS, 50% STR / 50% MND, fTP 3.5 / 8.75 / 12.0.
     -- One big hit whose fTP climbs with TP, so: WS damage, TP Bonus, STR/MND and Attack. Works with Idris or Maxentius.
     sets.me["Judgment"] = {
-        ammo="Oshasha's Treatise",
+        range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Nyame Helm",            -- Nyame: Accuracy, Attack and WS damage on every piece
         body="Nyame Mail",
         hands="Nyame Gauntlets",
@@ -311,7 +311,7 @@ function get_sets()
 
     -- Multi-hit physical club WS: Fotia neck/belt boost every hit; Nyame adds the Accuracy/Attack the Bagua set lacks.
     sets.me["Realmrazer"] = {
-        ammo="Crepuscular Pebble",
+        range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Nyame Helm",
         body="Nyame Mail",
         hands="Nyame Gauntlets",
@@ -330,7 +330,7 @@ function get_sets()
     -- and TP raises ATTACK (+50% / +262.5% / +375%). So: Attack, WS damage, INT/MND, TP Bonus.
     -- The old Bagua set had no Attack and no WS damage, which is why it hit soft.
     sets.me["Exudation"] = {
-        ammo="Oshasha's Treatise",
+        range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Nyame Helm",            -- Nyame Path B: Accuracy, Attack and WS damage on every piece
         body="Nyame Mail",
         hands="Nyame Gauntlets",
@@ -359,6 +359,8 @@ function get_sets()
     -- Precast
     ----------
       
+    -- NOTE: Dunna stays in the range slot in EVERY set and no set lists an ammo. Equipping an ammo
+    -- removes the bell, which drops your Handbell skill (weaker Geo/Indi) and makes you blink.
     -- Generic Casting Set that all others take off of. Here you should add all your fast cast  
     sets.precast.casting = {
     --  /RDM --15
@@ -394,7 +396,7 @@ function get_sets()
     sets.precast.cure = set_combine(sets.precast.casting,{
 		main="Serenity", -- "Cure" spellcasting time -10% (Gada is -4%)
 		sub="Enki Strap",
-		ammo="Esper Stone +1",
+		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Amalric Coif +1",
         body="Jhakri Robe +2",
         hands="Jhakri Cuffs +2",
@@ -450,7 +452,7 @@ function get_sets()
 		main="Wizard's rod",
 		sub="Ammurapi Shield",
 		--ammo="Pemphredo Tathlum",
-		ammo="Ghastly Tathlum +1",
+		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Bagua Galero +3",
         body="Amalric Doublet +1",
         hands="Amalric Gages +1",
@@ -511,12 +513,12 @@ function get_sets()
 		-- Mujin Band isn't owned; ring stays Locus Ring
 	})
     sets.midcast.nuking.acc = set_combine(sets.midcast.nuking.normal,{
-		ammo="Pemphredo Tathlum",
+		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
 		ear2="Azimuth Earring +1",
 		ring2={name="Stikini Ring +1", bag="wardrobe5"},
     })
     sets.midcast.MB.acc = set_combine(sets.midcast.MB.normal, {
-		ammo="Pemphredo Tathlum",
+		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
 		ear2="Azimuth Earring +1",
     })
 
@@ -524,7 +526,7 @@ function get_sets()
 	sets.midcast.IntEnfeebling = set_combine(sets.midcast.casting,{
 		main="Contemplator +1",
 		sub="Enki Strap",
-		ammo="Pemphredo Tathlum",
+		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Geomancy Galero +3",
         body="Geomancy Tunic +4",
         hands="Geomancy Mitaines +3",
@@ -541,7 +543,7 @@ function get_sets()
 	sets.midcast.MndEnfeebling = set_combine(sets.midcast.casting,{
 		main="Idris",
 		sub="Ammurapi Shield",
-		ammo="Pemphredo Tathlum",
+		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Geomancy Galero +3",
         body="Geomancy Tunic +4",
         hands="Geomancy Mitaines +3",

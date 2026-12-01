@@ -253,7 +253,7 @@ function init_gear_sets()
 
     sets.precast.JA['Steal'] = { -- 30 steal total
         ammo="Barathrum", -- 3 steal
-        head="Rogue's. Bonnet", -- 1 steal
+        head="Rogue's Bonnet", -- 1 steal
         hands="Thief's Kote", -- 3 steal
 		legs="Assassin's Culottes", -- 5 steal
         feet=AF.Feet, -- 15 steal

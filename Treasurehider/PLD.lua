@@ -94,7 +94,7 @@ function init_gear_sets()
 		hands="Souv. Handsch. +1",
 		ring1="Petrov Ring",
 		ring2="Eihwaz Ring",
-        back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Emnity+10','Occ. inc. resist. to stat. ailments+10'}},
+        back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Occ. inc. resist. to stat. ailments+10',}},
 		waist="Creed Baudrier",
 		legs="Souv. Diechlings +1",
 		feet="Souveran Schuhs +1"
@@ -131,8 +131,8 @@ function init_gear_sets()
 	    hands={ name="Leyline Gloves", augments={'Accuracy+14','Mag. Acc.+13','"Mag.Atk.Bns."+13','"Fast Cast"+2',}},
 	    right_ring="Kishar Ring",
 		right_ear="Etiolation earring",
-		Feet={ name="Odyssean Greaves", augments={'MND+1','Accuracy+12 Attack+12','Spell interruption rate down 11%',}},
-	    back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','DEX+10','"Fast Cast"+10','Spell interruption rate down 10%',}},
+		Feet={ name="Odyssean Greaves", augments={'MND+1','Spell interruption rate down -11%','Accuracy+12 Attack+12',}},
+	    back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','DEX+10','"Fast Cast"+10','Spell interruption rate down-10%',}},
 	}
 	
     --sets.precast.FC['Enhancing Magic'] = set_combine(sets.precast.FC, {waist="Siegel Sash"})
@@ -150,7 +150,7 @@ function init_gear_sets()
 	    waist="Fotia Belt",
 	    left_ear="Thrud Earring",
 	    right_ear="Lugra Earring +1",
-	    left_ring="Karieyh's Ring +1",
+	    left_ring="Karieyh Ring +1",
 	    right_ring="Apate Ring",
 	    back={ name="Rudianos's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+10','Weapon skill damage +10%',}},
 		}
@@ -172,7 +172,7 @@ function init_gear_sets()
 	    waist="Sailfi Belt +1",
 	    left_ear="Thrud Earring",
 	    right_ear="Lugra Earring +1",
-	    left_ring="Karieyh's Ring +1",
+	    left_ring="Karieyh Ring +1",
 	    right_ring="Apate Ring",
 	    back={ name="Rudianos's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+10','Weapon skill damage +10%',}},
 		}
@@ -206,7 +206,7 @@ function init_gear_sets()
 	    waist="Metalsinger Belt",
 	    right_ear="Thrud Earring",
 	    left_ear={ name="Moonshade Earring", augments={'Attack+4','TP Bonus +250',}},
-	    right_ring="Karieyh's Ring +1",
+	    right_ring="Karieyh Ring +1",
 	    left_ring="Regal Ring",
 	    back={ name="Rudianos's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+10','Weapon skill damage +10%',}},
 	}
@@ -265,7 +265,7 @@ function init_gear_sets()
 	    left_ear="Hecate's Earring",
 	    right_ear="Strophadic Earring",
 	    left_ring="Sattva Ring",
-	    right_ring="Karieyh's Ring +1",
+	    right_ring="Karieyh Ring +1",
 	    back={ name="Rudianos's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+10','Weapon skill damage +10%',}},
 		}
 	
@@ -288,12 +288,12 @@ function init_gear_sets()
 	    body="Rev. Surcoat +3",
 	    hands="Leyline Gloves",
 	    legs={ name="Founder's Hose", augments={'MND+10','Attack+15','Mag. Acc.+15','Breath dmg. taken -5%',}}, --s30
-	    feet={ name="Odyssean Greaves", augments={'MND+1','Accuracy+12','Attack+12','Spell interruption rate down 11%',}}, --s20
+	    feet={ name="Odyssean Greaves", augments={'MND+1','Spell interruption rate down -11%','Accuracy+12 Attack+12',}}, --s20
 	    neck={ name="Unmoving Collar +1", augments={'Path: A',}},
 	    waist="Audumbla Sash", --s10
 	    left_ring="Moonlight Ring",
 	    right_ring="Kishar Ring",
-	    back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','DEX+10','"Fast Cast"+10','Spell interruption rate down 10%',}},
+	    back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','DEX+10','"Fast Cast"+10','Spell interruption rate down-10%',}},
 		}
      
 	sets.midcast.Crusade = sets.midcast.FastRecast
@@ -303,16 +303,16 @@ function init_gear_sets()
 		ammo="Sapience Orb",
 	    head="Loess Barbuta +1",
 	    body="Rev. Surcoat +3",
-	    hands={ name="Souv. Handschuhs +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
+	    hands={ name="Souveran Handschuhs +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
 	    legs={ name="Souv. Diechlings +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
-	    feet={ name="Souv. Schuhs +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
+	    feet={ name="Souveran Schuhs +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
 	    neck="Moonlight Necklace",
 	    waist="Creed Baudrier",
 	    ear1="Cryptic Earring",
         ear2="Trux Earring",
 	    right_ring="Eihwaz Ring",
 	    left_ring="Petrov Ring",
-	    back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Occ. inc. resist. to stat. ailments +10',}}
+	    back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Occ. inc. resist. to stat. ailments+10',}}
 		}
 		
     sets.midcast.Flash = set_combine(sets.midcast.Enmity, {legs="Souv. Diechlings +1"})
@@ -341,9 +341,9 @@ function init_gear_sets()
 		sub="Priwen",
 	    ammo="Staunch Tathlum +1",
 	    head={ name="Souv. Schaller +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
-	    body={ name="Odyssean Chestplate", augments={'Accuracy+9','Attack+9','Mag. Acc.+5','"Mag. Atk. Bns."+5','"Counter"+3','"Phalanx" received +3','Pet: INT+7',}},
+	    body={ name="Odyssean Chestplate", augments={'"Counter"+3','Pet: INT+7','Phalanx +3','Accuracy+9 Attack+9','Mag. Acc.+5 "Mag.Atk.Bns."+5',}},
 	    hands={ name="Souv. Handsch. +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
-	    legs={ name="Odyssean Cuisses", augments={'Critical hit damage +3%','"Phalanx" received +4','Pet: DEX+7',}},
+	    legs={ name="Odyssean Cuisses", augments={'Pet: DEX+7','Crit. hit damage +3%','Phalanx +4',}},
 	    feet={ name="Souveran Schuhs +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
 	    neck="Incanter's Torque",
 	    waist="Audumbla Sash",
@@ -351,7 +351,7 @@ function init_gear_sets()
 	    right_ear="Knightly Earring",
 	    left_ring="Stikini Ring +1",
 	    right_ring="Stikini Ring +1",
-	    back={ name="Weard Mantle", augments={'VIT+3','Emnity+5','"Phalanx" received +4',}},
+	    back={ name="Weard Mantle", augments={'VIT+3','Enmity+5','Phalanx +4',}},
 		}
 	
 	sets.midcast['Enlight II'] = {
@@ -364,7 +364,7 @@ function init_gear_sets()
 	    right_ear="Beatific Earring",
 	    left_ring="Stikini Ring +1",
 	    right_ring="Stikini Ring +1",
-	    back="Altrustic cape"
+	    back="Altruistic Cape"
 		}
 		
 	sets.midcast['Enlight'] = {
@@ -377,7 +377,7 @@ function init_gear_sets()
 	    right_ear="Beatific Earring",
 	    left_ring="Stikini Ring +1",
 	    right_ring="Stikini Ring +1",
-	    back="Altrustic cape"
+	    back="Altruistic Cape"
 		}	
 	
 	sets.midcast['Reprisal'] = {
@@ -463,12 +463,12 @@ function init_gear_sets()
 	    right_ear="Tuisto Earring",
 	    left_ring="Moonlight Ring",
 	    right_ring="Murky Ring",
-	    back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Emnity+10','Occ. inc. resist. to stat. ailments+10',}},}
+	    back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Occ. inc. resist. to stat. ailments+10',}},}
     
     sets.idle.Weak = {ammo="Staunch Tathlum +1",
         head="Reverence Coronet +2",neck="Unmoving Collar +1",ear1="Creed Earring",ear2="Bloodgem Earring",
         body="Sacro Breastplate",hands="Reverence Gauntlets +1",ring1="Sheltered Ring",ring2="Meridian Ring",
-        back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Emnity+10','Occ. inc. resist. to stat. ailments+10',}},
+        back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Occ. inc. resist. to stat. ailments+10',}},
 		waist="Flume Belt +1",legs="Carmine Cuisses +1",feet="Reverence Leggings +1"}
     
     sets.idle.Weak.Reraise = set_combine(sets.idle.Weak, sets.Reraise)
@@ -506,7 +506,7 @@ function init_gear_sets()
 		hands="Souv. Handsch. +1",
 		ring1="Eihwaz Ring",
 		ring2="Murky Ring",
-        back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Emnity+10','Occ. inc. resist. to stat. ailments+10',}},
+        back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Occ. inc. resist. to stat. ailments+10',}},
 		waist="Gold Moogle Belt",
 		legs="Souveran Diechlings +1",
 		feet="Souveran Schuhs +1"
@@ -534,13 +534,13 @@ function init_gear_sets()
 		ear1="Odnowa Earring +1",
 		ear2="Odnowa Earring",
         body="Twilight Mail",
-		hands="Souv. Handschuhs +1",
+		hands="Souveran Handschuhs +1",
 		ring1="Moonlight Ring",
 		ring2="Murky Ring",
-        back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Emnity+10','Occ. inc. resist. to stat. ailments+10',}},
+        back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Occ. inc. resist. to stat. ailments+10',}},
 		waist="Flume Belt +1",
 		legs="Souv. Diechlings +1",
-		feet="Souv. Schuhs +1"
+		feet="Souveran Schuhs +1"
 	}
     sets.defense.Charm = {
 		ammo="Staunch Tathlum +1",
@@ -574,7 +574,7 @@ function init_gear_sets()
 	    right_ear="Tuisto Earring",
 	    left_ring="Moonlight Ring",
 	    right_ring="Gelatinous Ring +1",
-	    back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Emnity+10','Occ. inc. resist. to stat. ailments+10',}},
+	    back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Occ. inc. resist. to stat. ailments+10',}},
 	}
 	
     --------------------------------------
@@ -596,7 +596,7 @@ function init_gear_sets()
 	    right_ear="Tuisto Earring",
 	    left_ring="Moonlight Ring",
 	    right_ring="Gelatinous Ring +1",
-	    back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Emnity+10','Occ. inc. resist. to stat. ailments+10',}},
+	    back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Occ. inc. resist. to stat. ailments+10',}},
 	}
 
 		
@@ -605,7 +605,7 @@ function init_gear_sets()
 	    head="Hjarrandi Helm",
 	    body="Valorous Mail",
 	    hands="Sulev. Gauntlets +2",
-	    legs={ name="Odyssean Cuisses", augments={'Accuracy+20','Attack+13','"Double Attack"+4%'}},
+	    legs={ name="Odyssean Cuisses", augments={'Accuracy+20','"Dbl.Atk."+4','Attack+13',}},
 	    feet="Flam. Gambieras +2",
 	    neck="Combatant's Torque",
 	    waist={ name="Sailfi Belt +1", augments={'Path: A',}},

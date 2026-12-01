@@ -160,7 +160,7 @@ function get_sets()
         sub="Genmei Shield",
         ammo="Staunch Tathlum +1",
         body="Shamash Robe",
-		hands="Bugua Mitaines +4",
+		hands="Bagua Mitaines +4",
         legs="Volte Brais",
 		neck="Bagua Charm +2",
 		ring1="Murky Ring",
@@ -234,7 +234,7 @@ function get_sets()
     sets.me.melee = set_combine(sets.me.idle[idleMode],{
 		main="Maxentius",
 		sub="Genmei Shield",
-		ammo="Crepuscular",
+		ammo="Crepuscular Pebble",
         head="Nyame Helm",
         body="Nyame Mail",
         hands="Nyame Gauntlets",
@@ -351,7 +351,7 @@ function get_sets()
         head="Amalric Coif +1", --11
         body="Jhakri Robe +2", --2
         hands="Jhakri Cuffs +2", --2
-        legs="Geo. Pants +3", --15
+        legs="Geomancy Pants +3", --15
         feet="Jhakri Pigaches +2", --1
         neck="Incanter's Torque",
         ear1="Etiolation Earring", --1

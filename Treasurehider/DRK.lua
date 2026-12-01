@@ -174,7 +174,7 @@ function init_gear_sets()
 
 	-- Fill this with your own JSE. 
     --Ignominy
-    AF.Head		=	"Ignominy Burgonet +3"
+    AF.Head		=	"Ignominy Burgeonet +3"
     AF.Body		=	"Ignominy Cuirass +4"
     AF.Hands	=	"Chaos Gauntlets +1"
     AF.Legs		=	"Ignominy Flanchard +4"
@@ -191,7 +191,7 @@ function init_gear_sets()
     EMPY.Head		=	"Heathen's Burgeonet +3"
     EMPY.Body		=	"Heathen's Cuirass +3"
     EMPY.Hands		=	"Heathen's Gauntlets +3"
-    EMPY.Legs		=	"Heathen's Flanchard +3"
+    EMPY.Legs		=	"Heathen's Flanchards +3"
     EMPY.Feet		=	"Heathen's Sollerets +3"
 	EMPY.Ear2		=	"Heathen's Earring +1"
 
@@ -252,7 +252,7 @@ function init_gear_sets()
     -- Fast cast sets for spells
     sets.precast.FC = {
         ammo="Sapience Orb",
-        head="Sapkata's Helm",
+        head="Sakpata's Helm",
         body=RELIC.Body,
         ear1="Loquacious Earring", -- don't have
         ear2="Malignance Earring", -- don't have
@@ -520,7 +520,7 @@ function init_gear_sets()
 		head="Nyame Helm",
 		body="Nyame Mail",
 		hands="Nyame Gauntlets",
-		legs="Nyame Cuisses"
+		legs="Nyame Flanchard"
     })
 
     --* CLUB *--
@@ -554,7 +554,7 @@ function init_gear_sets()
 
     -- Defense sets
     sets.defense.PDT = {
-        ammo="Seehing Bomblet +1",
+        ammo="Seething Bomblet +1",
         neck="Abyssal Bead Necklace +2",
         head="Sakpata's Helm", -- no haste
         body="Sakpata's Plate", -- 3% haste

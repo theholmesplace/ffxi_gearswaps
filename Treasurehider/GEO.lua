@@ -285,8 +285,8 @@ function get_sets()
         neck="Republican Platinum Medal", -- STR+10, Attack+30
         ear1="Moonshade Earring",     -- TP Bonus: Black Halo's fTP rises steeply with TP (3.0 / 7.25 / 9.75)
         ear2="Regal Earring",         -- MND (Black Halo is 70% MND)
-        ring1="Apate Ring",
-		ring2="Epaminondas's Ring",
+        ring1="Epaminondas's Ring",   -- WS damage (same slot as Exudation/Judgment)
+        ring2="Metamorph Ring +1",    -- MND (Black Halo is 70% MND)
         waist="Grunfeld Rope",
 		back="Nantosuelta's Cape"
     }

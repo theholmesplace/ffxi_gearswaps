@@ -250,8 +250,8 @@ function get_sets()
 		legs="Nyame Flanchard",
         feet="Nyame Sollerets",
         neck="Combatant's Torque",
-        ear1="Azimuth Earring +1",    -- DT-5
-        ear2="Telos Earring",
+        ear1="Telos Earring",
+        ear2="Azimuth Earring +1",    -- DT-5. Keep in ear2 like the idle set: GearSwap can't move an earring between slots in one swap.
         -- DT: Nyame head/body/legs/feet ~31 + Murky 10 + Azimuth ear 5 = ~DT-46; Genmei/Mitaines push PDT past the cap.
         ring1="Murky Ring",           -- DT-10
         ring2={name="Chirich Ring +1", bag="wardrobe5"}, -- Store TP / Accuracy

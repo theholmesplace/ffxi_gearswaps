@@ -44,6 +44,7 @@
 --              [ CTRL+Numpad4 ]    Evisceration
 --              [ CTRL+Numpad5 ]    Rudra's Storm
 --              [ CTRL+Numpad6 ]    Pyrrhic Kleos
+--              [ CTRL+Numpad8 ]    Ruthless Stroke
 --              [ CTRL+Numpad1 ]    Aeolian Edge
 --
 --
@@ -119,7 +120,7 @@ end
 function user_setup()
     state.OffenseMode:options('Normal', 'LowAcc', 'MidAcc', 'HighAcc', 'STP')
     state.HybridMode:options('Normal', 'DT')
-    state.WeaponskillMode:options('Normal', 'Acc')
+    state.WeaponskillMode:options('Normal', 'PDL', 'Acc') -- PDL = high-buff party (BRD+COR, Sortie). Cycle with WIN+F9
     state.IdleMode:options('Normal', 'DT')
 
     -- Additional local binds
@@ -160,6 +161,7 @@ function user_setup()
     send_command('bind ^numpad4 input /ws "Evisceration" <t>')
     send_command('bind ^numpad5 input /ws "Rudra\'s Storm" <t>')
     send_command('bind ^numpad6 input /ws "Pyrrhic Kleos" <t>')
+    send_command('bind ^numpad8 input /ws "Ruthless Stroke" <t>')
     send_command('bind ^numpad1 input /ws "Aeolian Edge" <t>')
 
     send_command('bind %numpad0 gs c step t')
@@ -203,6 +205,7 @@ function user_unload()
     send_command('unbind ^numpad4')
     send_command('unbind ^numpad5')
     send_command('unbind ^numpad6')
+    send_command('unbind ^numpad8')
     send_command('unbind ^numpad1')
     send_command('unbind numpad0')
     send_command('unbind ^numpad0')
@@ -260,11 +263,12 @@ function init_gear_sets()
     -- Capes:
     -- Senuna's And such, add your own.
 	DNCCape = {}
-	DNCCape.TP = {name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','"Store TP"+10','Phys. dmg. taken-10%',}} --**
+	-- TP cape: the owned Double Attack one. The old Store TP spec matched no cape you own, so GearSwap never equipped it.
+	DNCCape.TP = {name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','"Dbl.Atk."+10','Phys. dmg. taken-10%',}}
 	DNCCape.WTZ = {name="Senuna's Mantle", augments={'CHR+20','Eva.+20 /Mag. Eva.+20','CHR+10','Enmity +10',}} --*
 	DNCCape.WS1 = {name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','Weapon skill damage +10%',}} --*
-	DNCCape.WS2 = {name="Senuna's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+10','"Dbl.Atk."+10',}} --NEED*
-	DNCCape.WS3 = {name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','Crit.hit rate+10',}} --NEED*
+	DNCCape.WS2 = {name="Senuna's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+10','"Dbl.Atk."+10',}} --NOT OWNED (unused)
+	DNCCape.WS3 = {name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','Crit.hit rate+10',}} --NOT OWNED (unused)
 
 
 	--TH on first hit
@@ -404,7 +408,7 @@ function init_gear_sets()
         hands=AF.Hands,
         ring1="Regal Ring",
         ring2="Epaminondas's Ring",
-        legs=RELIC.Legs, -- swap to Nyame Hands once WS 10%
+        legs="Nyame Flanchard",    -- matches Kaius's current dnc.lua (was Horos Tights +3)
         feet="Nyame Sollerets",
         back=DNCCape.WS1,
         waist="Kentarch Belt +1",
@@ -413,23 +417,39 @@ function init_gear_sets()
     sets.precast.WS.Acc = set_combine(sets.precast.WS, {
         })
 
-    -- Ruthless Stroke
-    -- DEX 25% / AGI 25% - 4-hit WS
-    sets.precast.WS['Ruthless Stroke'] = set_combine(sets.precast.WS, {
-    })
+    -- Ruthless Stroke / Rudra's sets follow BG-Wiki "All Jobs Gear Sets/Dancer" (simulator-tested,
+    -- edited 13 Jul 2026), "Mid buff" = Normal, "High buff" = PDL. Not owned: Hoxne Earring and
+    -- Alabaster Mantle (WSD+11) -> Macu. Earring +1 and Senuna's WSD cape stand in.
+    -- PDL mode = high-buff party (BRD + COR): attack is capped, so Physical Damage Limit beats Attack.
 
-    sets.precast.WS['Ruthless Stroke'].Climactic = set_combine(sets.precast.WS, {
-        ammo="Charis Feather",
-    })
+    -- Ruthless Stroke (Mpu Gandring prime WS)
+    -- DEX 25% / AGI 25% - 4-hit, fTP 5.375 / 14 / 23 - scales hard with TP, so Centovente offhand + Moonshade matter
+    sets.precast.WS['Ruthless Stroke'] = set_combine(sets.precast.WS, {
+        ammo="C. Palug Stone",      -- DEX/AGI+10
+        waist="Sailfi Belt +1",
+        })
+    sets.precast.WS['Ruthless Stroke'].PDL = set_combine(sets.precast.WS, {
+        ammo="Crepuscular Pebble",  -- PDL+3%
+        legs=EMPY.Legs,             -- Maculele Tights +3: PDL+10%
+        })
+    sets.precast.WS['Ruthless Stroke'].Acc = sets.precast.WS.Acc
 
     -- Rudra's Storm
     -- DEX 80% - 1-hit 5x WS
     sets.precast.WS['Rudra\'s Storm'] = set_combine(sets.precast.WS, {
-    })
+        legs=RELIC.Legs,            -- Horos Tights +3 (BG-Wiki uses +4)
+        })
+    sets.precast.WS['Rudra\'s Storm'].PDL = set_combine(sets.precast.WS, {
+        ammo="Crepuscular Pebble",  -- PDL+3%
+        body="Gleti's Cuirass",     -- PDL+9%
+        legs=EMPY.Legs,             -- Maculele Tights +3: PDL+10%
+        })
+    sets.precast.WS['Rudra\'s Storm'].Acc = sets.precast.WS.Acc
 
-    sets.precast.WS['Rudra\'s Storm'].Climactic = set_combine(sets.precast.WS, {
-        ammo="Charis Feather",
-    })
+    -- Laid over whichever WS set was chosen when Climactic Flourish is up (first hit crits).
+    sets.buff.ClimacticWS = {
+        head=EMPY.Head,             -- Maculele Tiara +3: crit damage +31% with Climactic
+        }
 
     -- Pyrrhic Kleos
     -- STR 40% / DEX 40% - 4-hit WS
@@ -456,7 +476,7 @@ function init_gear_sets()
 		feet=EMPY.Feet,
         ear1="Odr Earring",
         ring2="Lehko's Ring",
-        back=DNCCape.WS3, -- Should be WS3 or DEX+20, Accuracy+20 Attack+20, DEX+10, Crit.hit rate+10
+        back=DNCCape.WS1, -- WS3 (Crit cape) not owned; was silently skipped
         waist="Fotia Belt"
         })
 
@@ -595,15 +615,15 @@ function init_gear_sets()
         neck="Etoile Gorget +2",
         ear1="Sherida Earring",
         ear2="Telos Earring",
-        body=RELIC.Body, -- Malignence Tabard should be here
-        hands=gear.Adhemar_A_hands,
-        ring1="Epona's Ring",
-        ring2="Gere Ring",
-        back=DNCCape.TP,
-        waist="Kentarch Belt +1",
-        legs="Gleti's Breeches",
-        feet=EMPY.Feet,
-        }
+        body="Gleti's Cuirass",     -- PDT-9  (was Horos Casaque +3, PDT-6)
+        hands="Gleti's Gauntlets",  -- PDT-7  (was Adhemar Wrist. +1)
+        ring1="Gere Ring",
+        ring2="Moonlight Ring",     -- DT-5   (was Epona's)
+        back=DNCCape.TP,            -- PDT-10
+        waist="Windbuffet Belt +1", -- BG-Wiki TP sets (was Kentarch Belt +1)
+        legs="Gleti's Breeches",    -- PDT-8
+        feet=EMPY.Feet,             -- DT-10
+        }   -- Kaius's current TP set: ~49% physical / 15% magic damage taken with no toggle
 
     sets.engaged.LowAcc = set_combine(sets.engaged, {
         })
@@ -719,14 +739,13 @@ function init_gear_sets()
     ---------------------------------------- Hybrid Sets -------------------------------------------
     ------------------------------------------------------------------------------------------------
 
+    -- DT overlay for magic-heavy moments: the TP set already sits near the 50% physical cap,
+    -- so these 3 swaps add magic DT.  Result: physical 50% (capped) / magic 37%
+    -- For more magic DT: ring1="Murky Ring" (-10, replaces Gere) -> magic 47%
     sets.engaged.Hybrid = {
-        --head=gear.Adhemar_D_head, --4/0
-        --body="Ashera Harness", --7/7
-        head="Nyame helm", --7/7
-        body="Nyame Mail", --9/9
-        neck="Loricate Torque +1", --6/6
-        ring1="Moonlight Ring", --5/5
-        ring2="Murky Ring", --10/10
+        neck="Loricate Torque +1",  -- DT-6   (replaces Etoile: Acc+25)
+        ear2="Alabaster Earring",   -- DT-5   (replaces Telos)
+        hands=EMPY.Hands,           -- DT-11  Maculele Bangles +3 (replaces Gleti's Gauntlets, PDT-7)
         }
 
     sets.engaged.DT = set_combine(sets.engaged, sets.engaged.Hybrid)
@@ -813,21 +832,8 @@ function job_precast(spell, action, spellMap, eventArgs)
             equip(sets.precast.WS.Critical)
         end
 
-        -- ───────────────────────────────────────────────────────────────
-        -- Climactic Flourish → use .Climactic variant for ANY weapon skill
-        -- ───────────────────────────────────────────────────────────────
-        if buffactive['Climactic Flourish'] then
-            -- This will look for e.g. sets.precast.WS["Rudra's Storm"].Climactic
-            --                     or sets.precast.WS["Aeolian Edge"].Climactic
-            --                     or sets.precast.WS["Exenterator"].Climactic
-            local ws_climactic_set = sets.precast.WS[spell.english] and sets.precast.WS[spell.english].Climactic
-            if ws_climactic_set then
-                send_command('input /echo [Climactic] Using special WS set for ' .. spell.english .. '.')
-                equip(ws_climactic_set)
-                eventArgs.handled = true  -- Block Mote override
-                return
-            end
-        end
+        -- Climactic Flourish is now handled in job_post_precast as an overlay on the normal WS set,
+        -- so the WS-specific set and the PDL/Acc mode still apply.
     end
 end
 
@@ -836,9 +842,9 @@ function job_post_precast(spell, action, spellMap, eventArgs)
         if state.Buff['Sneak Attack'] == true then
             equip(sets.precast.WS.Critical)
         end
-        --if state.Buff['Climactic Flourish'] then
-        --    equip(sets.buff['Climactic Flourish'])
-        --end
+        if buffactive['Climactic Flourish'] and spell.english ~= 'Aeolian Edge' then
+            equip(sets.buff.ClimacticWS)
+        end
     end
     if spell.type=='Waltz' and spell.english:startswith('Curing') and spell.target.type == 'SELF' then
         equip(sets.precast.WaltzSelf)
@@ -916,6 +922,9 @@ function get_custom_wsmode(spell, action, spellMap)
     local wsmode
     if state.OffenseMode.value == 'MidAcc' or state.OffenseMode.value == 'HighAcc' then
         wsmode = 'Acc'
+    elseif state.WeaponskillMode.value == 'Normal' and buffactive['Minuet'] and buffactive['Chaos Roll'] then
+        -- Auto-PDL: with a BRD Minuet and COR Chaos Roll up, attack is (near) capped, so use the PDL set.
+        wsmode = 'PDL'
     end
 
     return wsmode

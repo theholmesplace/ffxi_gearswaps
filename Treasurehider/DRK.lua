@@ -376,7 +376,7 @@ function init_gear_sets()
         ear2=EMPY.Ear2,
         body="Nyame Mail",
         hands="Nyame Gauntlets",
-        ring1="Sroda Ring",
+        ring1="Ephramad's Ring",    -- PDL+10% STR+10 (was Sroda Ring, PDL+3%)
         ring2="Epaminondas's Ring",
         back=gear.DRK_WSD_Cape,
         waist="Sailfi Belt +1",

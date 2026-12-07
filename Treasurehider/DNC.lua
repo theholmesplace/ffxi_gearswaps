@@ -406,7 +406,7 @@ function init_gear_sets()
         ear2=EMPY.Ear2,
         body="Nyame Mail",
         hands=AF.Hands,
-        ring1="Regal Ring",
+        ring1="Ephramad's Ring",    -- PDL+10% (was Regal Ring)
         ring2="Epaminondas's Ring",
         legs="Nyame Flanchard",    -- matches Kaius's current dnc.lua (was Horos Tights +3)
         feet="Nyame Sollerets",
@@ -475,7 +475,7 @@ function init_gear_sets()
         legs="Gleti's Breeches",
 		feet=EMPY.Feet,
         ear1="Odr Earring",
-        ring2="Lehko's Ring",
+        ring2="Gere Ring",          -- Lehko's traded for Ephramad's (ring1 from base set)
         back=DNCCape.WS1, -- WS3 (Crit cape) not owned; was silently skipped
         waist="Fotia Belt"
         })

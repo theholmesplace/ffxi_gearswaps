@@ -615,7 +615,7 @@ function init_gear_sets()
         neck="Etoile Gorget +2",
         ear1="Sherida Earring",
         ear2="Telos Earring",
-        body="Gleti's Cuirass",     -- PDT-9  (was Horos Casaque +3, PDT-6)
+        body="Duty Cyclas",         -- DA+7 DT-7 (was Gleti's Cuirass PDT-9; Gleti's stays in WS sets)
         hands="Gleti's Gauntlets",  -- PDT-7  (was Adhemar Wrist. +1)
         ring1="Gere Ring",
         ring2="Moonlight Ring",     -- DT-5   (was Epona's)
@@ -623,7 +623,7 @@ function init_gear_sets()
         waist="Windbuffet Belt +1", -- BG-Wiki TP sets (was Kentarch Belt +1)
         legs="Gleti's Breeches",    -- PDT-8
         feet=EMPY.Feet,             -- DT-10
-        }   -- Kaius's current TP set: ~49% physical / 15% magic damage taken with no toggle
+        }   -- ~47% physical / 22% magic damage taken with no toggle
 
     sets.engaged.LowAcc = set_combine(sets.engaged, {
         })
@@ -740,8 +740,8 @@ function init_gear_sets()
     ------------------------------------------------------------------------------------------------
 
     -- DT overlay for magic-heavy moments: the TP set already sits near the 50% physical cap,
-    -- so these 3 swaps add magic DT.  Result: physical 50% (capped) / magic 37%
-    -- For more magic DT: ring1="Murky Ring" (-10, replaces Gere) -> magic 47%
+    -- so these 3 swaps add magic DT.  Result: physical 50% (capped) / magic 44%
+    -- For more magic DT: ring1="Murky Ring" (-10, replaces Gere) -> magic 50% (capped)
     sets.engaged.Hybrid = {
         neck="Loricate Torque +1",  -- DT-6   (replaces Etoile: Acc+25)
         ear2="Alabaster Earring",   -- DT-5   (replaces Telos)

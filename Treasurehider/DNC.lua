@@ -248,7 +248,7 @@ function init_gear_sets()
     RELIC.Head		=	"Horos Tiara +3"
     RELIC.Body		=	"Horos Casaque +3"
     RELIC.Hands 	=	"Horos Bangles +3"
-    RELIC.Legs		=	"Horos Tights +3"
+    RELIC.Legs		=	"Horos Tights +4"
     RELIC.Feet		=	"Horos T. Shoes +3"
 
     --Maculele
@@ -437,7 +437,7 @@ function init_gear_sets()
     -- Rudra's Storm
     -- DEX 80% - 1-hit 5x WS
     sets.precast.WS['Rudra\'s Storm'] = set_combine(sets.precast.WS, {
-        legs=RELIC.Legs,            -- Horos Tights +3 (BG-Wiki uses +4)
+        legs=RELIC.Legs,            -- Horos Tights +4 (WSD+12%)
         })
     sets.precast.WS['Rudra\'s Storm'].PDL = set_combine(sets.precast.WS, {
         ammo="Crepuscular Pebble",  -- PDL+3%

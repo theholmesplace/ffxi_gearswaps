@@ -190,7 +190,7 @@ function init_gear_sets()
 	    right_ear={ name="Moonshade Earring", augments={'Attack+4','TP Bonus +250',}},
 	    left_ring="Apate Ring",
 	    right_ring="Hetairoi Ring",
-	    back={ name="Rudianos's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','"Double Attack"+10',}},
+	    back="Null Shawl", -- Acc+50, Double Attack+7%. The DEX/DA Rudianos's isn't owned, so this slot was being skipped
 		}
     
 	sets.precast.WS['Hexa Strike'] = sets.precast.WS['Chant du Cygne']
@@ -613,7 +613,7 @@ function init_gear_sets()
 	    left_ear="Cessance Earring",
 	    left_ring="Moonlight Ring",
 	    right_ring="Flamma Ring",
-	    back={ name="Rudianos's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','"Dbl.Atk."+10','DEX+10'}},
+	    back="Null Shawl", -- Acc+50, Double Attack+7%. The DEX/DA Rudianos's isn't owned, so this slot was being skipped
 	}
 
 

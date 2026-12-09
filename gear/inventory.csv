@@ -539,7 +539,7 @@ Ring,Tavnazian Ring,Tavnazian Ring,60,All,,1,
 Ring,Ulthalam's Ring,Ulthalam's Ring,50,All,,1,
 Ring,Warp Ring,Warp Ring,1,All,,1,DNC DRK RUN THF
 Ring,Wuji Ring,Wuji Ring,99,All,,1,PLD
-Back,Altruistic Cape,Altruistic Cape,73,All,,1,BLM GEO RUN
+Back,Altruistic Cape,Altruistic Cape,73,All,,1,RUN
 Back,Anchoret's Mantle,Anchoret's Mantle,99,MNK,,1,
 Back,Ankou's Mantle,Ankou's Mantle,99,DRK,"DEX+20; Accuracy+20 Attack+20; Accuracy+10; ""Store TP""+10; Damage taken-5%",1,
 Back,Ankou's Mantle,Ankou's Mantle,99,DRK,"DEX+20; Accuracy+20 Attack+20; DEX+10; ""Dbl.Atk.""+10; Phys. dmg. taken-10%",1,
@@ -560,6 +560,7 @@ Back,Mending Cape,Mending Cape,99,WHM,"Healing magic skill +2; Mag. Acc.+9; ""Cu
 Back,Moonlight Cape,Moonlight Cape,99,All,,1,BLM DNC DRK GEO PLD THF
 Back,Nantosuelta's Cape,Nantosuelta's Cape,99,GEO,"HP+60; Eva.+20 /Mag. Eva.+20; Mag. Acc.+10; Pet: ""Regen""+10; Pet: ""Regen""+5",1,GEO
 Back,Nexus Cape,Nexus Cape,30,All,,1,DNC
+Back,Null Shawl,Null Shawl,99,All,,1,BLM DNC DRK GEO PLD RUN
 Back,Niht Mantle,Niht Mantle,99,DRK,"Attack+12; Dark magic skill +9; ""Drain"" and ""Aspir"" potency +22; Weapon skill damage +4%",1,DRK
 Back,Niht Mantle,Niht Mantle,99,DRK,"Attack+9; ""Drain"" and ""Aspir"" potency +22",1,DRK
 Back,Ogma's Cape,Ogma's Cape,99,RUN,"DEX+20; Accuracy+20 Attack+20; DEX+10; ""Dbl.Atk.""+10; Phys. dmg. taken-10%",1,RUN

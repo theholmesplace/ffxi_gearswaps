@@ -386,6 +386,7 @@ function get_sets()
 		legs="Ea Slops +1"
 	})
     sets.midcast.nuking.acc = set_combine(sets.midcast.nuking.normal,{
+        back="Null Shawl",        -- M.Acc+50 vs Bane Cape's MAB+4/skill+8: worth it when nukes are getting resisted
         head="Spaekona's Petasos +3",
         body="Spaekona's Coat +3",
         hands="Spaekona's Gloves +3",
@@ -412,7 +413,7 @@ function get_sets()
         ring1={name="Stikini Ring +1", bag="wardrobe4"},
         ring2={name="Stikini Ring +1", bag="wardrobe5"},
         waist="Luminary Sash",
-		back="Altruistic Cape",
+		back="Null Shawl",        -- M.Acc+50 beats Altruistic Cape's small skill bonus for landing enfeebles
     })
 	
     -- Enhancing

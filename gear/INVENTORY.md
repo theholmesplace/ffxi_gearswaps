@@ -3,7 +3,7 @@
 Snapshot from the GearSwap export of 2026-11-30 (all bags GearSwap can see: inventory, wardrobes, safe, storage, locker, satchel, sack, case).
 Items stored on **Porter Moogle storage slips are not included** — you own 18 slips, so older AF/Relic/Empyrean pieces may be there.
 
-Equipment: **741** pieces (736 distinct). Machine-readable copy: [`inventory.csv`](inventory.csv).
+Equipment: **742** pieces (737 distinct; Null Shawl added by hand 2026-12-09). Machine-readable copy: [`inventory.csv`](inventory.csv).
 
 Columns: **iLv** = item level (for weapons that share a name across upgrade stages, such as Relic, Mythic and Empyrean weapons, this shows the highest stage); **Jobs** = who can equip it; **Main LUAs** = which of your main-job LUAs reference it (blank = none of DRK/GEO/DNC/THF/RUN/PLD/BLM use it).
 
@@ -597,11 +597,11 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Warp Ring | 1 | All |  | DNC DRK RUN THF |
 | Wuji Ring | 99 | All |  | PLD |
 
-## Back (43)
+## Back (44)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
-| Altruistic Cape | 73 | All |  | BLM GEO RUN |
+| Altruistic Cape | 73 | All |  | RUN |
 | Anchoret's Mantle | 99 | MNK |  |  |
 | Ankou's Mantle | 99 | DRK | DEX+20; Accuracy+20 Attack+20; Accuracy+10; "Store TP"+10; Damage taken-5% |  |
 | Ankou's Mantle | 99 | DRK | DEX+20; Accuracy+20 Attack+20; DEX+10; "Dbl.Atk."+10; Phys. dmg. taken-10% |  |
@@ -622,6 +622,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Moonlight Cape | 99 | All |  | BLM DNC DRK GEO PLD THF |
 | Nantosuelta's Cape | 99 | GEO | HP+60; Eva.+20 /Mag. Eva.+20; Mag. Acc.+10; Pet: "Regen"+10; Pet: "Regen"+5 | GEO |
 | Nexus Cape | 30 | All |  | DNC |
+| Null Shawl | 99 | All | Acc/R.Acc/M.Acc+50, Eva/M.Eva+50, Double Attack+7%, Store TP+7 (no augments; added 2026-12-09) | BLM DNC DRK GEO PLD RUN |
 | Niht Mantle | 99 | DRK | Attack+12; Dark magic skill +9; "Drain" and "Aspir" potency +22; Weapon skill damage +4% | DRK |
 | Niht Mantle | 99 | DRK | Attack+9; "Drain" and "Aspir" potency +22 | DRK |
 | Ogma's Cape | 99 | RUN | DEX+20; Accuracy+20 Attack+20; DEX+10; "Dbl.Atk."+10; Phys. dmg. taken-10% | RUN |

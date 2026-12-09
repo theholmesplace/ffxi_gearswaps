@@ -284,7 +284,7 @@ function init_gear_sets()
         hands=EMPY.Hands,
         ring1="Stikini Ring +1",
         ring2="Metamorph Ring +1",
-        back=Niht.DarkMagic,
+        back="Null Shawl",          -- M.Acc+50 (Niht's Dark skill+9 is only ~+9 M.Acc). Stun/Bio/enfeebles land more; skill-potency sets below put Niht back
         waist="Eschan Stone",
         legs=EMPY.Legs,
         feet=EMPY.Feet
@@ -295,6 +295,7 @@ function init_gear_sets()
         ear2="Dark Earring",
         hands=RELIC.Hands,
         ring2="Evanescence Ring",
+        back=Niht.DarkMagic,        -- Endark potency scales with Dark magic skill, so keep Niht here
         waist="Casso Sash",
         feet="Ratri Sollerets +1"
     })
@@ -309,7 +310,7 @@ function init_gear_sets()
         body=RELIC.Body,
         hands=RELIC.Hands,
         ring1="Resonance Ring", -- don't have
-        back="Aput Mantle", -- don't have - will keep Niht
+        back="Null Shawl", -- M.Acc+50 (Aput Mantle isn't owned)
         waist="Orpheus's Sash",
         legs="Nyame Flanchard"
     }

@@ -288,7 +288,7 @@ function get_sets()
         ring1="Epaminondas's Ring",   -- WS damage (same slot as Exudation/Judgment)
         ring2="Metamorph Ring +1",    -- MND (Black Halo is 70% MND)
         waist="Grunfeld Rope",
-		back="Nantosuelta's Cape"
+		back="Null Shawl"        -- Acc+50, Double Attack+7% (Nantosuelta's has no WS stats)
     }
 
     -- Judgment (BG-Wiki): single-hit PHYSICAL club WS, 50% STR / 50% MND, fTP 3.5 / 8.75 / 12.0.
@@ -306,7 +306,7 @@ function get_sets()
         ring1="Epaminondas's Ring",   -- WS damage
         ring2="Metamorph Ring +1",
         waist="Grunfeld Rope",
-        back="Nantosuelta's Cape",
+        back="Null Shawl",        -- Acc+50, Double Attack+7% (Nantosuelta's has no WS stats)
     }
 
     -- Multi-hit physical club WS: Fotia neck/belt boost every hit; Nyame adds the Accuracy/Attack the Bagua set lacks.
@@ -323,7 +323,7 @@ function get_sets()
         ring1="Rufescent Ring",
         ring2="Epaminondas's Ring",
         waist="Fotia Belt",
-        back="Nantosuelta's Cape",
+        back="Null Shawl",        -- Acc+50, Double Attack+7% (Nantosuelta's has no WS stats)
     }
 	
     -- Exudation (BG-Wiki): single-target PHYSICAL club WS, 50% INT / 50% MND, fTP 2.8,
@@ -342,7 +342,7 @@ function get_sets()
         ring1="Epaminondas's Ring",   -- WS damage
         ring2="Metamorph Ring +1",
         waist="Fotia Belt",
-        back="Nantosuelta's Cape",
+        back="Null Shawl",        -- Acc+50, Double Attack+7% (Nantosuelta's has no WS stats)
     } 
     -- Feel free to add new weapon skills, make sure you spell it the same as in game.
   
@@ -504,6 +504,7 @@ function get_sets()
 		legs="Bagua Pants +3",  -- MAB+51, INT+47 (Geomancy Pants have no MAB)
 		neck="Sibyl Scarf",
 		waist="Orpheus's Sash",
+		back="Null Shawl",        -- M.Acc+50 (Nantosuelta's from the casting set is only M.Acc+10; neither has MAB)
     })
 	sets.midcast.MB.normal = set_combine(sets.midcast.nuking.normal, {
 		head="Ea Hat +1",
@@ -538,7 +539,7 @@ function get_sets()
         ring1={name="Stikini Ring +1", bag="wardrobe4"},
         ring2={name="Stikini Ring +1", bag="wardrobe5"},
         waist="Luminary Sash",
-		back="Altruistic Cape",
+		back="Null Shawl",        -- M.Acc+50 beats Altruistic Cape's small skill bonus for landing enfeebles
     })
 	sets.midcast.MndEnfeebling = set_combine(sets.midcast.casting,{
 		main="Idris",
@@ -555,7 +556,7 @@ function get_sets()
         ring1={name="Stikini Ring +1", bag="wardrobe4"},
         ring2="Kishar Ring",
         waist="Luminary Sash",
-		back="Altruistic Cape",
+		back="Null Shawl",        -- M.Acc+50 beats Altruistic Cape's small skill bonus for landing enfeebles
     })
 	
     -- Enhancing

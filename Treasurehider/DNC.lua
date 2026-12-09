@@ -345,7 +345,7 @@ function init_gear_sets()
         ring1="Regal Ring",
         ring2={name="Chirich Ring +1", bag="wardrobe5"},
         waist="Olseni Belt",
-        back=DNCCape.TP
+        back="Null Shawl"   -- Acc+50 (TP cape is Acc+20 plus DEX). Steps only check accuracy
         } -- Step Accuracy > Accuracy
 
     sets.precast.Step['Feather Step'] = set_combine(sets.precast.Step, {feet=EMPY.Feet})
@@ -365,7 +365,8 @@ function init_gear_sets()
         ear2=EMPY.Ear2,
         ring1="Metamorph Ring +1",
         ring2={name="Stikini Ring +1", bag="wardrobe5"},
-        waist="Eschan Stone"
+        waist="Eschan Stone",
+        back="Null Shawl"   -- M.Acc+50 (no cape was set here)
         } -- Magic Accuracy
 
     sets.precast.Flourish2 = {}

@@ -427,7 +427,7 @@ function init_gear_sets()
 		ring2="Defending Ring",
 		legs=RELIC.Legs,
 		waist="Eschan Stone",
-		back=RUNCape.FC,
+		back="Null Shawl", -- M.Acc+50 (FC cape does nothing at midcast)
 		feet={ name="Herculean Boots", augments={'Accuracy+23','"Triple Atk."+4','Attack+10',}},
 		}
 

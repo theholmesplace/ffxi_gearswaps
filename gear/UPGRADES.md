@@ -50,7 +50,7 @@ These are my judgment calls about what gives the most value. I verified every it
 
 ### GEO
 1. **Azimuth Coat, Gloves, Tights and Gaiters +1 → +3.** Done to +1 on 2026-12-14. The +1s are the older version of the set and carry almost no defensive stats, so only two earn a slot today: Gaiters +1 in the Indi set (Indicolure duration +20) and Tights +1 in Drain/Aspir (Dark Magic skill +20). The big gains are at +2/+3 (game item text):
-   - **Gaiters +3**: Indi duration +30 and DT-11%. Best next step, since it goes straight into the Indi set and lets the feet carry DT.
+   - **Gaiters +2: done 2026-12-14** (seen on Guildwork). Indi duration +25, DT-10%, now in the Indi set. **Gaiters +3** adds only Indi +5 and DT-1% more, so Gloves +2/+3 is the better next step.
    - **Gloves +3**: DT-12%, M.Acc+62, Enfeebling skill+28. Could replace Nyame in idle/luopan sets for DT.
    - **Coat +3**: Refresh+4, MAB+59, Magic Burst Damage II+5. Competes with Shamash Robe in idle and Amalric in nukes.
    - **Tights +3**: Magic Burst Damage+15, MAB+58, Dark Magic skill+30. A nuke/MB legs option.

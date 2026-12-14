@@ -9,6 +9,7 @@ Main,Beorc Sword,Beorc Sword,109,RUN,,1,
 Main,Borealis,Borealis,99,PLD DRK RUN,,1,
 Main,Brass Zaghnal +1,Brass Zaghnal +1,10,WAR DRK BST,,1,
 Main,Caladbolg,Caladbolg,119,PLD DRK,Path: A,1,DRK
+Main,Chango,Chango,119,WAR,,1,WAR
 Main,Chastisers,Chastisers,119,MNK PUP,,1,
 Main,Claustrum,Claustrum,119,BLM SMN,,1,BLM
 Main,Cobra Staff,Cobra Staff,1,All,,1,
@@ -347,6 +348,7 @@ Body,Councilor's Garb,Councilor's Garb,1,All,,1,
 Body,Custom Gilet +1,Custom Gilet +1,1,All,,1,
 Body,Dalmatica,Dalmatica,73,WHM BLM RDM BRD SMN GEO,"Occ. quickens spellcasting +1%; ""Fast Cast""+5; Pet: ""Mag.Def.Bns.""+4",1,
 Body,Delegate's Garb,Delegate's Garb,1,All,,1,
+Body,Duty Cyclas,Duty Cyclas,119,MNK THF BST PUP DNC,,1,DNC
 Body,Ea Houppe. +1,Ea Houppelande +1,119,BLM RDM GEO,,1,BLM GEO
 Body,Emet Harness +1,Emet Harness +1,119,WAR MNK RDM THF PLD DRK BST BRD SAM NIN DRG BLU COR DNC RUN,Path: A,1,DNC RUN
 Body,Erilaz Surcoat +3,Erilaz Surcoat +3,119,RUN,,1,RUN
@@ -497,6 +499,7 @@ Ring,Echad Ring,Echad Ring,1,All,,1,DNC DRK THF
 Ring,Eihwaz Ring,Eihwaz Ring,99,All,,1,DNC PLD RUN
 Ring,Endorsement Ring,Endorsement Ring,99,All,,1,
 Ring,Epaminondas's Ring,Epaminondas's Ring,99,All,,1,DNC DRK GEO PLD THF
+Ring,Ephramad's Ring,Ephramad's Ring,99,All,,1,DNC DRK WAR
 Ring,Epona's Ring,Epona's Ring,89,MNK THF BST RNG NIN BLU COR PUP DNC RUN,,1,DNC RUN
 Ring,Eshmun's Ring,Eshmun's Ring,96,All,,1,PLD RUN THF
 Ring,Evanescence Ring,Evanescence Ring,99,All,,1,DNC DRK RUN THF
@@ -562,9 +565,9 @@ Back,Mending Cape,Mending Cape,99,WHM,"Healing magic skill +2; Mag. Acc.+9; ""Cu
 Back,Moonlight Cape,Moonlight Cape,99,All,,1,BLM DNC DRK GEO PLD THF
 Back,Nantosuelta's Cape,Nantosuelta's Cape,99,GEO,"HP+60; Eva.+20 /Mag. Eva.+20; Mag. Acc.+10; Pet: ""Regen""+10; Pet: ""Regen""+5",1,GEO
 Back,Nexus Cape,Nexus Cape,30,All,,1,DNC
-Back,Null Shawl,Null Shawl,99,All,,1,BLM DNC DRK GEO PLD RUN
 Back,Niht Mantle,Niht Mantle,99,DRK,"Attack+12; Dark magic skill +9; ""Drain"" and ""Aspir"" potency +22; Weapon skill damage +4%",1,DRK
 Back,Niht Mantle,Niht Mantle,99,DRK,"Attack+9; ""Drain"" and ""Aspir"" potency +22",1,DRK
+Back,Null Shawl,Null Shawl,99,All,,1,BLM DNC DRK GEO PLD RUN
 Back,Ogma's Cape,Ogma's Cape,99,RUN,"DEX+20; Accuracy+20 Attack+20; DEX+10; ""Dbl.Atk.""+10; Phys. dmg. taken-10%",1,RUN
 Back,Ogma's Cape,Ogma's Cape,99,RUN,HP+60; Eva.+20 /Mag. Eva.+20; HP+20; Enmity+10; Spell interruption rate down-10%,1,RUN
 Back,Ogma's Cape,Ogma's Cape,99,RUN,HP+60; Eva.+20 /Mag. Eva.+20; Mag. Evasion+10; Enmity+10; Parrying rate+5%,1,RUN
@@ -647,7 +650,7 @@ Legs,Gleti's Breeches,Gleti's Breeches,119,THF BST DRG BLU DNC,Path: A,1,DNC THF
 Legs,Hct. Subligar +1,Hecatomb Subligar +1,73,WAR THF PLD DRK BST BRD DRG RUN,Crit.hit rate+3; Pet: Accuracy+3 Pet: Rng. Acc.+3,1,
 Legs,Heath. Flanchard +3,Heathen's Flanchards +3,119,DRK,,1,
 Legs,Herculean Trousers,Herculean Trousers,119,MNK THF RNG NIN BLU COR PUP DNC RUN,"Mag. Acc.+8 ""Mag.Atk.Bns.""+8; Weapon skill damage +3%; ""Mag.Atk.Bns.""+15",1,
-Legs,Horos Tights +3,Horos Tights +3,119,DNC,"Enhances ""Saber Dance"" effect",1,DNC
+Legs,Horos Tights +4,Horos Tights +4,119,DNC,,1,DNC
 Legs,Ig. Flanchard +4,Ignominy Flanchard +4,119,DRK,,1,DRK
 Legs,Ighwa Trousers,Ighwa Trousers,119,MNK THF RNG NIN BLU COR PUP DNC RUN,,1,THF
 Legs,Jadeite Chausses,Jadeite Chausses,1,All,,1,
@@ -686,7 +689,7 @@ Feet,Ahosi Leggings,Ahosi Leggings,119,MNK THF RNG NIN BLU COR PUP DNC RUN,,1,DN
 Feet,Amm Greaves,Amm Greaves,119,WAR PLD DRK BST SAM NIN DRG,HP+50; VIT+10; Accuracy+15; Damage taken-2%,1,PLD
 Feet,Arch. Sabots +3,Archmage's Sabots +3,119,BLM,Increases Aspir absorption amount,1,BLM
 Feet,Aurum Sabatons,Aurum Sabatons,72,WAR PLD DRK BST DRG,,1,
-Feet,Azimuth Gaiters +1,Azimuth Gaiters +1,119,GEO,,1,GEO
+Feet,Azimuth Gaiters +2,Azimuth Gaiters +2,119,GEO,,1,GEO
 Feet,Bagua Sandals +3,Bagua Sandals +3,119,GEO,"Enhances ""Radial Arcana"" effect",1,BLM GEO
 Feet,Cab. Leggings +3,Caballarius Leggings +3,119,PLD,"Enhances ""Guardian"" effect",1,PLD
 Feet,Carmine Greaves +1,Carmine Greaves +1,119,RDM PLD DRK RNG DRG BLU COR RUN,Accuracy+12; DEX+12; MND+20,1,DRK

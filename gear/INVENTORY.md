@@ -3,11 +3,11 @@
 Snapshot from the GearSwap export of 2026-11-30 (all bags GearSwap can see: inventory, wardrobes, safe, storage, locker, satchel, sack, case).
 Items stored on **Porter Moogle storage slips are not included** — you own 18 slips, so older AF/Relic/Empyrean pieces may be there.
 
-Equipment: **746** pieces (741 distinct; Null Shawl added by hand 2026-12-09, Azimuth Coat/Gloves/Tights/Gaiters +1 added 2026-12-14). Machine-readable copy: [`inventory.csv`](inventory.csv).
+Equipment: **749** pieces (744 distinct; Null Shawl added by hand 2026-12-09, Azimuth Coat/Gloves/Tights/Gaiters +1 added 2026-12-14; Chango, Ephramad's Ring, Duty Cyclas, Horos Tights +4 and Azimuth Gaiters +2 added 2026-12-14 from the Guildwork obtained-items log). Machine-readable copy: [`inventory.csv`](inventory.csv).
 
 Columns: **iLv** = item level (for weapons that share a name across upgrade stages, such as Relic, Mythic and Empyrean weapons, this shows the highest stage); **Jobs** = who can equip it; **Main LUAs** = which of your main-job LUAs reference it (blank = none of DRK/GEO/DNC/THF/RUN/PLD/BLM use it).
 
-## Main (49)
+## Main (50)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Borealis | 99 | PLD DRK RUN |  |  |
 | Brass Zaghnal +1 | 10 | WAR DRK BST |  |  |
 | Caladbolg | 119 | PLD DRK | Path: A | DRK |
+| Chango | 119 | WAR | (seen on Guildwork 2026-12-08) | WAR |
 | Chastisers | 119 | MNK PUP |  |  |
 | Claustrum | 119 | BLM SMN |  | BLM |
 | Cobra Staff | 1 | All |  |  |
@@ -372,7 +373,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Tuisto Earring | 99 | All |  | DRK PLD RUN |
 | Wicce Earring +2 | 99 | BLM | System: 1 ID: 1676 Val: 0; Mag. Acc.+19; Enmity-9; INT+13 MND+13 | BLM |
 
-## Body (84)
+## Body (85)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -394,6 +395,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Custom Gilet +1 | 1 | All |  |  |
 | Dalmatica | 73 | WHM BLM RDM BRD SMN GEO | Occ. quickens spellcasting +1%; "Fast Cast"+5; Pet: "Mag.Def.Bns."+4 |  |
 | Delegate's Garb | 1 | All |  |  |
+| Duty Cyclas | 119 | MNK THF BST PUP DNC | (seen on Guildwork 2026-12-08) | DNC |
 | Ea Houppe. +1 | 119 | BLM RDM GEO |  | BLM GEO |
 | Emet Harness +1 | 119 | 15 jobs | Path: A | DNC RUN |
 | Erilaz Surcoat +3 | 119 | RUN |  | RUN |
@@ -532,7 +534,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Wicce Gloves | 109 | BLM |  | BLM |
 | Ziamet Bazubands | 1 | All |  |  |
 
-## Ring (62)
+## Ring (63)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -554,6 +556,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Eihwaz Ring | 99 | All |  | DNC PLD RUN |
 | Endorsement Ring | 99 | All |  |  |
 | Epaminondas's Ring | 99 | All |  | DNC DRK GEO PLD THF |
+| Ephramad's Ring | 99 | All | (seen on Guildwork 2026-12-08) | DNC DRK WAR |
 | Epona's Ring | 89 | MNK THF BST RNG NIN BLU COR PUP DNC RUN |  | DNC RUN |
 | Eshmun's Ring | 96 | All |  | PLD RUN THF |
 | Evanescence Ring | 99 | All |  | DNC DRK RUN THF |
@@ -719,7 +722,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Hct. Subligar +1 | 73 | WAR THF PLD DRK BST BRD DRG RUN | Crit.hit rate+3; Pet: Accuracy+3 Pet: Rng. Acc.+3 |  |
 | Heath. Flanchard +3 | 119 | DRK |  |  |
 | Herculean Trousers | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN | Mag. Acc.+8 "Mag.Atk.Bns."+8; Weapon skill damage +3%; "Mag.Atk.Bns."+15 |  |
-| Horos Tights +3 | 119 | DNC | Enhances "Saber Dance" effect | DNC |
+| Horos Tights +4 | 119 | DNC | Weapon skill damage +12% (seen on Guildwork 2026-12-08) | DNC |
 | Ig. Flanchard +4 | 119 | DRK |  | DRK |
 | Ighwa Trousers | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN |  | THF |
 | Jadeite Chausses | 1 | All |  |  |
@@ -763,7 +766,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Amm Greaves | 119 | WAR PLD DRK BST SAM NIN DRG | HP+50; VIT+10; Accuracy+15; Damage taken-2% | PLD |
 | Arch. Sabots +3 | 119 | BLM | Increases Aspir absorption amount | BLM |
 | Aurum Sabatons | 72 | WAR PLD DRK BST DRG |  |  |
-| Azimuth Gaiters +1 | 119 | GEO | Indicolure duration+20, PDT-4 (added 2026-12-14) | GEO |
+| Azimuth Gaiters +2 | 119 | GEO | Indicolure duration+25, DT-10% (seen on Guildwork 2026-12-14) | GEO |
 | Bagua Sandals +3 | 119 | GEO | Enhances "Radial Arcana" effect | BLM GEO |
 | Cab. Leggings +3 | 119 | PLD | Enhances "Guardian" effect | PLD |
 | Carmine Greaves +1 | 119 | RDM PLD DRK RNG DRG BLU COR RUN | Accuracy+12; DEX+12; MND+20 | DRK |

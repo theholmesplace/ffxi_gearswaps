@@ -488,7 +488,7 @@ function get_sets()
 	-- For Indi Spells
     sets.midcast.indi = set_combine(sets.midcast.geo,{
 		legs="Bagua Pants +3",  -- Indicolure duration +21
-		feet="Azimuth Gaiters +1", -- Indicolure duration +20, PDT-4. Feet add no Geomancy skill, so skill stays ~924 (cap 900).
+		feet="Azimuth Gaiters +2", -- Indicolure duration +25, DT-10%. Feet add no Geomancy skill, so skill stays ~924 (cap 900).
         back="Lifestream Cape", -- Geomancy skill + Indi duration (Nantosuelta's pet-regen cape adds nothing to an Indi)
     })
 

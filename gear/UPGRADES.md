@@ -22,7 +22,7 @@ Sources: the official [June 10, 2025 version update](https://forum.square-enix.c
 | Job | AF (cap +4) | Relic (cap +4) | Empyrean (cap +3) | JSE neck | JSE earring |
 |---|---|---|---|---|---|
 | DRK | H+3 B✅ **Hands❌ Feet❌** L✅ | H+3 B+3 Ha✅ L✅ F✅ | all ✅ | Abyssal +2 ✅ | Heathen +1 |
-| GEO | H+3 B✅ Ha+3 L+3 F+3 | H+3 B+3 Ha✅ L+3 F+3 | **Head +3; body, hands, legs, feet +1** (2026-12-14) | Bagua +2 ✅ | Azimuth +1 |
+| GEO | H+3 B✅ Ha+3 L+3 F+3 | H+3 B+3 Ha✅ L+3 F+3 | **Head ✅ Feet ✅, body, hands, legs +2** (2026-12-14) | Bagua +2 ✅ | Azimuth +1 |
 | DNC | **H+2** B✅ Ha✅ **L+2 F+2** | all +3 | **Body +1**, rest ✅ | Etoile +2 ✅ | Maculele +1 |
 | THF | H+3 B+3 **Hands❌** L+3 F+3 | H+3 B+3 Ha+3 L+3 F✅ | all ✅ | Assassin's +2 ✅ | Skulker's +1 |
 | RUN | all +3 | all +3 | all ✅ | **Futhark Torque ❌** | Erilaz +2 ✅ |
@@ -49,11 +49,10 @@ These are my judgment calls about what gives the most value. I verified every it
 4. Amalric Gages +1 is owned but unused by BLM.lua.
 
 ### GEO
-1. **Azimuth Coat, Gloves, Tights and Gaiters +1 → +3.** Done to +1 on 2026-12-14. The +1s are the older version of the set and carry almost no defensive stats, so only two earn a slot today: Gaiters +1 in the Indi set (Indicolure duration +20) and Tights +1 in Drain/Aspir (Dark Magic skill +20). The big gains are at +2/+3 (game item text):
-   - **Gaiters +2: done 2026-12-14** (seen on Guildwork). Indi duration +25, DT-10%, now in the Indi set. **Gaiters +3** adds only Indi +5 and DT-1% more, so Gloves +2/+3 is the better next step.
-   - **Gloves +3**: DT-12%, M.Acc+62, Enfeebling skill+28. Could replace Nyame in idle/luopan sets for DT.
-   - **Coat +3**: Refresh+4, MAB+59, Magic Burst Damage II+5. Competes with Shamash Robe in idle and Amalric in nukes.
-   - **Tights +3**: Magic Burst Damage+15, MAB+58, Dark Magic skill+30. A nuke/MB legs option.
+1. **Azimuth Coat, Gloves and Tights +2 → +3.** As of 2026-12-14 you have Hood +3, Gaiters +3 (capped) and the rest at +2. In GEO.lua now: Gaiters +3 in the Geo/Indi midcast (Indi duration +30, DT-11), melee and nukes; Coat/Gloves/Tights +2 in nukes (Magic Damage on every piece), Gloves in enfeebling and melee, Tights in Drain/Aspir. Next steps, best first (game item text):
+   - **Coat +3**: Refresh+4 (vs +3 at +2). It would beat Shamash Robe in the no-luopan idle set (+1 refresh), because that set's physical DT is ~17% over the cap, so losing Shamash's PDT-10 costs nothing.
+   - **Tights +3**: Magic Burst Damage+15 (vs +10). Close to Ea Slops +1 for magic bursts; test before swapping.
+   - **Gloves +3**: DT-12%, M.Acc+62, Enfeebling skill+28. Small step over +2.
 2. **Azimuth Earring +1 → +2.**
 3. **A second Nantosuelta's Cape** (you have one, the pet Regen version). Typical builds also use a Fast Cast or nuking version.
 4. AF and Relic pieces +3 → +4 (you already have the Tunic and Mitaines at +4).

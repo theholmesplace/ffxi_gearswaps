@@ -163,7 +163,7 @@ function get_sets()
         sub="Genmei Shield",          -- PDT-10
         range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Azimuth Hood +3",       -- DT-12 (slot was empty)
-        body="Shamash Robe",          -- PDT-10, Refresh+3 (Azimuth Coat +1 is only Refresh+2 with no DT)
+        body="Shamash Robe",          -- PDT-10, Refresh+3 (Azimuth Coat +2 is also Refresh+3 but has no DT)
         hands="Bagua Mitaines +4",    -- Refresh (+2 at +3)
         legs="Nyame Flanchard",       -- DT-8, DEF/Evasion/VIT/Magic Evasion
         feet="Geomancy Sandals +3",   -- Movement speed +18% (slot was empty)
@@ -227,9 +227,9 @@ function get_sets()
 		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Nyame Helm",
         body="Nyame Mail",
-        hands="Nyame Gauntlets",
+        hands="Azimuth Gloves +2",    -- DT-11 and Acc+52 (Nyame: DT-7, Acc+40)
 		legs="Nyame Flanchard",
-        feet="Nyame Sollerets",
+        feet="Azimuth Gaiters +3",    -- DT-11 and Acc+60 (Nyame: DT-7, Acc+40)
         neck="Bathy Choker +1",       -- Subtle Blow+11: less TP for the mob (was Combatant's Torque)
         ear1="Brutal Earring",        -- Double Attack (you can't dual wield, so multi-attack matters more)
         ear2="Telos Earring",
@@ -248,11 +248,11 @@ function get_sets()
         body="Nyame Mail",
         hands="Geomancy Mitaines +3", -- Luopan DT-13% (Idris -25% + base -50% + this = cap)
 		legs="Nyame Flanchard",
-        feet="Nyame Sollerets",
+        feet="Azimuth Gaiters +3",    -- DT-11 and Acc+60 (Nyame: DT-7, Acc+40)
         neck="Bathy Choker +1",       -- Subtle Blow+11: less TP for the mob (was Combatant's Torque)
         ear1="Telos Earring",
         ear2="Azimuth Earring +1",    -- DT-5. Keep in ear2 like the idle set: GearSwap can't move an earring between slots in one swap.
-        -- DT: Nyame head/body/legs/feet ~31 + Murky 10 + Azimuth ear 5 = ~DT-46; Genmei/Mitaines push PDT past the cap.
+        -- DT: Nyame head/body/legs ~24 + Azimuth Gaiters 11 + Murky 10 + Azimuth ear 5 = ~DT-50; Genmei/Mitaines push PDT past the cap.
         ring1="Murky Ring",           -- DT-10
         ring2={name="Chirich Ring +1", bag="wardrobe5"}, -- Store TP / Accuracy
         waist="Cornelia's Belt",
@@ -477,7 +477,7 @@ function get_sets()
         body="Bagua Tunic +3", --16
         hands="Geomancy Mitaines +3", --19
         legs="Geomancy Pants +3", -- SIRD 24%
-        feet="Nyame Sollerets", -- DT-7 (you're over 900 without Medium's Sabots)
+        feet="Azimuth Gaiters +3", -- DT-11 (Nyame was DT-7); you're over 900 skill without Medium's Sabots
         neck="Bagua Charm +2", --7
         ear1="Etiolation Earring",
         ring1="Murky Ring", -- DT-10
@@ -488,7 +488,7 @@ function get_sets()
 	-- For Indi Spells
     sets.midcast.indi = set_combine(sets.midcast.geo,{
 		legs="Bagua Pants +3",  -- Indicolure duration +21
-		feet="Azimuth Gaiters +2", -- Indicolure duration +25, DT-10%. Feet add no Geomancy skill, so skill stays ~924 (cap 900).
+		feet="Azimuth Gaiters +3", -- Indicolure duration +30, DT-11. Feet add no Geomancy skill, so skill stays ~924 (cap 900).
         back="Lifestream Cape", -- Geomancy skill + Indi duration (Nantosuelta's pet-regen cape adds nothing to an Indi)
     })
 
@@ -501,7 +501,10 @@ function get_sets()
 		main="Idris", -- Bunzi's Rod isn't owned, so the precast weapon was staying on
 		sub="Ammurapi Shield",
 		head="Azimuth Hood +3", -- MAB+51, Magic Damage+31, M.Acc+61 (vs Bagua Galero MAB+49)
-		legs="Bagua Pants +3",  -- MAB+51, INT+47 (Geomancy Pants have no MAB)
+		body="Azimuth Coat +2",   -- MAB+54, M.Acc+54, Magic Damage+24, Elemental skill+23, INT+45 (Amalric Doublet: no Magic Damage)
+		hands="Azimuth Gloves +2", -- MAB+47, M.Acc+52, Magic Damage+22, DT-11 (Amalric Gages: no Magic Damage, M.Acc only 20)
+		legs="Azimuth Tights +2", -- MAB+53, M.Acc+53, Magic Damage+23, INT+50 (Bagua Pants: MAB+51, no Magic Damage)
+		feet="Azimuth Gaiters +3", -- MAB+50, M.Acc+60, Magic Damage+30, DT-11 (Bagua Sandals: MAB+48, no Magic Damage)
 		neck="Sibyl Scarf",
 		waist="Orpheus's Sash",
 		back="Null Shawl",        -- M.Acc+50 (Nantosuelta's from the casting set is only M.Acc+10; neither has MAB)
@@ -530,7 +533,7 @@ function get_sets()
 		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Geomancy Galero +3",
         body="Geomancy Tunic +4",
-        hands="Geomancy Mitaines +3",
+        hands="Azimuth Gloves +2",    -- M.Acc+52, Enfeebling skill+23, DT-11 (see MND set note)
         legs="Geomancy Pants +3",
         feet="Geomancy Sandals +3",
         neck="Bagua Charm +2",
@@ -547,7 +550,7 @@ function get_sets()
 		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Geomancy Galero +3",
         body="Geomancy Tunic +4",
-        hands="Geomancy Mitaines +3", -- M.Acc+48 and keeps the 5-piece Geomancy set bonus; beats Azimuth Gloves +1 (M.Acc+27, Enfeebling skill+18)
+        hands="Azimuth Gloves +2",    -- M.Acc+52 + Enfeebling skill+23 + DT-11. Outweighs Geomancy Mitaines (M.Acc+48) plus the one Geomancy set-bonus step you give up
         legs="Geomancy Pants +3",
         feet="Geomancy Sandals +3",
         neck="Erra Pendant",
@@ -580,7 +583,7 @@ function get_sets()
         head="Bagua Galero +3", -- Drain/Aspir potency +35
         body="Geomancy Tunic +4", -- Dark Magic skill +22
         hands="Jhakri Cuffs +2",
-        legs="Azimuth Tights +1", -- Dark Magic skill +20: Drain/Aspir potency scales with dark skill (Geomancy Pants have none)
+        legs="Azimuth Tights +2", -- Dark Magic skill +25, M.Acc+53: Drain/Aspir potency scales with dark skill (Geomancy Pants have none)
         feet="Jhakri Pigaches +2",
         neck="Erra Pendant",
         ear1="Hirudinea Earring",

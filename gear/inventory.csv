@@ -336,7 +336,7 @@ Body,Anhur Robe,Anhur Robe,90,WHM BLM RDM BRD SMN PUP SCH GEO,,1,
 Body,Arch. Coat +3,Archmage's Coat +3,119,BLM,"Enhances ""Manafont"" effect",1,BLM
 Body,Armada Hauberk,Armada Hauberk,73,WAR DRK BST,"""Dbl.Atk.""+2; ""Subtle Blow""+5; ""Store TP""+3",1,
 Body,Aurum Cuirass,Aurum Cuirass,72,WAR PLD DRK BST DRG,,1,
-Body,Azimuth Coat +1,Azimuth Coat +1,119,GEO,,1,
+Body,Azimuth Coat +2,Azimuth Coat +2,119,GEO,,1,GEO
 Body,Bagua Tunic +3,Bagua Tunic +3,119,GEO,"Enhances ""Bolster"" effect",1,GEO
 Body,Behemoth Suit +1,Behemoth Suit +1,1,All,,1,
 Body,Blksmith. Smock,Blacksmith's Smock,1,All,,1,
@@ -423,7 +423,7 @@ Hands,Angler's Gloves,Angler's Gloves,15,All,,1,
 Hands,Arch. Gloves +3,Archmage's Gloves +3,119,BLM,Increases Elemental Magic accuracy,1,BLM
 Hands,Assim. Bazu. +1,Assimilator's Bazubands +1,119,BLU,,1,
 Hands,Aurum Gauntlets,Aurum Gauntlets,72,WAR PLD DRK BST DRG,,1,
-Hands,Azimuth Gloves +1,Azimuth Gloves +1,119,GEO,,1,
+Hands,Azimuth Gloves +2,Azimuth Gloves +2,119,GEO,,1,GEO
 Hands,Bagua Mitaines +4,Bagua Mitaines +4,119,GEO,"Enhances ""Curative Recantation"" effect",1,GEO
 Hands,Bonewrk. Cuffs,Boneworker's Cuffs,1,All,,1,
 Hands,Cab. Gauntlets +3,Caballarius Gauntlets +3,119,PLD,"Enhances ""Chivalry"" effect",1,PLD
@@ -627,7 +627,7 @@ Legs,Arch. Tonban +3,Archmage's Tonban +3,119,BLM,Increases Elemental Magic debu
 Legs,Assassin's Culottes,Assassin's Culottes,74,THF,,1,THF
 Legs,Aurum Cuisses,Aurum Cuisses,72,WAR PLD DRK BST DRG,,1,
 Legs,Aya. Cosciales +2,Ayanmo Cosciales +2,119,WHM RDM BRD BLU RUN,,1,RUN
-Legs,Azimuth Tights +1,Azimuth Tights +1,119,GEO,,1,GEO
+Legs,Azimuth Tights +2,Azimuth Tights +2,119,GEO,,1,GEO
 Legs,Bagua Pants +3,Bagua Pants +3,119,GEO,"Enhances ""Mending Halation"" effect",1,BLM GEO
 Legs,Blood Cuisses,Blood Cuisses,73,RDM PLD DRK RNG DRG BLU COR RUN,"""Fast Cast""+4; Mag. Evasion+5; ""Mag.Def.Bns.""+3",1,
 Legs,Cab. Breeches +1,Caballarius Breeches +1,119,PLD,"Enhances ""Invincible"" effect",1,
@@ -689,7 +689,7 @@ Feet,Ahosi Leggings,Ahosi Leggings,119,MNK THF RNG NIN BLU COR PUP DNC RUN,,1,DN
 Feet,Amm Greaves,Amm Greaves,119,WAR PLD DRK BST SAM NIN DRG,HP+50; VIT+10; Accuracy+15; Damage taken-2%,1,PLD
 Feet,Arch. Sabots +3,Archmage's Sabots +3,119,BLM,Increases Aspir absorption amount,1,BLM
 Feet,Aurum Sabatons,Aurum Sabatons,72,WAR PLD DRK BST DRG,,1,
-Feet,Azimuth Gaiters +2,Azimuth Gaiters +2,119,GEO,,1,GEO
+Feet,Azimuth Gaiters +3,Azimuth Gaiters +3,119,GEO,,1,GEO
 Feet,Bagua Sandals +3,Bagua Sandals +3,119,GEO,"Enhances ""Radial Arcana"" effect",1,BLM GEO
 Feet,Cab. Leggings +3,Caballarius Leggings +3,119,PLD,"Enhances ""Guardian"" effect",1,PLD
 Feet,Carmine Greaves +1,Carmine Greaves +1,119,RDM PLD DRK RNG DRG BLU COR RUN,Accuracy+12; DEX+12; MND+20,1,DRK

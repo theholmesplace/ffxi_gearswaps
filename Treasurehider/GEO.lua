@@ -163,7 +163,7 @@ function get_sets()
         sub="Genmei Shield",          -- PDT-10
         range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Azimuth Hood +3",       -- DT-12 (slot was empty)
-        body="Shamash Robe",          -- PDT-10, Refresh+3
+        body="Shamash Robe",          -- PDT-10, Refresh+3 (Azimuth Coat +1 is only Refresh+2 with no DT)
         hands="Bagua Mitaines +4",    -- Refresh (+2 at +3)
         legs="Nyame Flanchard",       -- DT-8, DEF/Evasion/VIT/Magic Evasion
         feet="Geomancy Sandals +3",   -- Movement speed +18% (slot was empty)
@@ -488,7 +488,7 @@ function get_sets()
 	-- For Indi Spells
     sets.midcast.indi = set_combine(sets.midcast.geo,{
 		legs="Bagua Pants +3",  -- Indicolure duration +21
-		-- feet="Azimuth Gaiters +1", -- Indi duration; not in your export (check slips) so feet stay Nyame
+		feet="Azimuth Gaiters +1", -- Indicolure duration +20, PDT-4. Feet add no Geomancy skill, so skill stays ~924 (cap 900).
         back="Lifestream Cape", -- Geomancy skill + Indi duration (Nantosuelta's pet-regen cape adds nothing to an Indi)
     })
 
@@ -547,7 +547,7 @@ function get_sets()
 		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Geomancy Galero +3",
         body="Geomancy Tunic +4",
-        hands="Geomancy Mitaines +3",
+        hands="Geomancy Mitaines +3", -- M.Acc+48 and keeps the 5-piece Geomancy set bonus; beats Azimuth Gloves +1 (M.Acc+27, Enfeebling skill+18)
         legs="Geomancy Pants +3",
         feet="Geomancy Sandals +3",
         neck="Erra Pendant",
@@ -580,7 +580,7 @@ function get_sets()
         head="Bagua Galero +3", -- Drain/Aspir potency +35
         body="Geomancy Tunic +4", -- Dark Magic skill +22
         hands="Jhakri Cuffs +2",
-        legs="Geomancy Pants +3",
+        legs="Azimuth Tights +1", -- Dark Magic skill +20: Drain/Aspir potency scales with dark skill (Geomancy Pants have none)
         feet="Jhakri Pigaches +2",
         neck="Erra Pendant",
         ear1="Hirudinea Earring",

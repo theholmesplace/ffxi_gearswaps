@@ -3,7 +3,7 @@
 Snapshot from the GearSwap export of 2026-11-30 (all bags GearSwap can see: inventory, wardrobes, safe, storage, locker, satchel, sack, case).
 Items stored on **Porter Moogle storage slips are not included** — you own 18 slips, so older AF/Relic/Empyrean pieces may be there.
 
-Equipment: **742** pieces (737 distinct; Null Shawl added by hand 2026-12-09). Machine-readable copy: [`inventory.csv`](inventory.csv).
+Equipment: **746** pieces (741 distinct; Null Shawl added by hand 2026-12-09, Azimuth Coat/Gloves/Tights/Gaiters +1 added 2026-12-14). Machine-readable copy: [`inventory.csv`](inventory.csv).
 
 Columns: **iLv** = item level (for weapons that share a name across upgrade stages, such as Relic, Mythic and Empyrean weapons, this shows the highest stage); **Jobs** = who can equip it; **Main LUAs** = which of your main-job LUAs reference it (blank = none of DRK/GEO/DNC/THF/RUN/PLD/BLM use it).
 
@@ -372,7 +372,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Tuisto Earring | 99 | All |  | DRK PLD RUN |
 | Wicce Earring +2 | 99 | BLM | System: 1 ID: 1676 Val: 0; Mag. Acc.+19; Enmity-9; INT+13 MND+13 | BLM |
 
-## Body (83)
+## Body (84)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -382,6 +382,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Arch. Coat +3 | 119 | BLM | Enhances "Manafont" effect | BLM |
 | Armada Hauberk | 73 | WAR DRK BST | "Dbl.Atk."+2; "Subtle Blow"+5; "Store TP"+3 |  |
 | Aurum Cuirass | 72 | WAR PLD DRK BST DRG |  |  |
+| Azimuth Coat +1 | 119 | GEO | Refresh+2, MAB/M.Acc+23, Elemental skill+18 (added 2026-12-14) |  |
 | Bagua Tunic +3 | 119 | GEO | Enhances "Bolster" effect | GEO |
 | Behemoth Suit +1 | 1 | All |  |  |
 | Blksmith. Smock | 1 | All |  |  |
@@ -460,7 +461,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Wyrmking Suit +1 | 1 | All |  |  |
 | Ziamet Peti | 1 | All |  |  |
 
-## Hands (65)
+## Hands (66)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -472,6 +473,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Arch. Gloves +3 | 119 | BLM | Increases Elemental Magic accuracy | BLM |
 | Assim. Bazu. +1 | 119 | BLU |  |  |
 | Aurum Gauntlets | 72 | WAR PLD DRK BST DRG |  |  |
+| Azimuth Gloves +1 | 119 | GEO | M.Acc+27, Enfeebling skill+18 (added 2026-12-14) |  |
 | Bagua Mitaines +4 | 119 | GEO | Enhances "Curative Recantation" effect | GEO |
 | Bonewrk. Cuffs | 1 | All |  |  |
 | Cab. Gauntlets +3 | 119 | PLD | Enhances "Chivalry" effect | PLD |
@@ -683,7 +685,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Windbuffet Belt +1 | 99 | All |  | DRK RUN |
 | Yamabuki-no-Obi | 99 | 13 jobs |  | BLM GEO RUN |
 
-## Legs (62)
+## Legs (63)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -694,6 +696,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Assassin's Culottes | 74 | THF |  | THF |
 | Aurum Cuisses | 72 | WAR PLD DRK BST DRG |  |  |
 | Aya. Cosciales +2 | 119 | WHM RDM BRD BLU RUN |  | RUN |
+| Azimuth Tights +1 | 119 | GEO | Dark Magic skill+20, MAB/M.Acc+20 (added 2026-12-14) | GEO |
 | Bagua Pants +3 | 119 | GEO | Enhances "Mending Halation" effect | BLM GEO |
 | Blood Cuisses | 73 | RDM PLD DRK RNG DRG BLU COR RUN | "Fast Cast"+4; Mag. Evasion+5; "Mag.Def.Bns."+3 |  |
 | Cab. Breeches +1 | 119 | PLD | Enhances "Invincible" effect |  |
@@ -750,7 +753,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Wicce Chausses | 109 | BLM |  |  |
 | Ziamet Salvars | 1 | All |  |  |
 
-## Feet (59)
+## Feet (60)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -760,6 +763,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Amm Greaves | 119 | WAR PLD DRK BST SAM NIN DRG | HP+50; VIT+10; Accuracy+15; Damage taken-2% | PLD |
 | Arch. Sabots +3 | 119 | BLM | Increases Aspir absorption amount | BLM |
 | Aurum Sabatons | 72 | WAR PLD DRK BST DRG |  |  |
+| Azimuth Gaiters +1 | 119 | GEO | Indicolure duration+20, PDT-4 (added 2026-12-14) | GEO |
 | Bagua Sandals +3 | 119 | GEO | Enhances "Radial Arcana" effect | BLM GEO |
 | Cab. Leggings +3 | 119 | PLD | Enhances "Guardian" effect | PLD |
 | Carmine Greaves +1 | 119 | RDM PLD DRK RNG DRG BLU COR RUN | Accuracy+12; DEX+12; MND+20 | DRK |

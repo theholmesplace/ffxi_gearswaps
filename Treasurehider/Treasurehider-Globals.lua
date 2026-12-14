@@ -78,7 +78,7 @@ function define_global_sets()
 	gear.Taeon_FC_body = {name="Taeon Tabard", augments={'Accuracy+20 Attack+20','Spell interruption rate down -9%','Phalanx +3',}}
 
     gear.Taeon_Phalanx_body = {name="Taeon Tabard", augments={'Accuracy+20 Attack+20','Spell interruption rate down -9%','Phalanx +3',}}
-    gear.Taeon_Phalanx_hands = {name="Taeon Gloves", augments={'Mag. Evasion+19','Spell interruption rate down -10%','Phalanx +3',}}
+    gear.Taeon_Phalanx_hands = {name="Taeon Gloves", augments={'Accuracy+22','Phalanx +3',}} -- matches owned pair (was MEva+19/SIRD-10 roll, not owned)
     gear.Taeon_Phalanx_legs = {name="Taeon Tights", augments={'Accuracy+20 Attack+20','"Cure" potency +3%','Phalanx +3',}}
     gear.Taeon_Phalanx_feet = {name="Taeon Boots", augments={'Accuracy+18 Attack+18','Spell interruption rate down -9%','Phalanx +3',}}
 

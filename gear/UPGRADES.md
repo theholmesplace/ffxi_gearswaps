@@ -49,9 +49,7 @@ These are my judgment calls about what gives the most value. I verified every it
 4. Amalric Gages +1 is owned but unused by BLM.lua.
 
 ### GEO
-1. **Azimuth Gloves and Tights +2 → +3.** As of 2026-12-15 you have Hood +3, Coat +3, Gaiters +3 (capped) and Gloves/Tights at +2. In GEO.lua now: Coat +3 in both idle sets (Refresh+4, replacing Shamash Robe; idle DT still capped) and nukes; Gaiters +3 in the Geo/Indi midcast (Indi duration +30, DT-11), melee and nukes; Gloves/Tights +2 in nukes (Magic Damage on every piece), Gloves in enfeebling and melee, Tights in Drain/Aspir. Next steps, best first (game item text):
-   - **Tights +3**: Magic Burst Damage+15 (vs +10). Close to Ea Slops +1 for magic bursts; test before swapping.
-   - **Gloves +3**: DT-12%, M.Acc+62, Enfeebling skill+28. Small step over +2.
+1. **Azimuth set: done.** As of 2026-12-15 Hood, Coat, Gloves, Tights and Gaiters are all +3 (the cap). In GEO.lua: Coat in both idle sets (Refresh+4) and nukes; Hood/Gaiters in Geo/Indi midcast; all five in nukes; Gloves in enfeebling and melee; Tights in Drain/Aspir. Tights +3 stays out of the magic burst set because the Ea pieces already hit the 40% MB damage cap and add MB damage II.
 2. **Azimuth Earring +1 → +2.**
 3. **A second Nantosuelta's Cape** (you have one, the pet Regen version). Typical builds also use a Fast Cast or nuking version.
 4. AF and Relic pieces +3 → +4 (you already have the Tunic and Mitaines at +4).

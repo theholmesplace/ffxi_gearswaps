@@ -230,7 +230,7 @@ function get_sets()
 		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Nyame Helm",
         body="Nyame Mail",
-        hands="Azimuth Gloves +2",    -- DT-11 and Acc+52 (Nyame: DT-7, Acc+40)
+        hands="Azimuth Gloves +3",    -- DT-12 and Acc+62 (Nyame: DT-7, Acc+40)
 		legs="Nyame Flanchard",
         feet="Azimuth Gaiters +3",    -- DT-11 and Acc+60 (Nyame: DT-7, Acc+40)
         neck="Bathy Choker +1",       -- Subtle Blow+11: less TP for the mob (was Combatant's Torque)
@@ -505,8 +505,8 @@ function get_sets()
 		sub="Ammurapi Shield",
 		head="Azimuth Hood +3", -- MAB+51, Magic Damage+31, M.Acc+61 (vs Bagua Galero MAB+49)
 		body="Azimuth Coat +3",   -- MAB+59, M.Acc+64, Magic Damage+34, Elemental skill+28, INT+50, MBD II+5 (Amalric Doublet: no Magic Damage)
-		hands="Azimuth Gloves +2", -- MAB+47, M.Acc+52, Magic Damage+22, DT-11 (Amalric Gages: no Magic Damage, M.Acc only 20)
-		legs="Azimuth Tights +2", -- MAB+53, M.Acc+53, Magic Damage+23, INT+50 (Bagua Pants: MAB+51, no Magic Damage)
+		hands="Azimuth Gloves +3", -- MAB+52, M.Acc+62, Magic Damage+32, DT-12 (Amalric Gages: no Magic Damage, M.Acc only 20)
+		legs="Azimuth Tights +3", -- MAB+58, M.Acc+63, Magic Damage+33, INT+55 (Bagua Pants: MAB+51, no Magic Damage)
 		feet="Azimuth Gaiters +3", -- MAB+50, M.Acc+60, Magic Damage+30, DT-11 (Bagua Sandals: MAB+48, no Magic Damage)
 		neck="Sibyl Scarf",
 		waist="Orpheus's Sash",
@@ -518,6 +518,7 @@ function get_sets()
 		hands="Bagua Mitaines +4", -- Magic Burst damage +12 (at +3), MAB+50
 		legs="Ea Slops +1",
 		-- Mujin Band isn't owned; ring stays Locus Ring
+		-- Azimuth Tights +3 (MB damage+15) stays out: Ea Hat/Houppe/Slops + Mitaines + Locus already reach the 40% MB damage cap, and the Ea pieces add MB damage II+24, which has no cap
 	})
     sets.midcast.nuking.acc = set_combine(sets.midcast.nuking.normal,{
 		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
@@ -536,7 +537,7 @@ function get_sets()
 		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Geomancy Galero +3",
         body="Geomancy Tunic +4",
-        hands="Azimuth Gloves +2",    -- M.Acc+52, Enfeebling skill+23, DT-11 (see MND set note)
+        hands="Azimuth Gloves +3",    -- M.Acc+62, Enfeebling skill+28, DT-12 (see MND set note)
         legs="Geomancy Pants +3",
         feet="Geomancy Sandals +3",
         neck="Bagua Charm +2",
@@ -553,7 +554,7 @@ function get_sets()
 		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Geomancy Galero +3",
         body="Geomancy Tunic +4",
-        hands="Azimuth Gloves +2",    -- M.Acc+52 + Enfeebling skill+23 + DT-11. Outweighs Geomancy Mitaines (M.Acc+48) plus the one Geomancy set-bonus step you give up
+        hands="Azimuth Gloves +3",    -- M.Acc+62 + Enfeebling skill+28 + DT-12. Outweighs Geomancy Mitaines (M.Acc+48) plus the one Geomancy set-bonus step you give up
         legs="Geomancy Pants +3",
         feet="Geomancy Sandals +3",
         neck="Erra Pendant",
@@ -586,7 +587,7 @@ function get_sets()
         head="Bagua Galero +3", -- Drain/Aspir potency +35
         body="Geomancy Tunic +4", -- Dark Magic skill +22
         hands="Jhakri Cuffs +2",
-        legs="Azimuth Tights +2", -- Dark Magic skill +25, M.Acc+53: Drain/Aspir potency scales with dark skill (Geomancy Pants have none)
+        legs="Azimuth Tights +3", -- Dark Magic skill +30, M.Acc+63: Drain/Aspir potency scales with dark skill (Geomancy Pants have none)
         feet="Jhakri Pigaches +2",
         neck="Erra Pendant",
         ear1="Hirudinea Earring",

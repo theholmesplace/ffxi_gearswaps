@@ -421,7 +421,7 @@ Hands,Angler's Gloves,Angler's Gloves,15,All,,1,
 Hands,Arch. Gloves +3,Archmage's Gloves +3,119,BLM,Increases Elemental Magic accuracy,1,BLM
 Hands,Assim. Bazu. +1,Assimilator's Bazubands +1,119,BLU,,1,
 Hands,Aurum Gauntlets,Aurum Gauntlets,72,WAR PLD DRK BST DRG,,1,
-Hands,Azimuth Gloves +2,Azimuth Gloves +2,119,GEO,,1,GEO
+Hands,Azimuth Gloves +3,Azimuth Gloves +3,119,GEO,,1,GEO
 Hands,Bagua Mitaines +4,Bagua Mitaines +4,119,GEO,"Enhances ""Curative Recantation"" effect",1,GEO
 Hands,Bonewrk. Cuffs,Boneworker's Cuffs,1,All,,1,
 Hands,Cab. Gauntlets +3,Caballarius Gauntlets +3,119,PLD,"Enhances ""Chivalry"" effect",1,PLD
@@ -625,7 +625,7 @@ Legs,Arch. Tonban +3,Archmage's Tonban +3,119,BLM,Increases Elemental Magic debu
 Legs,Assassin's Culottes,Assassin's Culottes,74,THF,,1,THF
 Legs,Aurum Cuisses,Aurum Cuisses,72,WAR PLD DRK BST DRG,,1,
 Legs,Aya. Cosciales +2,Ayanmo Cosciales +2,119,WHM RDM BRD BLU RUN,,1,RUN
-Legs,Azimuth Tights +2,Azimuth Tights +2,119,GEO,,1,GEO
+Legs,Azimuth Tights +3,Azimuth Tights +3,119,GEO,,1,GEO
 Legs,Bagua Pants +3,Bagua Pants +3,119,GEO,"Enhances ""Mending Halation"" effect",1,BLM GEO
 Legs,Blood Cuisses,Blood Cuisses,73,RDM PLD DRK RNG DRG BLU COR RUN,"""Fast Cast""+4; Mag. Evasion+5; ""Mag.Def.Bns.""+3",1,
 Legs,Cab. Breeches +1,Caballarius Breeches +1,119,PLD,"Enhances ""Invincible"" effect",1,

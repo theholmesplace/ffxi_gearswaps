@@ -724,7 +724,7 @@ function init_gear_sets()
     sets.engaged.DW = set_combine(sets.engaged, {
         ear1="Eabani Earring",
         ear2="Suppanomimi",
-        hands="Emicho Gauntlets",
+        hands={ name="Emi. Gauntlets +1", augments={'HP+65','DEX+12','Accuracy+20',}}, -- was "Emicho Gauntlets" (NQ, not owned)
         waist="Patentia Sash",
         legs="Carmine Cuisses +1",
     })

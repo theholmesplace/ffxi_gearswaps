@@ -152,19 +152,12 @@ function get_sets()
     RELIC.Feet		=	"Arch. Sabots +3"
 
     --Wicce's
-    -- Wicce +3 (being reforged). Each line falls back to the piece you already use until you flip it to true.
-    -- A missing item makes GearSwap print "Failed to equip" and leave whatever was on, so keep a piece false until it's done.
-    wicce3 = {head=true, body=true, hands=true, legs=true, feet=true}
+    -- Wicce +3 (all five pieces)
     EMPY.Head		=	"Wicce Petasos +3"
     EMPY.Body		=	"Wicce Coat +3"
     EMPY.Hands		=	"Wicce Gloves +3"
     EMPY.Legs		=	"Wicce Chausses +3"
     EMPY.Feet		=	"Wicce Sabots +3"
-    -- W('head', "Arch. Petasos +3") -> Wicce head +3 if wicce3.head is true, otherwise the fallback
-    function W(slot, fallback)
-        if wicce3[slot] then return EMPY[slot:sub(1,1):upper()..slot:sub(2)] end
-        return fallback
-    end
 
     -- Capes:
     -- Toutatis's and such
@@ -184,7 +177,7 @@ function get_sets()
         main="Contemplator +1",			-- Refresh+1~2 (Unity)
         sub="Mensch Strap +1",			--5/0
         ammo="Staunch Tathlum +1",		--3/3
-        head=W('head', "Nyame Helm"),	--11/11 Wicce +3 (Nyame Helm 7/7 until then)
+        head=EMPY.Head,	--11/11 Wicce +3
         body="Shamash Robe",			--10/0, Refresh+3
         hands="Volte Gloves",			-- Refresh+1
         legs="Nyame Flanchard",			--8/8 (replaces Volte Brais Refresh+1; needed for MDT)
@@ -321,7 +314,7 @@ function get_sets()
     -- Elemental magic casting time - stacks with FC
     sets.precast.elemental = set_combine(sets.precast.casting,{
 		ear2="Barkaro. Earring",		-- Elemental casting time -3%
-		head=W('head', "Amalric Coif +1"),	-- Wicce +3: elemental casting time -18% and DT-11 (Coif gives FC+11)
+		head=EMPY.Head,	-- Wicce +3: elemental casting time -18% and DT-11 (Coif gives FC+11)
     })
   
     -- Stoneskin casting time -, works off of enhancing -
@@ -378,11 +371,11 @@ function get_sets()
 		main="Daybreak",				-- M.Dmg+241 MAB+40 M.Acc+40 (beats Septoptic +1: M.Dmg+124 MAB+16)
 		sub="Ammurapi Shield",			-- MAB+38 M.Acc+38 INT+13
 		ammo="Ghastly Tathlum +1",		-- Magic Damage+11
-        head=W('head', "Archmage's Petasos +3"),	-- Wicce +3: MAB+51 M.Dmg+31 M.Acc+61 skill+35 DT-11
+        head=EMPY.Head,	-- Wicce +3: MAB+51 M.Dmg+31 M.Acc+61 skill+35 DT-11
         body="Spaekona's Coat +3",		-- M.Dmg+48 M.Acc+55 and returns 2% of damage as MP (guide's free-nuke body)
-        hands=W('hands', "Archmage's Gloves +3"),	-- Wicce +3: MAB+57 M.Dmg+32 M.Acc+62, magic crit +13%/+13%, DT-13
-        legs=W('legs', "Archmage's Tonban +3"),		-- Wicce +3: INT+53 MAB+58 M.Dmg+33 M.Acc+63
-        feet=W('feet', "Archmage's Sabots +3"),		-- Wicce +3: MAB+50 M.Dmg+30 M.Acc+60 DT-11
+        hands=EMPY.Hands,	-- Wicce +3: MAB+57 M.Dmg+32 M.Acc+62, magic crit +13%/+13%, DT-13
+        legs=EMPY.Legs,		-- Wicce +3: INT+53 MAB+58 M.Dmg+33 M.Acc+63
+        feet=EMPY.Feet,		-- Wicce +3: MAB+50 M.Dmg+30 M.Acc+60 DT-11
         neck="Src. Stole +2",			-- M.Acc+30 MAB+7 INT+15 (Incanter's Torque was only skill+10)
         ear1="Regal Earring",			-- INT+10 MAB+7 (Barkarole is INT+3 MAB+8)
         ear2="Wicce Earring +2",
@@ -394,12 +387,11 @@ function get_sets()
 	-- Magic Burst (BG Wiki guide BiS is Ea Hat +1, Wicce Coat +3, Agwu's Gages, Wicce Chausses +3, Agwu's Pigaches).
 	-- MB Damage I caps at 40%. With Wicce: Stole 10 + Ea Hat 7 + Wicce legs 15 + Jhakri feet 7 = 39.
 	-- MB Damage II (no cap): Ea Hat 7 + Wicce Coat 5 + Spae. Gloves 8 = 20, plus far more MAB/M.Dmg than the Ea body/legs.
-	-- Before the Wicce pieces are done, the fallbacks (Ea Houppe/Ea Slops) give MBD I 41 / MBD II 32.
 	sets.midcast.MB.normal = set_combine(sets.midcast.nuking.normal, {
 		head="Ea Hat +1",
-		body=W('body', "Ea Houppe. +1"),	-- Wicce +3: MAB+59 M.Dmg+34 MBD II+5 INT+50
+		body=EMPY.Body,	-- Wicce +3: MAB+59 M.Dmg+34 MBD II+5 INT+50
 		hands="Spae. Gloves +3",		-- MBD II+8 (Arch. Gloves' MBD+20 would be wasted over the cap)
-		legs=W('legs', "Ea Slops +1"),		-- Wicce +3: MBD+15
+		legs=EMPY.Legs,		-- Wicce +3: MBD+15
 		feet="Jhakri Pigaches +2",		-- MBD+7 to reach the cap
 	})
     sets.midcast.nuking.acc = set_combine(sets.midcast.nuking.normal,{
@@ -425,8 +417,8 @@ function get_sets()
         head="Spaekona's Petasos +3",
         body="Spaekona's Coat +3",
         hands="Spaekona's Gloves +3",
-        legs=W('legs', "Spaekona's Tonban +3"),		-- Wicce +3: M.Acc+63 and magic effect duration +50 (guide's enfeebling legs)
-        feet=W('feet', "Spaekona's Sabots +2"),		-- Wicce +3: M.Acc+60 (guide's enfeebling feet)
+        legs=EMPY.Legs,		-- Wicce +3: M.Acc+63 and magic effect duration +50 (guide's enfeebling legs)
+        feet=EMPY.Feet,		-- Wicce +3: M.Acc+60 (guide's enfeebling feet)
         neck="Src. Stole +2",			-- M.Acc+30 (was Incanter's, skill+10)
         ear1="Regal Earring",
         ear2="Wicce Earring +2",		-- M.Acc+19 INT/MND+13 (was Barkarole)

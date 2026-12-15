@@ -661,6 +661,10 @@ function idle()
     if player.mpp < 51 then
         equip(sets.me.latent_refresh)          
     end
+    -- Still running after a cast: keep the movement piece on
+    if automove and not runspeed.value and player.status == 'Idle' then
+        equip(sets.me.movespeed)
+    end
 end
  
 function status_change(new,old)
@@ -738,6 +742,10 @@ function lockMainHand( meleeing )
 end 
  
 function self_command(command)
+    if command == 'automove on' or command == 'automove off' then
+        handle_automove(command:sub(10))
+        return
+    end
     hud_command(command) 
     local commandArgs = command
      
@@ -977,5 +985,45 @@ function selectSCElement()
     elseif last_skillchain.english == "Impaction" then
         selectedElement = "Lightning"
         elements:set(selectedElement)
+    end
+end
+
+-------------------------------------------------------------------------------------------------------------------
+-- Auto movement gear (added 2026-12-15)
+-- While you run and are idle, sets.me.movespeed goes on; when you stop, your idle set comes back.
+-- Works on its own (it watches your position), so GearInfo isn't needed. The Alt-F9 lock still wins:
+-- with the lock on, the movement piece stays on all the time, exactly as before.
+-------------------------------------------------------------------------------------------------------------------
+automove = false
+local automove_sent = false
+local automove_last = nil
+local automove_clock = 0
+
+windower.register_event('prerender', function()
+    local now = os.clock()
+    if now - automove_clock < 0.25 then return end
+    automove_clock = now
+    local me = windower.ffxi.get_mob_by_target('me')
+    if not me then automove_last = nil return end
+    local moving = false
+    if automove_last then
+        local dx, dy = me.x - automove_last.x, me.y - automove_last.y
+        moving = (dx * dx + dy * dy) > 0.01
+    end
+    automove_last = {x = me.x, y = me.y}
+    if moving ~= automove_sent then
+        automove_sent = moving
+        windower.send_command('gs c automove ' .. (moving and 'on' or 'off'))
+    end
+end)
+
+function handle_automove(state_word)
+    automove = (state_word == 'on')
+    if runspeed.value then return end                       -- Alt-F9 lock already has the piece on
+    if midaction() or player.status ~= 'Idle' then return end
+    if automove then
+        equip(sets.me.movespeed)
+    else
+        idle()
     end
 end

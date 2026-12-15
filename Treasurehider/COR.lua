@@ -106,6 +106,7 @@ function init_gear_sets()
     -- best() picks the highest version you are carrying in inventory or a wardrobe; a piece you don't carry
     -- is left out of every set, and its name is printed in chat once at load.
     -- GearSwap can't see storage slips: take the gear out of the slip first, then //gs reload.
+    local res = require('resources') -- GearSwap has no global res unless the job file loads it
     local carried = {}
     local bags = windower.ffxi.get_items()
     for _,bag in ipairs({'inventory','wardrobe','wardrobe2','wardrobe3','wardrobe4','wardrobe5','wardrobe6','wardrobe7','wardrobe8'}) do

@@ -50,6 +50,7 @@ function get_sets()
 	--Artifact / Relic / Empyrean--
 	-- Picks the best version of each piece you are carrying (inventory or any wardrobe).
 	-- GearSwap can't see storage slips: take the gear out of the slip first, then //gs reload.
+	local res = require('resources') -- GearSwap has no global res unless the job file loads it
 	local carried = {}
 	local bags = windower.ffxi.get_items()
 	for _,bag in ipairs({'inventory','wardrobe','wardrobe2','wardrobe3','wardrobe4','wardrobe5','wardrobe6','wardrobe7','wardrobe8'}) do

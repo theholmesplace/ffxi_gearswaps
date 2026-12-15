@@ -156,14 +156,15 @@ function get_sets()
 	-- sets starting with sets.pan means you DO have a luopan currently out.
 
     -- Your idle set when you DON'T have a luopan out
-    -- DT ~57 in game (over the 50 cap); Nyame legs kept for their Defense, Evasion, VIT and Magic Evasion.
-    -- Refresh: Shamash +3, Bagua Mitaines, Stikini +1. Gishdubar: received Refresh lasts longer.
+    -- DT: PDT-57 (Genmei 10, Hood 12, Nyame 8, Loricate 6, Azimuth ear 5, Murky 10, Moonlight 6), MDT-50 (same minus Genmei, plus Etiolation 3). Both at the 50 cap.
+    -- Nyame legs kept for their Defense, Evasion, VIT and Magic Evasion.
+    -- Refresh: Azimuth Coat +4, Bagua Mitaines, Stikini +1. Gishdubar: received Refresh lasts longer.
     sets.me.idle.normal = {
         main="Idris",
         sub="Genmei Shield",          -- PDT-10
         range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
         head="Azimuth Hood +3",       -- DT-12 (slot was empty)
-        body="Shamash Robe",          -- PDT-10, Refresh+3 (Azimuth Coat +2 is also Refresh+3 but has no DT)
+        body="Azimuth Coat +3",       -- Refresh+4 (Shamash Robe: Refresh+3, PDT-10; PDT is over the cap without it)
         hands="Bagua Mitaines +4",    -- Refresh (+2 at +3)
         legs="Nyame Flanchard",       -- DT-8, DEF/Evasion/VIT/Magic Evasion
         feet="Geomancy Sandals +3",   -- Movement speed +18% (slot was empty)
@@ -195,6 +196,8 @@ function get_sets()
     -- Luopan's Out --  notice sets.pan 
     -- This is the base for all perpetuation scenarios, as seen below
     -- Priority: Luopan DT cap (-87.5%, reached by Idris + Geomancy Mitaines), then Luopan regen, then your own DT.
+    -- Your DT: PDT-69 (Genmei 10, Hood 12, Loricate 6, Alabaster 5, Azimuth ear 5, Mitaines 3, Murky 10, Defending 10, Nyame 8),
+    -- MDT-56 (same minus Genmei and Mitaines). Both at the 50 cap. Refresh+4 from the Coat (was +5 from Shamash and two Stikinis, but DT was under the cap).
     sets.pan.idle.normal = {
         main="Idris",
         sub="Genmei Shield",          -- PDT-10
@@ -203,10 +206,10 @@ function get_sets()
         neck="Loricate Torque +1",    -- DT-6 (was Bagua Charm, which only matters while casting)
         ear1="Alabaster Earring",     -- DT (replaces Sanare, which is magic DT only)
         ear2="Azimuth Earring +1",    -- DT-5
-		body="Shamash Robe",          -- PDT-10, Refresh+3
+		body="Azimuth Coat +3",       -- Refresh+4 (Shamash Robe: Refresh+3, PDT-10)
         hands="Geomancy Mitaines +3", -- Luopan DT-13, PDT-3
-		ring1={name="Stikini Ring +1", bag="wardrobe4"}, -- Refresh+1 (DT was 59% in game; ~49% without Murky)
-		ring2={name="Stikini Ring +1", bag="wardrobe5"}, -- Refresh+1
+		ring1="Murky Ring",           -- DT-10 (replaces a Stikini: without it PDT was 49 and MDT 36)
+		ring2="Defending Ring",       -- DT-10 (replaces the other Stikini: magic DT needs it to reach 50; the cape and sandals keep their luopan Regen)
         back="Nantosuelta's Cape",    -- Pet Regen
         waist="Isa Belt",
         legs="Nyame Flanchard",       -- DT-8
@@ -501,7 +504,7 @@ function get_sets()
 		main="Idris", -- Bunzi's Rod isn't owned, so the precast weapon was staying on
 		sub="Ammurapi Shield",
 		head="Azimuth Hood +3", -- MAB+51, Magic Damage+31, M.Acc+61 (vs Bagua Galero MAB+49)
-		body="Azimuth Coat +2",   -- MAB+54, M.Acc+54, Magic Damage+24, Elemental skill+23, INT+45 (Amalric Doublet: no Magic Damage)
+		body="Azimuth Coat +3",   -- MAB+59, M.Acc+64, Magic Damage+34, Elemental skill+28, INT+50, MBD II+5 (Amalric Doublet: no Magic Damage)
 		hands="Azimuth Gloves +2", -- MAB+47, M.Acc+52, Magic Damage+22, DT-11 (Amalric Gages: no Magic Damage, M.Acc only 20)
 		legs="Azimuth Tights +2", -- MAB+53, M.Acc+53, Magic Damage+23, INT+50 (Bagua Pants: MAB+51, no Magic Damage)
 		feet="Azimuth Gaiters +3", -- MAB+50, M.Acc+60, Magic Damage+30, DT-11 (Bagua Sandals: MAB+48, no Magic Damage)

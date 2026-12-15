@@ -3,7 +3,7 @@
 Snapshot from the GearSwap export of 2026-11-30 (all bags GearSwap can see: inventory, wardrobes, safe, storage, locker, satchel, sack, case).
 Items stored on **Porter Moogle storage slips are not included** — you own 18 slips, so older AF/Relic/Empyrean pieces may be there.
 
-Equipment: **749** pieces (744 distinct; Null Shawl added by hand 2026-12-09, Chango, Ephramad's Ring, Duty Cyclas and Horos Tights +4 added 2026-12-14 from the Guildwork obtained-items log; Azimuth Coat/Gloves/Tights +2 and Gaiters +3 updated by hand 2026-12-14). Machine-readable copy: [`inventory.csv`](inventory.csv).
+Equipment: **749** pieces (744 distinct; Null Shawl added by hand 2026-12-09, Chango, Ephramad's Ring, Duty Cyclas and Horos Tights +4 added 2026-12-14 from the Guildwork obtained-items log; Azimuth Coat/Gloves/Tights +2 and Gaiters +3 updated by hand 2026-12-14, Coat +3 on 2026-12-15). Machine-readable copy: [`inventory.csv`](inventory.csv).
 
 Columns: **iLv** = item level (for weapons that share a name across upgrade stages, such as Relic, Mythic and Empyrean weapons, this shows the highest stage); **Jobs** = who can equip it; **Main LUAs** = which of your main-job LUAs reference it (blank = none of DRK/GEO/DNC/THF/RUN/PLD/BLM use it).
 
@@ -383,7 +383,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Arch. Coat +3 | 119 | BLM | Enhances "Manafont" effect | BLM |
 | Armada Hauberk | 73 | WAR DRK BST | "Dbl.Atk."+2; "Subtle Blow"+5; "Store TP"+3 |  |
 | Aurum Cuirass | 72 | WAR PLD DRK BST DRG |  |  |
-| Azimuth Coat +2 | 119 | GEO | Refresh+3, MAB+54, M.Acc+54, Magic Damage+24, MBD II+4 (2026-12-14) | GEO |
+| Azimuth Coat +3 | 119 | GEO | Refresh+4, MAB+59, M.Acc+64, Magic Damage+34, MBD II+5 (2026-12-15) | GEO |
 | Bagua Tunic +3 | 119 | GEO | Enhances "Bolster" effect | GEO |
 | Behemoth Suit +1 | 1 | All |  |  |
 | Blksmith. Smock | 1 | All |  |  |
@@ -549,7 +549,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Confectioner's Ring | 1 | All |  |  |
 | Craftmaster's Ring | 1 | All |  |  |
 | Crepuscular Ring | 99 | All |  |  |
-| Defending Ring | 70 | All |  | BLM RUN |
+| Defending Ring | 70 | All |  | BLM GEO RUN |
 | Dim. Ring (Mea) | 99 | All |  | DNC DRK RUN THF |
 | Duck Ring | 1 | All |  |  |
 | Echad Ring | 1 | All |  | DNC DRK THF |

@@ -49,8 +49,7 @@ These are my judgment calls about what gives the most value. I verified every it
 4. Amalric Gages +1 is owned but unused by BLM.lua.
 
 ### GEO
-1. **Azimuth Coat, Gloves and Tights +2 → +3.** As of 2026-12-14 you have Hood +3, Gaiters +3 (capped) and the rest at +2. In GEO.lua now: Gaiters +3 in the Geo/Indi midcast (Indi duration +30, DT-11), melee and nukes; Coat/Gloves/Tights +2 in nukes (Magic Damage on every piece), Gloves in enfeebling and melee, Tights in Drain/Aspir. Next steps, best first (game item text):
-   - **Coat +3**: Refresh+4 (vs +3 at +2). It would beat Shamash Robe in the no-luopan idle set (+1 refresh), because that set's physical DT is ~17% over the cap, so losing Shamash's PDT-10 costs nothing.
+1. **Azimuth Gloves and Tights +2 → +3.** As of 2026-12-15 you have Hood +3, Coat +3, Gaiters +3 (capped) and Gloves/Tights at +2. In GEO.lua now: Coat +3 in both idle sets (Refresh+4, replacing Shamash Robe; idle DT still capped) and nukes; Gaiters +3 in the Geo/Indi midcast (Indi duration +30, DT-11), melee and nukes; Gloves/Tights +2 in nukes (Magic Damage on every piece), Gloves in enfeebling and melee, Tights in Drain/Aspir. Next steps, best first (game item text):
    - **Tights +3**: Magic Burst Damage+15 (vs +10). Close to Ea Slops +1 for magic bursts; test before swapping.
    - **Gloves +3**: DT-12%, M.Acc+62, Enfeebling skill+28. Small step over +2.
 2. **Azimuth Earring +1 → +2.**

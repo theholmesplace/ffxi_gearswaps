@@ -336,7 +336,7 @@ Body,Anhur Robe,Anhur Robe,90,WHM BLM RDM BRD SMN PUP SCH GEO,,1,
 Body,Arch. Coat +3,Archmage's Coat +3,119,BLM,"Enhances ""Manafont"" effect",1,BLM
 Body,Armada Hauberk,Armada Hauberk,73,WAR DRK BST,"""Dbl.Atk.""+2; ""Subtle Blow""+5; ""Store TP""+3",1,
 Body,Aurum Cuirass,Aurum Cuirass,72,WAR PLD DRK BST DRG,,1,
-Body,Azimuth Coat +2,Azimuth Coat +2,119,GEO,,1,GEO
+Body,Azimuth Coat +3,Azimuth Coat +3,119,GEO,,1,GEO
 Body,Bagua Tunic +3,Bagua Tunic +3,119,GEO,"Enhances ""Bolster"" effect",1,GEO
 Body,Behemoth Suit +1,Behemoth Suit +1,1,All,,1,
 Body,Blksmith. Smock,Blacksmith's Smock,1,All,,1,
@@ -492,7 +492,7 @@ Ring,Chirich Ring +1,Chirich Ring +1,99,All,,2,BLM DNC DRK GEO PLD THF
 Ring,Confectioner's Ring,Confectioner's Ring,1,All,,1,
 Ring,Craftmaster's Ring,Craftmaster's Ring,1,All,,1,
 Ring,Crepuscular Ring,Crepuscular Ring,99,All,,1,
-Ring,Defending Ring,Defending Ring,70,All,,1,BLM RUN
+Ring,Defending Ring,Defending Ring,70,All,,1,BLM GEO RUN
 Ring,Dim. Ring (Mea),Dimensional Ring (Mea),99,All,,1,DNC DRK RUN THF
 Ring,Duck Ring,Duck Ring,1,All,,1,
 Ring,Echad Ring,Echad Ring,1,All,,1,DNC DRK THF

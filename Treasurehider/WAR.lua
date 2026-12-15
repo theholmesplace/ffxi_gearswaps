@@ -47,10 +47,55 @@ function get_sets()
 	--sets.Weapons.Staff = {main ="Blurred Staff", sub="Utu Grip"}
 	
 	
+	--Artifact / Relic / Empyrean--
+	-- Picks the best version of each piece you are carrying (inventory or any wardrobe).
+	-- GearSwap can't see storage slips: take the gear out of the slip first, then //gs reload.
+	local carried = {}
+	local bags = windower.ffxi.get_items()
+	for _,bag in ipairs({'inventory','wardrobe','wardrobe2','wardrobe3','wardrobe4','wardrobe5','wardrobe6','wardrobe7','wardrobe8'}) do
+		if bags and bags[bag] then
+			for _,item in ipairs(bags[bag]) do
+				if item.id and item.id > 0 and res.items[item.id] then carried[res.items[item.id].en:lower()] = true end
+			end
+		end
+	end
+	jse_missing = {}
+	function best(list)
+		for _,name in ipairs(list) do
+			if carried[name:lower()] then return name end
+		end
+		jse_missing[#jse_missing+1] = list[#list]
+			return list[#list] -- not carried: falls back to the lowest version
+	end
+	AF = {
+		Head  = best({"Pumm. Mask +4","Pummeler's Mask +3","Pummeler's Mask +2","Pumm. Mask +1","Pummeler's Mask"}),
+		Body  = best({"Pumm. Lorica +4","Pumm. Lorica +3","Pumm. Lorica +2","Pumm. Lorica +1","Pummeler's Lorica"}),
+		Hands = best({"Pumm. Mufflers +4","Pumm. Mufflers +3","Pumm. Mufflers +2","Pumm. Mufflers +1","Pumm. Mufflers"}),
+		Legs  = best({"Pumm. Cuisses +4","Pumm. Cuisses +3","Pumm. Cuisses +2","Pumm. Cuisses +1","Pumm. Cuisses"}),
+		Feet  = best({"Pumm. Calligae +4","Pumm. Calligae +3","Pumm. Calligae +2","Pumm. Calligae +1","Pumm. Calligae"}),
+	}
+	RELIC = {
+		Head  = best({"Agoge Mask +4","Agoge Mask +3","Agoge Mask +2","Agoge Mask +1","Agoge Mask"}),
+		Body  = best({"Agoge Lorica +4","Agoge Lorica +3","Agoge Lorica +2","Agoge Lorica +1","Agoge Lorica"}),
+		Hands = best({"Agoge Mufflers +4","Agoge Mufflers +3","Agoge Mufflers +2","Agoge Mufflers +1","Agoge Mufflers"}),
+		Legs  = best({"Agoge Cuisses +4","Agoge Cuisses +3","Agoge Cuisses +2","Agoge Cuisses +1","Agoge Cuisses"}),
+		Feet  = best({"Agoge Calligae +4","Agoge Calligae +3","Agoge Calligae +2","Agoge Calligae +1","Agoge Calligae"}),
+	}
+	EMPY = {
+		Head  = best({"Boii Mask +3","Boii Mask +2","Boii Mask +1","Boii Mask"}),
+		Body  = best({"Boii Lorica +3","Boii Lorica +2","Boii Lorica +1","Boii Lorica"}),
+		Hands = best({"Boii Mufflers +3","Boii Mufflers +2","Boii Mufflers +1","Boii Mufflers"}),
+		Legs  = best({"Boii Cuisses +3","Boii Cuisses +2","Boii Cuisses +1","Boii Cuisses"}),
+		Feet  = best({"Boii Calligae +3","Boii Calligae +2","Boii Calligae +1","Boii Calligae"}),
+	}
+	if #jse_missing > 0 then
+		windower.add_to_chat(167, 'JSE not in inventory/wardrobes (on a slip?): '..table.concat(jse_missing, ', '))
+	end
+
 	--Idle Sets--
 	sets.Idle = {}
 
-	sets.Idle.index = {"Standard", "DT"}
+	sets.Idle.index = {"Standard"} -- one idle set: Sakpata's x5 + Murky + Moonlight = DT-55 (DT idle mode removed)
 	Idle_ind = 1
 	Gear_Debug = 0
 	Bravura = 0
@@ -64,11 +109,12 @@ function get_sets()
 	Crit_Back = DA_Back -- no separate crit cape owned
 	STR_Back = {name="Cichol's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+10','Weapon skill damage +10%','Phys. dmg. taken-10%',}} -- matches your owned WSD cape (PDT-10, not DT-5)
 	Acc_Head = "Flam. Zucchetto +2" -- was Acc_head, but sets use Acc_Head (head slot was empty)
-	TH_Head = {name="Valorous Mask", augments={'Blood Pact Dmg.+3','Potency of "Cure" effect received+7%','"Treasure Hunter"+2','Mag. Acc.+7 "Mag.Atk.Bns."+7',}}
-	WSD_Head = "Agoge Mask +3"
+	-- Valorous Mask (TH) not owned
+	--TH_Head = {name="Valorous Mask", augments={'Blood Pact Dmg.+3','Potency of "Cure" effect received+7%','"Treasure Hunter"+2','Mag. Acc.+7 "Mag.Atk.Bns."+7',}}
+	WSD_Head = RELIC.Head
 	TP_Body ={ name="Valorous Mail", augments={'Accuracy+18','"Dbl.Atk."+5','DEX+5','Attack+15',}} -- matches your owned DA Valorous Mail
 	WSD_Legs ="Nyame Flanchard"
-	WSD_Hands = "Boii Mufflers +3"
+	WSD_Hands = EMPY.Hands
 	WSD_Body = "Nyame Mail"
 
 	sets.Idle.Standard = {
@@ -117,11 +163,11 @@ function get_sets()
 		head="Hjarrandi Helm",
 		ammo={ name="Coiste Bodhar", augments={'Path: A',}},
 		--head="Sakpata's Helm",
-		body="Boii Lorica +3",
+		body=EMPY.Body,
 		hands="Sakpata's Gauntlets",
-		legs="Pumm. Cuisses +3",
-		feet="Pumm. Calligae +3",
-		neck={ name="War. Beads +2", augments={'Path: A',}},
+		legs=AF.Legs,
+		feet=AF.Feet,
+		neck="Combatant's Torque", -- War. Beads +2 not owned
 		waist={ name="Sailfi Belt +1", augments={'Path: A',}},
 		left_ear="Schere Earring",
 		right_ear="Boii Earring +2",
@@ -134,7 +180,7 @@ function get_sets()
 		ammo = "Coiste Bodhar",
 		--head = "Hjarrandi Helm",
 		head="Sakpata's Helm",
-		neck = "Warrior's bead necklace +2",
+		neck = "Combatant's Torque", -- War. Beads +2 not owned
 		left_ear = "Schere Earring",
 		right_ear = "Telos earring",
 		--body={ name="Valorous Mail", augments={'Accuracy+30','"Dbl.Atk."+4','DEX+7',}},
@@ -146,7 +192,7 @@ function get_sets()
 		waist = "Ioskeha belt +1",
 		--legs = "Pummeler's cuisses +3",
 		legs="Sakpata's Cuisses",
-		feet = "Pummeler's calligae +3"
+		feet = AF.Feet
 	}
 
 	sets.TP.Chango ={
@@ -154,11 +200,11 @@ function get_sets()
 		head="Hjarrandi Helm",
 		ammo={ name="Coiste Bodhar", augments={'Path: A',}},
 		--head="Sakpata's Helm",
-		body="Boii Lorica +3",
+		body=EMPY.Body,
 		hands="Sakpata's Gauntlets",
-		legs="Pumm. Cuisses +3",
-		feet="Pumm. Calligae +3",
-		neck={ name="War. Beads +2", augments={'Path: A',}},
+		legs=AF.Legs,
+		feet=AF.Feet,
+		neck="Combatant's Torque", -- War. Beads +2 not owned
 		waist={ name="Sailfi Belt +1", augments={'Path: A',}},
 		left_ear="Schere Earring",
 		right_ear="Boii Earring +2",
@@ -170,7 +216,7 @@ function get_sets()
 	sets.TP.H2H = {
 		ammo = "Yetshila +1",
 		head = "Hjarrandi Helm",
-		neck = "Warrior's bead necklace +2",
+		neck = "Combatant's Torque", -- War. Beads +2 not owned
 		left_ear = "Brutal earring",
 		right_ear = "Telos earring",
 		body = TP_Body,
@@ -181,13 +227,13 @@ function get_sets()
 		waist = "Ioskeha belt +1",
 		--legs = "Pummeler's cuisses +3",
 		legs="Sakpata's Cuisses",
-		feet = "Pummeler's calligae +3"
+		feet = AF.Feet
 	}
 
 	sets.TP.AccuracyFull = {
 		ammo = "Coiste Bodhar",
 		head = Acc_Head,
-		neck = "Subtlety spectacles",
+		neck = "Combatant's Torque", -- Subtlety Spectacles not owned
 		left_ear = "Dignitary's earring",
 		right_ear = "Telos earring",
 		body = TP_Body,
@@ -198,7 +244,7 @@ function get_sets()
 		waist = "Sailfi Belt +1",
 		--legs = "Pummeler's cuisses +3",
 		legs="Sakpata's Cuisses",
-		feet = "Pummeler's Calligae +3"
+		feet = AF.Feet
 	}
 
 	sets.TP.DT = {
@@ -208,7 +254,7 @@ function get_sets()
 		hands="Sakpata's Gauntlets",
 		legs="Sakpata's Cuisses",
 		feet="Sakpata's Leggings",
-		neck={ name="War. Beads +2", augments={'Path: A',}},
+		neck="Combatant's Torque", -- War. Beads +2 not owned
 		waist="Ioskeha Belt +1",
 		left_ear="Telos Earring",
 		right_ear="Hearty Earring",
@@ -220,7 +266,7 @@ function get_sets()
 	sets.TP.DTAM = {
 		ammo = "Staunch Tathlum +1",
 		head = "Hjarrandi Helm",
-		neck={ name="War. Beads +2", augments={'Path: A',}},
+		neck="Combatant's Torque", -- War. Beads +2 not owned
 		left_ear = "Schere Earring",
 		right_ear = "Telos earring",
 		body = TP_Body,
@@ -232,7 +278,7 @@ function get_sets()
 		legs="Sakpata's Cuisses",
 		----legs = "Pummeler's cuisses +3",
 		legs="Sakpata's Cuisses",
-		feet = "Pummeler's Calligae +3"
+		feet = AF.Feet
 	}
 
 	sets.TP.DW = {
@@ -241,11 +287,11 @@ function get_sets()
 		head="Sakpata's Helm",
 		body=TP_Body,
 		hands={ name="Emi. Gauntlets +1", augments={'HP+65','DEX+12','Accuracy+20',}},
-		legs="Pumm. Cuisses +3",
-		feet="Pumm. Calligae +3",
-		neck={ name="War. Beads +2", augments={'Path: A',}},
+		legs=AF.Legs,
+		feet=AF.Feet,
+		neck="Combatant's Torque", -- War. Beads +2 not owned
 		waist="Ioskeha Belt +1",
-		left_ear="Suppanomimi",
+		left_ear="Eabani Earring", -- DW+4 (Suppanomimi not owned)
 		right_ear="Schere Earring",
 		left_ring="Niqmaddu Ring",
 		right_ring="Moonlight Ring",
@@ -260,7 +306,7 @@ function get_sets()
 		hands="Sakpata's Gauntlets",
 		legs="Sakpata's Cuisses",
 		feet="Sakpata's Leggings",
-		neck={ name="War. Beads +2", augments={'Path: A',}},
+		neck="Combatant's Torque", -- War. Beads +2 not owned
 		--waist="Ioskeha Belt +1",
 		waist = "Sailfi Belt +1",
 		right_ear="Boii Earring +2",
@@ -279,7 +325,7 @@ function get_sets()
 		hands="Sakpata's Gauntlets",
 		legs="Sakpata's Cuisses",
 		feet="Sakpata's Leggings",
-		neck={ name="War. Beads +2", augments={'Path: A',}},
+		neck="Combatant's Torque", -- War. Beads +2 not owned
 		waist="Ioskeha Belt +1",
 		left_ear="Telos Earring",
 		right_ear="Schere Earring",
@@ -295,9 +341,9 @@ function get_sets()
 		--body="Sakpata's Plate",
 		body="Hjarrandi Breast.",
 		hands="Sakpata's Gauntlets",
-		legs={ name="Agoge Cuisses +3", augments={'Enhances "Warrior\'s Charge" effect',}},
+		legs=RELIC.Legs,
 		feet="Sakpata's Leggings",
-		neck={ name="War. Beads +2", augments={'Path: A',}},
+		neck="Combatant's Torque", -- War. Beads +2 not owned
 		waist="Ioskeha Belt +1",
 		--left_ear="Cessance Earring",
 		left_ear="Brutal Earring",
@@ -312,9 +358,9 @@ function get_sets()
 		head="Hjarrandi Helm",
 		body="Sakpata's Plate",
 		hands="Sakpata's Gauntlets",
-		legs="Pumm. Cuisses +3",
-		feet="Pumm. Calligae +3",
-		neck={ name="Vim Torque +1", augments={'Path: A',}},
+		legs=AF.Legs,
+		feet=AF.Feet,
+		neck="Combatant's Torque", -- Vim Torque +1 not owned
 		waist={ name="Sailfi Belt +1", augments={'Path: A',}},
 		left_ear="Cessance Earring",
 		right_ear="Schere Earring",
@@ -329,7 +375,7 @@ function get_sets()
 	sets.UpheavalWSD = {
 		ammo = "Knobkierrie",
 		head = WSD_Head,
-		neck = "Warrior's bead necklace +2",
+		neck = "Rep. Plat. Medal", -- War. Beads +2 not owned
 		left_ear = "Thrud Earring",
 		right_ear = "Moonshade Earring",
 		body = WSD_Body,
@@ -339,31 +385,31 @@ function get_sets()
 		back = WSD_Back,
 		waist = "Sailfi Belt +1",
 		--legs = WSD_Legs,		
-		legs = "Boii Cuisses +3",
+		legs = EMPY.Legs,
 		feet={ name="Nyame Sollerets", augments={'Path: B',}},
 	}
 
 	sets.UpheavalDA = {
 		ammo = "Knobkierrie",
 		head = "Sakpata's Helm",
-		neck = "Warrior's bead necklace +2",
+		neck = "Rep. Plat. Medal", -- War. Beads +2 not owned
 		left_ear = "Schere Earring",
 		right_ear = "Moonshade earring",
 		body = WSD_Body,
 		hands = "Sakpata's Gauntlets",
 		ring1 = "Epaminondas's Ring",
-		ring2 = "Beithir ring",
+		ring2 = "Ephramad's Ring", -- Beithir Ring not owned
 		back = WSD_Back,
 		waist = "Fotia belt",
 		--legs = WSD_Legs,		
-		legs = "Boii Cuisses +3",
-		feet = "Pummeler's calligae +3"
+		legs = EMPY.Legs,
+		feet = AF.Feet
 	}
 
 	sets.UF = {
 		ammo = "Yetshila +1",
 		head = "Blistering Sallet +1",
-		neck = "Warrior's bead necklace +2",
+		neck = "Rep. Plat. Medal", -- War. Beads +2 not owned
 		left_ear = "Schere Earring",
 		right_ear = "Boii Earring +2",
 		body = "Hjarrandi Breast.",
@@ -373,8 +419,8 @@ function get_sets()
 		ring2 = "Hetairoi ring",
 		back = Crit_Back,
 		waist = "Sailfi Belt +1",
-		legs = "Boii Cuisses +3",
-		feet = "Boii Calligae +3"	}
+		legs = EMPY.Legs,
+		feet = EMPY.Feet	}
 
 	sets.RR = {
 		ammo = "Yetshila +1",
@@ -388,8 +434,8 @@ function get_sets()
 		ring2 = "Hetairoi ring",
 		back = Crit_Back,
 		waist = "Sailfi Belt +1",
-		legs = "Boii Cuisses +3",
-		feet = "Boii Calligae +3"	}
+		legs = EMPY.Legs,
+		feet = EMPY.Feet	}
 
 	sets.Steelcyclone = {
 		ammo = "Knobkierrie",
@@ -410,10 +456,10 @@ function get_sets()
 	sets.Break = {
 		ammo="Pemphredo Tathlum",
 		head="Sakpata's Helm", -- Null Masque not owned
-		body="Boii Lorica +3",
-		hands="Boii Mufflers +3",
-		legs="Boii Cuisses +3",
-		feet="Boii Calligae +3",
+		body=EMPY.Body,
+		hands=EMPY.Hands,
+		legs=EMPY.Legs,
+		feet=EMPY.Feet,
 		neck="Moonlight Necklace",
 		waist="Null Belt",
 		right_ear="Boii Earring +2",
@@ -426,7 +472,7 @@ function get_sets()
 	sets.KingsJusticeDA = {
 		ammo = "Coiste Bodhar",
 		head = "Flam. Zucchetto +2",
-		neck = "Warrior's bead necklace +2",
+		neck = "Rep. Plat. Medal", -- War. Beads +2 not owned
 		right_ear = "Boii Earring +2",
 		right_ear = "Moonshade Earring",
 		body = "Sakpata's Plate",
@@ -442,7 +488,7 @@ function get_sets()
 	sets.KingsJusticeWSD = {
 		ammo = "Knobkierrie",
 		head = WSD_Head,
-		neck = "Warrior's bead necklace +2",
+		neck = "Rep. Plat. Medal", -- War. Beads +2 not owned
 		left_ear = "Thrud Earring",
 		right_ear = "Moonshade Earring",
 		body = WSD_Body,
@@ -452,7 +498,7 @@ function get_sets()
 		back = STR_Back,
 		waist = "Sailfi Belt +1",
 		--legs = WSD_Legs,		
-		legs = "Boii Cuisses +3",
+		legs = EMPY.Legs,
 		feet={ name="Nyame Sollerets", augments={'Path: B',}},
 	}
 
@@ -491,7 +537,7 @@ function get_sets()
 	sets.Savage = {
 		ammo = "Knobkierrie",
 		head = WSD_Head,
-		neck = "Warrior's bead necklace +2",
+		neck = "Rep. Plat. Medal", -- War. Beads +2 not owned
 		left_ear = "Thrud Earring",
 		right_ear = "Moonshade Earring",
 		body = WSD_Body,
@@ -501,7 +547,7 @@ function get_sets()
 		back = STR_Back,
 		waist = "Sailfi Belt +1",
 		--legs = WSD_Legs,		
-		legs = "Boii Cuisses +3",
+		legs = EMPY.Legs,
 		feet={ name="Nyame Sollerets", augments={'Path: B',}},
 	}
 
@@ -518,8 +564,8 @@ function get_sets()
 		back = STR_Back,
 		waist = "Sailfi Belt +1",
 		--legs = WSD_Legs,		
-		legs = "Boii Cuisses +3",
-		feet = "Boii Calligae +3"	}
+		legs = EMPY.Legs,
+		feet = EMPY.Feet	}
 
 	sets.Sanguine = {
 		ammo = "Knobkierrie",
@@ -565,8 +611,8 @@ function get_sets()
 		ring2 = {name="Moonlight Ring",bag="wardrobe3"},
 		back = Crit_Back,
 		waist = "Fotia belt",
-		Legs = "Boii Cuisses +3",
-		feet = "Boii Calligae +3"	}
+		Legs = EMPY.Legs,
+		feet = EMPY.Feet	}
 
 	sets.Rampage = {
 		ammo = "Yetshila +1",
@@ -580,8 +626,8 @@ function get_sets()
 		ring2 = {name="Moonlight Ring",bag="wardrobe3"},
 		back = Crit_Back,
 		waist = "Fotia belt",
-		Legs = "Boii Cuisses +3",
-		feet = "Boii Calligae +3"	}
+		Legs = EMPY.Legs,
+		feet = EMPY.Feet	}
 
 	sets.Ruinator = {
 		ammo = "Coiste Bodhar",
@@ -595,7 +641,7 @@ function get_sets()
 		ring2 = {name="Moonlight Ring",bag="wardrobe3"},
 		back = DA_Back,
 		waist = "Fotia belt",
-		Legs = "Boii Cuisses +3",
+		Legs = EMPY.Legs,
 		feet = "Flam. Gambieras +2"
 	}
 
@@ -607,7 +653,7 @@ function get_sets()
 		right_ear = "Moonshade Earring",
 		body = WSD_Body,
 		hands="Nyame Gauntlets",
-		ring1 = "Beithir ring",
+		ring1 = "Acumen Ring", -- Beithir Ring not owned
 		ring2 = "Epaminondas's Ring",
 		back = STR_Back,
 		waist="Orpheus's Sash",
@@ -618,7 +664,7 @@ function get_sets()
 	sets.Mistral = {
 		ammo = "Knobkierrie",
 		head = WSD_Head,
-		neck = "Warrior's bead necklace +2",
+		neck = "Rep. Plat. Medal", -- War. Beads +2 not owned
 		left_ear = "Thrud Earring",
 		right_ear = "Moonshade Earring",
 		body = WSD_Body,
@@ -628,7 +674,7 @@ function get_sets()
 		back = STR_Back,
 		waist = "Sailfi Belt +1",
 		--legs = WSD_Legs,
-		legs = "Boii Cuisses +3",
+		legs = EMPY.Legs,
 		feet={ name="Nyame Sollerets", augments={'Path: B',}},
 		
 	}
@@ -646,8 +692,8 @@ function get_sets()
 		back = STR_Back,
 		waist = "Sailfi Belt +1",
 		--legs = WSD_Legs,
-		legs = "Boii Cuisses +3",
-		feet = "Boii Calligae +3"
+		legs = EMPY.Legs,
+		feet = EMPY.Feet
 	}
 
 	sets.Decimation = {
@@ -662,8 +708,8 @@ function get_sets()
 		ring2 = {name="Moonlight Ring",bag="wardrobe3"},
 		back = DA_Back,
 		waist = "Fotia belt",
-		Legs = "Boii Cuisses +3",
-		feet = "Boii Calligae +3"
+		Legs = EMPY.Legs,
+		feet = EMPY.Feet
 	}
 
 	sets.Resolution = {
@@ -678,14 +724,14 @@ function get_sets()
 		ring2 = {name="Moonlight Ring",bag="wardrobe3"},
 		back = DA_Back,
 		waist = "Fotia belt",
-		Legs = "Boii Cuisses +3",
+		Legs = EMPY.Legs,
 		feet = "Flam. Gambieras +2"
 	}
 
 	sets.Scourge = {
 		ammo = "Knobkierrie",
 		head = WSD_Head,
-		neck = "Warrior's bead necklace +2",
+		neck = "Rep. Plat. Medal", -- War. Beads +2 not owned
 		left_ear = "Thrud Earring",
 		right_ear = "Moonshade Earring",
 		body = WSD_Body,
@@ -695,7 +741,7 @@ function get_sets()
 		back = STR_Back,
 		waist = "Fotia Belt",
 		--legs = WSD_Legs,
-		legs = "Boii Cuisses +3",
+		legs = EMPY.Legs,
 		feet={ name="Nyame Sollerets", augments={'Path: B',}},
 		
 	}
@@ -725,11 +771,11 @@ function get_sets()
 		body="Hjarrandi Breast.",
 		hands = "Flamma manopolas +2",
 		ring1 = "Niqmaddu ring",
-		ring2 = "Begrudging ring",
+		ring2 = "Ephramad's Ring", -- Begrudging Ring not owned
 		back = Crit_Back,
 		waist = "Fotia belt",
 		legs = "Sakpata's Cuisses",
-		feet = "Pummeler's calligae +3"
+		feet = AF.Feet
 	}
 
 	sets.Truestrike = {
@@ -745,13 +791,13 @@ function get_sets()
 		back = STR_Back,
 		waist = "Fotia belt",
 		legs = WSD_Legs,
-		feet = "Boii Calligae +3"	
+		feet = EMPY.Feet	
 	}
 
 	sets.Judgment = {
 		ammo = "Knobkierrie",
 		head = WSD_Head,
-		neck = "Warrior's bead necklace +2",
+		neck = "Rep. Plat. Medal", -- War. Beads +2 not owned
 		left_ear = "Thrud Earring",
 		right_ear = "Moonshade Earring",
 		body = WSD_Body,
@@ -761,7 +807,7 @@ function get_sets()
 		back = STR_Back,
 		waist = "Sailfi Belt +1",
 		--legs = WSD_Legs,
-		legs = "Boii Cuisses +3",
+		legs = EMPY.Legs,
 		feet={ name="Nyame Sollerets", augments={'Path: B',}},
 	}
 
@@ -794,7 +840,7 @@ function get_sets()
 		back = Crit_Back,
 		waist = "Fotia belt",
 		legs="Sakpata's Cuisses",
-		feet = "Pummeler's calligae +3"
+		feet = AF.Feet
 	}
 
 	sets.Penta = {
@@ -809,8 +855,8 @@ function get_sets()
 		ring2 = {name="Moonlight Ring",bag="wardrobe3"},
 		back = DA_Back,
 		waist = "Sailfi Belt +1",
-		Legs = "Boii Cuisses +3",
-		feet = "Pummeler's calligae +3"
+		Legs = EMPY.Legs,
+		feet = AF.Feet
 	}
 
 	sets.StarDiver = {
@@ -825,8 +871,8 @@ function get_sets()
 		ring2 = {name="Moonlight Ring",bag="wardrobe3"},
 		back = DA_Back,
 		waist = "Fotia belt",
-		Legs = "Boii Cuisses +3",
-		feet = "Pummeler's calligae +3"
+		Legs = EMPY.Legs,
+		feet = AF.Feet
 	}
 
 	sets.Sonic = {
@@ -841,8 +887,8 @@ function get_sets()
 		ring2 = {name="Moonlight Ring",bag="wardrobe3"},
 		back = STR_Back,
 		waist = "Fotia belt",
-		Legs = "Boii Cuisses +3",
-		feet = "Pummeler's calligae +3"
+		Legs = EMPY.Legs,
+		feet = AF.Feet
 	}
 
 	sets.Wheeling = {
@@ -900,8 +946,8 @@ function get_sets()
 		hands = "Flam. Manopolas +2",
 		--legs = WSD_Legs,
 		legs={ name="Nyame Flanchard", augments={'Path: B',}},
-		feet="Boii Calligae +3",
-		neck = "War. Beads +2",
+		feet=EMPY.Feet,
+		neck = "Rep. Plat. Medal", -- War. Beads +2 not owned
 		waist = "Sailfi Belt +1",
 		left_ear= "Schere Earring",
 		right_ear = {name = "Moonshade Earring", augments = {"Accuracy+4", "TP Bonus +250"}},
@@ -914,10 +960,10 @@ function get_sets()
 		ammo = "Yetshila +1",
 		head={ name="Blistering Sallet +1", augments={'Path: A',}},
 		body= "Sakpata's Plate",
-		hands = "Boii Mufflers +3",
+		hands = EMPY.Hands,
 		legs={ name="Nyame Flanchard", augments={'Path: B',}},
-		feet="Boii Calligae +3",
-		neck = "War. Beads +2",
+		feet=EMPY.Feet,
+		neck = "Rep. Plat. Medal", -- War. Beads +2 not owned
 		waist = "Sailfi Belt +1",
 		right_ear= "Boii Earring +2",
 		left_ear = {name = "Moonshade Earring", augments = {"Accuracy+4", "TP Bonus +250"}},
@@ -928,8 +974,8 @@ function get_sets()
 	
 	sets.ResoWSD = {
 		ammo = "Knobkierrie",
-		head = {name = "Agoge Mask +3", augments = {'Enhances "Savagery" effect'}},
-		body = "Pumm. Lorica +3",
+		head = {name = RELIC.Head, augments = {'Enhances "Savagery" effect'}},
+		body = AF.Body,
 		hands = "Sakpata's Gauntlets",
 		legs="Sakpata's Cuisses",
 		feet = "Sulev. Leggings +2",
@@ -960,12 +1006,12 @@ function get_sets()
 		
 	sets.WSMS = {
 		ammo="Yetshila +1",
-		head={ name="Agoge Mask +3", augments={'Enhances "Savagery" effect',}},
+		head=RELIC.Head,
 		body={ name="Nyame Mail", augments={'Path: B',}},
-		hands="Boii Mufflers +3",
-		legs="Boii Cuisses +3",
-		feet="Boii Calligae +3",
-		neck={ name="War. Beads +2", augments={'Path: A',}},
+		hands=EMPY.Hands,
+		legs=EMPY.Legs,
+		feet=EMPY.Feet,
+		neck="Rep. Plat. Medal", -- War. Beads +2 not owned
 		waist={ name="Sailfi Belt +1", augments={'Path: A',}},
 		left_ear="Thrud Earring",
 		right_ear={ name="Moonshade Earring", augments={'Attack+4','TP Bonus +250',}},
@@ -978,25 +1024,24 @@ function get_sets()
 
 	sets.JA = {}
 
-	sets.JA.Berserk = {main = "Conqueror", back = "Cichol's Mantle", feet = "Agoge Calligae +3", body = "Pumm. Lorica +3"}
+	sets.JA.Berserk = {back = "Cichol's Mantle", feet = RELIC.Feet, body = AF.Body}
 
-	sets.JA.Aggressor = {body = "Agoge Lorica +3", head = "Pummeler's mask +2"}
+	sets.JA.Aggressor = {body = RELIC.Body, head = AF.Head}
 
-	sets.JA.Warcry = {head = "Agoge Mask +3"}
+	sets.JA.Warcry = {head = RELIC.Head}
 
-	sets.JA.MightyStrikes = {hands = "Warrior's Mufflers +2"}
+	sets.JA.MightyStrikes = {hands = RELIC.Hands} -- Agoge Mufflers: Mighty Strikes duration
 
-	sets.JA.Ret = {feet = "Boii Calligae +2"}
+	sets.JA.Ret = {feet = EMPY.Feet}
 
-	sets.JA.BloodRage = {body = "Boii lorica +3"}
+	sets.JA.BloodRage = {body = EMPY.Body}
 
 	sets.JA.Tomahawk = {
-		ammo = "Throwing Tomahawk",
-		feet = "Agoge Calligae +3",
+		--ammo = "Throwing Tomahawk", -- none owned; buy some to use Tomahawk
+		feet = RELIC.Feet,
 		Hands = "Volte Bracers",
 		waist = "Chaac Belt",
 		Legs ="Volte Hose",
-		head = {name="Valorous Mask", augments={'Blood Pact Dmg.+3','Potency of "Cure" effect received+7%','"Treasure Hunter"+2','Mag. Acc.+7 "Mag.Atk.Bns."+7',}}
 	}
 	
 	sets.JA.Jumps = {
@@ -1004,9 +1049,9 @@ function get_sets()
 		head = "Hjarrandi Helm",
 		body= "Hjarrandi Breast.",
 		hands="Sakpata's Gauntlets",
-		legs={ name="Tatena. Haidate +1", augments={'Path: A',}},
+		legs="Sakpata's Cuisses", -- Tatena. Haidate +1 not owned
 		feet="Flam. Gambieras +2",
-		neck={ name="Vim Torque +1", augments={'Path: A',}},
+		neck="Combatant's Torque", -- Vim Torque +1 not owned
 		waist="Sailfi Belt +1",
 		left_ear="Telos Earring",
 		right_ear="Crep. Earring",
@@ -1016,13 +1061,12 @@ function get_sets()
 	}
 
 	sets.Utility = {}
-	sets.Utility.Sleeping = {neck = "Opo-Opo Necklace"}
+	sets.Utility.Sleeping = {} -- Opo-opo Necklace not owned
 
 	sets.Utility.Doomed = {waist = "Gishdubar Sash", ring1 = "Eshmun's Ring"}
 	
 	sets.Utility.Phalanx ={
 	    ammo="Staunch Tathlum +1",
-		head={ name="Valorous Mask", augments={'Mag. Acc.+5','AGI+3','Phalanx +3','Accuracy+16 Attack+16','Mag. Acc.+1 "Mag.Atk.Bns."+1',}},
 		body={ name="Odyss. Chestplate", augments={'"Counter"+3','Pet: INT+7','Phalanx +3','Accuracy+9 Attack+9','Mag. Acc.+5 "Mag.Atk.Bns."+5',}},
 		hands={ name="Souv. Handsch. +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
 		legs="Sakpata's Cuisses",
@@ -1037,13 +1081,12 @@ function get_sets()
 	sets.enmity = {
 		ammo = "Sapience Orb",
 		left_ear = "Trux Earring",
-		back = "Weard Mantle",
-		waist = "Trance belt",
-		ring2 = "Supershear Ring",
+		back = DA_Back, -- Weard Mantle is PLD-only
+		ring2 = "Petrov Ring",
 		neck="Moonlight Necklace",
 		hands = "Souveran Handschuhs +1",
 		feet = "Souveran Schuhs +1",
-		body = "Pummeler's lorica +3",
+		body = AF.Body,
 		ring1 = "Flamma Ring",
 		legs = "Souveran Diechlings +1",
 		head = "Souveran Schaller +1"
@@ -1053,45 +1096,42 @@ function get_sets()
 	sets.precast = {}
 	sets.fastcast = {
 		ammo = "Staunch Tathlum +1",
-		head = "Cizin helm +1",
+		head = "Sakpata's Helm", -- FC+8
 		neck = "Loricate torque +1",
-		right_ear = "Loquac. Earring",
+		right_ear = "Etiolation Earring",
 		left_ear = "Sanare Earring",
 		body = "Odyssean chestplate",
 		hands = "Leyline Gloves",
-		ring1 = "Weatherspoon ring",
+		ring1 = "Prolix Ring",
 		ring2 = "Murky Ring", -- Defending Ring is in the Mog Locker
-		back = "Xucau mantle",
 		waist = "Flume Belt +1",
-		legs = "Eschite cuisses",
 		feet = "Odyssean greaves"
 	}
 	sets.midcast = {
 		ammo = "Staunch Tathlum +1",
-		head = "Sulevia's mask +1",
+		head = "Sakpata's Helm",
 		neck = "Loricate torque +1",
 		right_ear = "Hearty earring",
 		left_ear = "Sanare earring",
-		body = "Souveran cuirass +1",
+		body = "Sakpata's Plate",
 		hands = "Sakpata's Gauntlets",
-		ring1 = "Moonbeam ring",
+		ring1 = {name="Moonlight Ring",bag="wardrobe3"},
 		ring2 = "Murky Ring", -- Defending Ring is in the Mog Locker
-		back = "Agema cape",
 		waist = "Ioskeha belt +1",
 		legs = "Sulevia's cuisses +2",
 		feet = "Amm greaves"
 	}
 
-	sets.AF1 = {main = "Bravura", body = "Pummeler's lorica +3", head = "Pummeler's Mask +3"}
+	sets.AF1 = {body = AF.Body, head = AF.Head}
 	sets.AF2 = {
 		main = "Ragnarok",
 		sub = "Utu Grip",
-		body = "Agoge Lorica +1",
-		head = "Agoge mask +3",
-		hands = "Agoge mufflers +1",
-		feet = "Agoge Calligae +2"
+		body = RELIC.Body,
+		head = RELIC.Head,
+		hands = RELIC.Hands,
+		feet = RELIC.Feet
 	}
-	sets.AF3 = {main = "Chango", ammo = "Thr. Tomahawk", body = "Boii lorica +1"}
+	sets.AF3 = {main = "Chango", body = EMPY.Body}
 end
 
 function precast(spell)
@@ -1104,7 +1144,7 @@ function precast(spell)
 	else
 		TPBonus = 0
 	end
-	if player.equipment.legs ==  "Boii Cuisses +3" then
+	if player.equipment.legs ==  EMPY.Legs then
 		TPBonus = TPBonus + 100
 	else
 		TPBonus = TPBonus
@@ -1385,7 +1425,7 @@ function aftercast(spell)
 		if Gear_Debug == 0 then
 			equip(set_combine(sets.Weapons[sets.Weapons.index[Weapons_ind]],equip(sets.Idle.Standard)))
 			if Sleeping_Mode == 1 then
-				equip({neck = "Opo-opo Necklace"})
+				--equip({neck = "Opo-opo Necklace"}) -- not owned
 			else
 				equip(set_combine(sets.Weapons[sets.Weapons.index[Weapons_ind]],equip(sets.Idle.Standard)))
 				--send_command("@input /echo Idle Set")

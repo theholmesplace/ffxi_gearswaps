@@ -69,7 +69,7 @@ state.TreasureMode:set('Tag')
 -- You can add or remove modes in the table below, they will get picked up in the cycle automatically. 
 -- to define sets for idle if you add more modes, name them: sets.me.idle.mymode and add 'mymode' in the group.
 -- Same idea for nuke modes. 
-idleModes = M('refresh', 'dt', 'mdt')
+idleModes = M('refresh') -- one idle set with DT capped (dt/mdt removed)
 meleeModes = M('normal', 'acc', 'dt', 'mdt')
 nukeModes = M('normal', 'acc')
 
@@ -83,8 +83,8 @@ nukeModes = M('normal', 'acc')
 -- cast and we revert to idle or engaged sets, we'll be checking the following for weapon selection. 
 -- Defaults are the first in each list
 
-mainWeapon = M('Mandau', 'Crocea Mors', 'Naegling', 'Maxentius', 'Kraken Club')
-subWeapon = M('Genmei Shield', 'Ammurapi Shield', 'Machaera +3', 'Kaja Knife')
+mainWeapon = M('Naegling', 'Mandau', 'Maxentius', 'Kraken Club') -- Crocea Mors not owned
+subWeapon = M('Genmei Shield', 'Ammurapi Shield', "Gleti's Knife", 'Ternion Dagger +1', 'Daybreak') -- Machaera +3 / Kaja Knife not owned
 ------------------------------------------------------------------------------------------------------
 
 ----------------------------------------------------------
@@ -166,668 +166,428 @@ refreshType = idleModes[1] -- leave this as is
 
 -- Setup your Gear Sets below:
 function get_sets()
-    
-    -- JSE
+
+    -- JSE: picks the best version of each piece you are carrying (inventory or any wardrobe).
+    -- GearSwap can't see storage slips: take the gear out of the slip first, then //gs reload.
+    local carried = {}
+    local bags = windower.ffxi.get_items()
+    for _,bag in ipairs({'inventory','wardrobe','wardrobe2','wardrobe3','wardrobe4','wardrobe5','wardrobe6','wardrobe7','wardrobe8'}) do
+        if bags and bags[bag] then
+            for _,item in ipairs(bags[bag]) do
+                if item.id and item.id > 0 and res.items[item.id] then carried[res.items[item.id].en:lower()] = true end
+            end
+        end
+    end
+    jse_missing = {}
+    local function best(list)
+        for _,name in ipairs(list) do
+            if carried[name:lower()] then return name end
+        end
+        jse_missing[#jse_missing+1] = list[#list]
+        return list[#list] -- not carried: falls back to the lowest version
+    end
+
     AF = {}         -- leave this empty
     RELIC = {}      -- leave this empty
     EMPY = {}       -- leave this empty
 
-
-	-- Fill this with your own JSE. 
     --Atrophy
-    AF.Head		=	"Atro.Chapeau +1"
-    AF.Body		=	"Atrophy Tabard +1"
-    AF.Hands		=	"Atrophy Gloves +3"
-    AF.Legs		=	"Atrophy Tights +1"
-    AF.Feet		=	"Atrophy Boots +1"
+    AF.Head     =   best({"Atro. Chapeau +4","Atrophy Chapeau +3","Atro. Chapeau +2","Atro. Chapeau +1","Atrophy Chapeau"})
+    AF.Body     =   best({"Atrophy Tabard +4","Atrophy Tabard +3","Atrophy Tabard +2","Atrophy Tabard +1","Atrophy Tabard"})
+    AF.Hands    =   best({"Atro. Gloves +4","Atrophy Gloves +3","Atrophy Gloves +2","Atrophy Gloves +1","Atrophy Gloves"})
+    AF.Legs     =   best({"Atro. Tights +4","Atrophy Tights +3","Atrophy Tights +2","Atrophy Tights +1","Atrophy Tights"})
+    AF.Feet     =   best({"Atro. Boots +4","Atro. Boots +3","Atro. Boots +2","Atrophy Boots +1","Atrophy Boots"})
 
     --Vitiation
-    RELIC.Head		=	"Viti. Chapeau +3"
-    RELIC.Body		=	"Viti. Tabard +3"
-    RELIC.Hands 	=	"Viti. Gloves +1"
-    RELIC.Legs		=	"Viti. Tights +3"
-    RELIC.Feet		=	"Vitiation Boots +3"
+    RELIC.Head  =   best({"Viti. Chapeau +4","Viti. Chapeau +3","Viti. Chapeau +2","Viti. Chapeau +1","Vitiation Chapeau"})
+    RELIC.Body  =   best({"Viti. Tabard +4","Viti. Tabard +3","Viti. Tabard +2","Viti. Tabard +1","Vitiation Tabard"})
+    RELIC.Hands =   best({"Viti. Gloves +4","Viti. Gloves +3","Viti. Gloves +2","Viti. Gloves +1","Vitiation Gloves"})
+    RELIC.Legs  =   best({"Viti. Tights +4","Viti. Tights +3","Viti. Tights +2","Viti. Tights +1","Vitiation Tights"})
+    RELIC.Feet  =   best({"Viti. Boots +4","Vitiation Boots +3","Vitiation Boots +2","Vitiation Boots +1","Vitiation Boots"})
 
     --Lethargy
-    EMPY.Head		=	"Leth. Chappel +1"
-    EMPY.Body		=	"Lethargy Sayon +1"
-    EMPY.Hands		=	"Leth. Gantherots +1"
-    EMPY.Legs		=	"Leth. Fuseau +1"
-    EMPY.Feet		=	"Leth. Houseaux +1"
+    EMPY.Head   =   best({"Leth. Chappel +3","Leth. Chappel +2","Leth. Chappel +1","Lethargy Chappel"})
+    EMPY.Body   =   best({"Lethargy Sayon +3","Lethargy Sayon +2","Lethargy Sayon +1","Lethargy Sayon"})
+    EMPY.Hands  =   best({"Leth. Ganth. +3","Leth. Ganth. +2","Leth. Gantherots +1","Leth. Gantherots"})
+    EMPY.Legs   =   best({"Leth. Fuseau +3","Leth. Fuseau +2","Leth. Fuseau +1","Leth. Fuseau"})
+    EMPY.Feet   =   best({"Leth. Houseaux +3","Leth. Houseaux +2","Leth. Houseaux +1","Leth. Houseaux"})
+    if #jse_missing > 0 then
+        windower.add_to_chat(167, 'JSE not in inventory/wardrobes (on a slip?): '..table.concat(jse_missing, ', '))
+    end
 
-    -- Capes:
-    -- Sucellos's And such, add your own.
+    -- Capes: you have no Sucellos's Cape yet, so both use Null Shawl (Acc/M.Acc+50, DA/STP+7).
+    -- When you make the Ambuscade capes, put them back here:
+    -- TP:   { name="Sucellos's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Dual Wield"+10','Phys. dmg. taken-10%',}}
+    -- MACC: { name="Sucellos's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','MND+10','Weapon skill damage +10%',}}
     RDMCape = {}
-    RDMCape.TP		=	{ name="Sucellos's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Dual Wield"+10','Phys. dmg. taken-10%',}}
-    RDMCape.MACC	=	{ name="Sucellos's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','MND+10','Weapon skill damage +10%',}}
+    RDMCape.TP      =   "Null Shawl"
+    RDMCape.MACC    =   "Null Shawl"
 
-	-- SETS
-     
-    sets.me = {}        		-- leave this empty
-    sets.buff = {} 			-- leave this empty
-    sets.me.idle = {}			-- leave this empty
-    sets.me.melee = {}          	-- leave this empty
-    sets.weapons = {}			-- leave this empty
+    -- SETS
+    sets.me = {}                -- leave this empty
+    sets.buff = {}              -- leave this empty
+    sets.me.idle = {}           -- leave this empty
+    sets.me.melee = {}          -- leave this empty
+    sets.weapons = {}           -- leave this empty
 
-	--TH on first hit
-	sets.TreasureHunter = {
-		ammo="Perfect lucky egg",
-		--DON'T HAVE: head="Volte Cap", -- Dynamis Jeuno
-		head="White rarab cap +1",
-		body="Volte Jupon",
-		hands="Volte Bracers",
-		legs="Volte Hose",
-		--DON'T HAVE: feet="Volte Boots", --Dynamis Jeuno
-		waist="Chaac Belt",
-	}
+    --TH on first hit
+    sets.TreasureHunter = {
+        ammo="Per. Lucky Egg",
+        head="Volte Cap",
+        body="Volte Jupon",
+        hands="Volte Bracers",
+        legs="Volte Hose",
+        feet="Volte Boots",
+        waist="Chaac Belt",
+    }
 
-    -- Optional 
-    include('Treasurehider-Globals.lua') -- I list all my Augmented gears in a sidecar file since it's shared across many jobs. 
+    include('Treasurehider-Globals.lua')
 
-    -- Leave weapons out of the idles and melee sets. You can/should add weapons to the casting sets though
-    -- Your idle set
+    -- Leave weapons out of the idle and melee sets.
+    -- One idle set, DT capped (no separate DT idle): DT-51 / PDT-65 / MDT-56. Refresh: Homiliary 1 + Shamash 3 + Stikini 1.
     sets.me.idle.refresh = {
-        ammo		=	"Homiliary",
-        head		=	"Volte Tiara",--RELIC.Head,
-        body		=	"Shamash Robe",
-        hands		=	"Nyame Gauntlets",
-        --legs		=	Carm.Legs.D,
-        feet		=	"Nyame Sollerets",
-        neck		=	"Loricate Torque +1",
-        waist		=	"Flume Belt +1",
-        left_ear	=	"Etiolation Earring",
-        right_ear	=	"Ethereal Earring",
-        left_ring	=	"Stikini Ring +1",
-        right_ring	=	"Defending Ring",
-        back		=	"Moonlight Cape",
+        ammo        =   "Homiliary",            -- Refresh+1
+        head        =   "Nyame Helm",           -- DT-7
+        body        =   "Shamash Robe",         -- PDT-10, Refresh+3
+        hands       =   "Nyame Gauntlets",      -- DT-7
+        legs        =   "Nyame Flanchard",      -- DT-8
+        feet        =   "Nyame Sollerets",      -- DT-7
+        neck        =   "Loricate Torque +1",   -- DT-6
+        waist       =   "Flume Belt +1",        -- PDT-4
+        left_ear    =   "Etiolation Earring",   -- MDT-3
+        right_ear   =   "Odnowa Earring +1",    -- MDT-2
+        left_ring   =   "Stikini Ring +1",      -- Refresh+1
+        right_ring  =   "Murky Ring",           -- DT-10 (Defending Ring is in the Mog Locker)
+        back        =   "Moonlight Cape",       -- DT-6
     }
+    -- The dt/mdt idle modes point at the same capped set, so F9 can't drop you into an uncapped one.
+    sets.me.idle.dt = sets.me.idle.refresh
+    sets.me.idle.mdt = sets.me.idle.refresh
 
-    -- Your idle DT set
-    sets.me.idle.dt = set_combine(sets.me.idle.refresh,{
-        neck		=	"Loricate Torque +1",
-        head		=	"Nyame Helm",
-        body		=	"Shamash Robe",
-        hands		=	"Nyame Gauntlets",
-        legs		=	RELIC.Legs,
-        feet		=	"Nyame Sollerets",
-		left_ring	=	"Stikini Ring +1",
-        right_ring	=	"Defending Ring",
-    })  
-    sets.me.idle.mdt = set_combine(sets.me.idle.refresh,{
+    sets.me.resting = {}
 
-    })  
-	-- Your MP Recovered Whilst Resting Set
-    sets.me.resting = { 
+    sets.me.latent_refresh = {waist="Fucho-no-Obi"}
 
+    ------------------------------------------------------------------------------------------------------
+    -- Dual Wield sets
+    ------------------------------------------------------------------------------------------------------
+    -- DT-25 (Nyame head/body, Malignance gloves/boots)
+    sets.me.melee.normaldw = {
+        ammo        =   "Coiste Bodhar",
+        head        =   "Nyame Helm",           -- DT-7
+        body        =   "Nyame Mail",           -- DT-9
+        hands       =   "Malignance Gloves",    -- DT-5, STP+12
+        legs        =   "Carmine Cuisses +1",
+        feet        =   "Malignance Boots",     -- DT-4, STP+9
+        neck        =   "Combatant's Torque",
+        waist       =   "Reiki Yotai",          -- DW+7
+        left_ear    =   "Eabani Earring",       -- DW+4
+        right_ear   =   "Sherida Earring",
+        left_ring   =   {name="Chirich Ring +1", bag="wardrobe3"},
+        right_ring  =   {name="Chirich Ring +1", bag="wardrobe5"},
+        back        =   RDMCape.TP,
     }
-    
-    sets.me.latent_refresh = {waist="Fucho-no-obi"}     
-    
-	-- Combat Related Sets
-	------------------------------------------------------------------------------------------------------
-	-- Dual Wield sets
-	------------------------------------------------------------------------------------------------------
-    sets.me.melee.normaldw = set_combine(sets.me.idle.refresh,{   
-        ammo		=	"Ginsen",
-        --head		=	Taeon.Head.TP,
-        body		=	"Ayanmo Corazza +2",
-        hands		=	"Aya. Manopolas +2",
-        left_ring	=	{name="Chirich Ring +1", bag="wardrobe2"}, -- I do this to prevent issues with lag sometimes if 2 ring are the same in same bag GS sometimes only equips 1 of them        
-        --legs		=	Carm.Legs.D,
-        --feet		=	Carm.Feet.B,
-        neck		=	"Anu Torque",
-        waist		=	"Windbuffet Belt +1",
-        left_ear	=	"Telos Earring",
-        right_ear	=	"Sherida Earring",
-        right_ring	=	{name="Chirich Ring +1", bag="wardrobe3"},
-        back		=	RDMCape.TP,   
-    })
     sets.me.melee.accdw = set_combine(sets.me.melee.normaldw,{
-        --head		=	Carm.Head.D,
-        neck		=	"Sanctity Necklace",
-        right_ear	=	"Mache Earring +1",
-        waist		=	"Grunfeld Rope",
+        neck        =   "Sanctity Necklace",
+        right_ear   =   "Mache Earring +1",
+        waist       =   "Kentarch Belt +1",
     })
+    -- TP+DT toggle (F8): DT-52
     sets.me.melee.dtdw = set_combine(sets.me.melee.normaldw,{
-        neck		=	"Twilight Torque",
-        head		=	"Aya. Zucchetto +2",
-        body		=	"Ayanmo Corazza +2",
-        hands		=	"Aya. Manopolas +2",
-        legs		=	RELIC.Legs,
-        feet		=	"Aya. Gambieras +2",
-	left_ring	=	"Ayanmo Ring",
-        right_ring	=	"Defending Ring",
+        legs        =   "Nyame Flanchard",      -- DT-8
+        feet        =   "Nyame Sollerets",      -- DT-7
+        neck        =   "Loricate Torque +1",   -- DT-6
+        right_ring  =   "Murky Ring",           -- DT-10
     })
-    sets.me.melee.mdtdw = set_combine(sets.me.melee.normaldw,{
+    sets.me.melee.mdtdw = sets.me.melee.dtdw
 
-    })
-	------------------------------------------------------------------------------------------------------
-	-- Single Wield sets. -- combines from DW sets
-	-- So canjust put what will be changing when off hand is a shield
- 	------------------------------------------------------------------------------------------------------   
-    sets.me.melee.normalsw = set_combine(sets.me.melee.normaldw,{   
-		main="Mandau",
-		sub="Genmei Shield",
-		ammo="Crepuscular Pebble",
-		head="Volte Tiara",
-		body={ name="Carm. Sc. Mail +1", augments={'Attack+20','"Mag.Atk.Bns."+12','"Dbl.Atk."+4',}},
-		hands="Nyame Gauntlets",
-		legs={ name="Carmine Cuisses +1", augments={'Accuracy+12','DEX+12','MND+20',}},
-		feet="Nyame Sollerets",
-		neck="Combatant's Torque",
-		waist={ name="Sailfi Belt +1", augments={'Path: A',}},
-		left_ear="Telos Earring",
-		right_ear="Sherida Earring",
-		left_ring="Chirich Ring +1",
-		right_ring="Chirich Ring +1",
-		back="Moonlight Cape"
+    ------------------------------------------------------------------------------------------------------
+    -- Single Wield sets (shield in the off hand)
+    ------------------------------------------------------------------------------------------------------
+    sets.me.melee.normalsw = set_combine(sets.me.melee.normaldw,{
+        waist       =   "Windbuffet Belt +1",
+        left_ear    =   "Telos Earring",
     })
     sets.me.melee.accsw = set_combine(sets.me.melee.accdw,{
-
+        left_ear    =   "Telos Earring",
     })
     sets.me.melee.dtsw = set_combine(sets.me.melee.dtdw,{
-
+        waist       =   "Windbuffet Belt +1",
+        left_ear    =   "Telos Earring",
     })
-    sets.me.melee.mdtsw = set_combine(sets.me.melee.mdtdw,{
+    sets.me.melee.mdtsw = sets.me.melee.dtsw
 
-    })
-	
-	------------------------------------------------------------------------------------------------------
+    ------------------------------------------------------------------------------------------------------
     -- Weapon Skills sets just add them by name.
-	------------------------------------------------------------------------------------------------------
+    ------------------------------------------------------------------------------------------------------
     sets.me["Savage Blade"] = {
-        ammo		=	"Regal Gem",
-        head		=	RELIC.Head,
-        body		=	RELIC.Body,
-        hands		=	AF.Hands,
-        legs		=	"Jhakri Slops +2",
-        feet		=	"Jhakri Pigaches +2",
-        neck		=	"Dls. Torque +2",
-        waist		=	"Prosilio Belt +1",
-        left_ear	=	{ name="Moonshade Earring", augments={'Attack+4','TP Bonus +250',}},
-        right_ear	=	"Ishvara Earring",
-        left_ring   	=  	"Stikini Ring +1",
-        right_ring	=	"Rufescent Ring",
-        back		=	RDMCape.MACC,
-	}
-    sets.me["Black Halo"] = {
-        ammo        =   "Regal Gem",
-        head        =   RELIC.Head,
-        body        =   RELIC.Body,
-        hands       =   AF.Hands,
-        legs        =   RELIC.Legs,
-        feet        =   "Jhakri Pigaches +2",
-        neck        =   "Dls. Torque +2",
-        waist       =   "Prosilio Belt +1",
+        ammo        =   "Oshasha's Treatise",   -- WSD+3
+        head        =   RELIC.Head,             -- Vitiation: WSD
+        body        =   "Nyame Mail",
+        hands       =   AF.Hands,               -- Atrophy: WSD
+        legs        =   "Nyame Flanchard",
+        feet        =   EMPY.Feet,              -- Lethargy +2: WSD+8
+        neck        =   "Rep. Plat. Medal",     -- STR+10, Attack+30
+        waist       =   "Sailfi Belt +1",
         left_ear    =   { name="Moonshade Earring", augments={'Attack+4','TP Bonus +250',}},
-        right_ear   =   "Ishvara Earring",
-        left_ring   =   "Stikini Ring +1",
-        right_ring  =   "Rufescent Ring",
+        right_ear   =   "Regal Earring",
+        left_ring   =   "Epaminondas's Ring",
+        right_ring  =   "Ephramad's Ring",
         back        =   RDMCape.MACC,
     }
+    sets.me["Black Halo"] = set_combine(sets.me["Savage Blade"], {
+        right_ring  =   "Metamor. Ring +1",     -- MND (Black Halo is STR/MND)
+    })
     sets.me["Requiescat"] = {
-        ammo        =   "Ginsen",
-        --head        =   Taeon.Head.TP,
-        body        =   "Ayanmo Corazza +2",
-        hands       =   "Jhakri Cuffs +2",
-        legs        =   RELIC.Legs,
-        --feet        =   Carm.Feet.B,
+        ammo        =   "Coiste Bodhar",
+        head        =   "Nyame Helm",
+        body        =   "Nyame Mail",
+        hands       =   "Malignance Gloves",
+        legs        =   "Nyame Flanchard",
+        feet        =   "Nyame Sollerets",
         neck        =   "Fotia Gorget",
         waist       =   "Fotia Belt",
-        left_ear    =   "Mache Earring +1",
+        left_ear    =   { name="Moonshade Earring", augments={'Attack+4','TP Bonus +250',}},
         right_ear   =   "Sherida Earring",
-        left_ring   =   "Begrudging Ring",
+        left_ring   =   "Metamor. Ring +1",
         right_ring  =   "Rufescent Ring",
         back        =   RDMCape.TP,
     }
     sets.me["Chant du Cygne"] = {
-        ammo		=	"Ginsen",
-        --head		=	Taeon.Head.TP,
-        body		=	"Ayanmo Corazza +2",
-        hands		=	"Jhakri Cuffs +2",
-        legs		=	RELIC.Legs,
-        --feet		=	Carm.Feet.B,
-        neck		=	"Fotia Gorget",
-        waist		=	"Fotia Belt",
-        left_ear	=	"Mache Earring +1",
-        right_ear	=	"Sherida Earring",
-        left_ring	=	"Ilabrat Ring",
-        right_ring	=	"Rufescent Ring",
-        back		=	RDMCape.TP,
+        ammo        =   "Yetshila +1",
+        head        =   "Blistering Sallet +1",
+        body        =   "Nyame Mail",
+        hands       =   "Malignance Gloves",
+        legs        =   "Nyame Flanchard",
+        feet        =   "Nyame Sollerets",
+        neck        =   "Fotia Gorget",
+        waist       =   "Fotia Belt",
+        left_ear    =   "Mache Earring +1",
+        right_ear   =   "Sherida Earring",
+        left_ring   =   "Ilabrat Ring",
+        right_ring  =   "Ephramad's Ring",
+        back        =   RDMCape.TP,
     }
     sets.me["Sanguine Blade"] = {
-        ammo		=	"Pemphredo Tathlum",
-        head		=	"Pixie Hairpin +1",
-        --body		=	gear.Amalric_A_Body,
-        hands		=	"Jhakri Cuffs +2",
-        --legs		=	Amal.Legs.A,
-        feet		=	RELIC.Feet,
-        neck		=	"Dls. Torque +2",
-        waist		=	"Refoccilation Stone",
-        left_ear	=	"Ishvara Earring",
-        right_ear	=	"Friomisi Earring",
-        left_ring	=	"Archon Ring",
-        right_ring	=	"Freke Ring",
-        back		=	RDMCape.MACC,
+        ammo        =   "Pemphredo Tathlum",
+        head        =   "Pixie Hairpin +1",
+        body        =   "Nyame Mail",
+        hands       =   "Jhakri Cuffs +2",
+        legs        =   "Nyame Flanchard",
+        feet        =   "Nyame Sollerets",
+        neck        =   "Sibyl Scarf",
+        waist       =   "Orpheus's Sash",
+        left_ear    =   "Regal Earring",
+        right_ear   =   "Friomisi Earring",
+        left_ring   =   "Archon Ring",
+        right_ring  =   "Epaminondas's Ring",
+        back        =   RDMCape.MACC,
     }
-    sets.me["Red Lotus Blade"] = {
-        ammo		=	"Pemphredo Tathlum",
-        head		=	RELIC.Head,
-        --body		=	gear.Amalric_A_Body,
-        hands		=	"Jhakri Cuffs +2",
-        --legs		=	Amal.Legs.A,
-        feet		=	RELIC.Feet,
-        neck		=	"Fotia Gorget",
-        waist		=	"Fotia Belt",
-        left_ear	=	"Ishvara Earring",
-        right_ear	=	"Friomisi Earring",
-        left_ring	=	"Freke Ring",
-        right_ring	=	"Rufescent Ring",
-        back		=	RDMCape.MACC,
-    }
-    sets.me["Seraph Blade"] = {
-        ammo		=	"Pemphredo Tathlum",
-        head		=	RELIC.Head,
-        --body		=	gear.Amalric_A_Body,
-        hands		=	"Jhakri Cuffs +2",
-        --legs		=	Amal.Legs.A,
-        feet		=	RELIC.Feet,
-        neck		=	"Fotia Gorget",
-        waist		=	"Fotia Belt",
-        left_ear	=	"Ishvara Earring",
-        right_ear	=	"Friomisi Earring",
-        left_ring	=	"Weather. Ring",
-        right_ring	=	"Freke Ring",
-        back		=	RDMCape.MACC,
-    }
+    sets.me["Red Lotus Blade"] = set_combine(sets.me["Sanguine Blade"], {
+        head        =   "Nyame Helm",
+        left_ring   =   "Freke Ring",
+    })
+    sets.me["Seraph Blade"] = sets.me["Red Lotus Blade"]
 
-    -- Feel free to add new weapon skills, make sure you spell it the same as in game. These are the only two I ever use though 
-	
-	
     ---------------
     -- Casting Sets
     ---------------
-    sets.precast = {}   		-- Leave this empty  
-    sets.midcast = {}    		-- Leave this empty  
-    sets.aftercast = {}  		-- Leave this empty  
-    sets.midcast.nuking = {}		-- leave this empty
-    sets.midcast.MB	= {}		-- leave this empty   
-    sets.midcast.enhancing = {} 	-- leave this empty   
+    sets.precast = {}
+    sets.midcast = {}
+    sets.aftercast = {}
+    sets.midcast.nuking = {}
+    sets.midcast.MB = {}
+    sets.midcast.enhancing = {}
+
     ----------
     -- Precast
     ----------
-      
-    -- Generic Casting Set that all others take off of. Here you should add all your fast cast RDM need 50 pre JP 42 at master
+    -- Fast Cast: RDM traits give 30 (38 with job points); cap is 80.
+    -- Atrophy head and Vitiation body give FC+14 each at +2/+3.
     sets.precast.casting = {
-        main		=	"Crocea Mors",			--20
-		sub			=	"Sacro Bulwark",
-		ammo		=	"Sapience Orb",			--2
-		head		=	AF.Head,				--16
-        body		=	RELIC.Body,				--15
-		hands		=	"Leyline Gloves",
-        legs		=	"Aya. Cosciales +2",    --6
-		feet		=	"Carmine Greaves +1",
-        neck		=	"Orunmila's Torque",    --5
-        waist		=	"Embla sash",           --5 --Zurim Dominion Points
-        left_ear	=	"Etiolation Earring",   --1
-        right_ear	=	"Enchntr. Earring +1",  --2
-        left_ring	=	"Kishar Ring",          --4
-        right_ring	=	"Rahab Ring",			--2
-    }											--Total:  
+        ammo        =   "Sapience Orb",         -- 2
+        head        =   AF.Head,                -- 14+
+        body        =   RELIC.Body,             -- 14+
+        hands       =   "Leyline Gloves",       -- 8
+        legs        =   "Aya. Cosciales +2",    -- 6
+        feet        =   "Carmine Greaves +1",   -- 8
+        neck        =   "Loricate Torque +1",
+        waist       =   "Flume Belt +1",
+        left_ear    =   "Etiolation Earring",   -- 1
+        right_ear   =   "Enchntr. Earring +1",  -- 2
+        left_ring   =   "Kishar Ring",          -- 4
+        right_ring  =   "Prolix Ring",          -- 2
+        back        =   "Moonlight Cape",
+    }
 
-    sets.precast["Stun"] = set_combine(sets.precast.casting,{
-
-    })
-
-    -- Enhancing Magic, eg. Siegal Sash, etc
-    sets.precast.enhancing = set_combine(sets.precast.casting,{
-
-    })
-  
-    -- Stoneskin casting time -, works off of enhancing -
-    sets.precast.stoneskin = set_combine(sets.precast.enhancing,{
-
-    })
-      
-    -- Curing Precast, Cure Spell Casting time -
+    sets.precast["Stun"] = sets.precast.casting
+    sets.precast.enhancing = sets.precast.casting
+    sets.precast.stoneskin = sets.precast.enhancing
     sets.precast.cure = set_combine(sets.precast.casting,{
-	back		=	"Pahtli Cape",
-        feet		=	"Telchine Pigaches",
-	left_ring	=	"Lebeche Ring",		
+        left_ring   =   "Lebeche Ring",         -- Cure casting time -10%
     })
-      
-    ---------------------
-    -- Ability Precasting
-    ---------------------
 
     sets.precast["Chainspell"] = {body = RELIC.Body}
-	 
 
-	
-	----------
+    ----------
     -- Midcast
     ----------
-	
-    -- Just go make it, inventory will thank you and making rules for each is meh.
-    sets.midcast.Obi = {
-    	waist="Hachirin-no-Obi",
-    }
-    sets.midcast.Orpheus = {
-        waist="Orpheus's Sash",
-    }  
-	-----------------------------------------------------------------------------------------------
-	-- Helix sets automatically derives from casting sets. SO DONT PUT ANYTHING IN THEM other than:
-	-- Pixie in DarkHelix
-	-- Belt that isn't Obi.
-	-----------------------------------------------------------------------------------------------
-    -- Make sure you have a non weather obi in this set. Helix get bonus naturally no need Obi.	
+    sets.midcast.Obi = {waist="Hachirin-no-Obi"}
+    sets.midcast.Orpheus = {waist="Orpheus's Sash"}
+
     sets.midcast.DarkHelix = {
-	head		=	"Pixie Hairpin +1",
-	waist		=	"Refoccilation Stone",
-        left_ring	=	"Archon Ring",
+        head        =   "Pixie Hairpin +1",
+        waist       =   "Eschan Stone",
+        left_ring   =   "Archon Ring",
     }
-    -- Make sure you have a non weather obi in this set. Helix get bonus naturally no need Obi.	
     sets.midcast.Helix = {
-	waist		=	"Refoccilation Stone",
-    }	
+        waist       =   "Eschan Stone",
+    }
 
-    -- Whatever you want to equip mid-cast as a catch all for all spells, and we'll overwrite later for individual spells
+    -- Catch-all for spells without their own set
     sets.midcast.casting = {
-        left_ring	=	"Shiva Ring",    
-        main		=	"Maxentius",
-        sub		=	"Ammurapi Shield",
-        ammo		=	"Pemphredo Tathlum",
-        --head		=	Merl.Head.ACC,
-        --body		=	gear.Amalric_A_Body,
-        --hands		=	Amal.Hands.D,
-        --legs		=	Amal.Legs.A,
-        --feet		=	Amal.Feet.A,
-        neck		=	"Dls. Torque +2",
-        waist		=	"Refoccilation Stone",
-        left_ear	=	"Friomisi Earring",
-        right_ear	=	"Enchntr. Earring +1",
-        back		=	RDMCape.MACC,
-        right_ring	=	"Freke Ring",
+        ammo        =   "Pemphredo Tathlum",
+        head        =   "Ea Hat +1",
+        body        =   "Amalric Doublet +1",
+        hands       =   "Amalric Gages +1",
+        legs        =   "Ea Slops +1",
+        feet        =   "Jhakri Pigaches +2",
+        neck        =   "Sibyl Scarf",
+        waist       =   "Eschan Stone",
+        left_ear    =   "Friomisi Earring",
+        right_ear   =   "Regal Earring",
+        left_ring   =   "Metamor. Ring +1",
+        right_ring  =   "Freke Ring",
+        back        =   RDMCape.MACC,
     }
 
-    sets.midcast.nuking.normal = {
-        main		=	"Maxentius",
-        sub		=	"Ammurapi Shield",
-        left_ring	=	"Shiva Ring",    
-        ammo		=	"Pemphredo Tathlum",
-        --head		=	Merl.Head.ACC,
-        --body		=	gear.Amalric_A_Body,
-        --hands		=	Amal.Hands.D,
-        --legs		=	Amal.Legs.A,
-        --feet		=	Amal.Feet.A,
-        neck		=	"Dls. Torque +2",
-        waist		=	"Refoccilation Stone",
-        left_ear	=	"Friomisi Earring",
-        right_ear	=	"Enchntr. Earring +1",
-        back		=	RDMCape.MACC,
-        right_ring	=	"Freke Ring",
-    }
-    -- used with toggle, default: F10
-    -- Pieces to swap from freen nuke to Magic Burst
+    sets.midcast.nuking.normal = sets.midcast.casting
+    -- Magic Burst: Ea Hat +1 and Ea Slops +1 carry the MB damage; Locus Ring adds MB+5
     sets.midcast.MB.normal = set_combine(sets.midcast.nuking.normal, {
-        left_ring	=	"Mujin Band",    
-        --head		=	Merl.Head.MB,
-        --body		=	Merl.Body.MB,
-        neck		=	"Mizu. Kubikazari",
-        right_ring	=	"Locus Ring",
+        right_ring  =   "Locus Ring",
     })
-	
-    sets.midcast.nuking.acc = {
-        main		=	"Maxentius",
-        sub		=	"Ammurapi Shield",
-        left_ring	=	"Shiva Ring",    
-        ammo		=	"Pemphredo Tathlum",
-        --head		=	Merl.Head.ACC,
-        --body		=	gear.Amalric_A_Body,
-        --hands		=	Amal.Hands.D,
-        --legs		=	Amal.Legs.A,
-        --feet		=	Amal.Feet.A,
-        neck		=	"Dls. Torque +2",
-        waist		=	"Refoccilation Stone",
-        left_ear	=	"Friomisi Earring",
-        right_ear	=	"Enchntr. Earring +1",
-        back		=	RDMCape.MACC,
-        right_ring	=	"Freke Ring",
-    }
-    -- used with toggle, default: F10
-    -- Pieces to swap from freen nuke to Magic Burst
+    sets.midcast.nuking.acc = set_combine(sets.midcast.nuking.normal, {
+        body        =   "Jhakri Robe +2",
+        neck        =   "Erra Pendant",         -- M.Acc+17
+        right_ear   =   "Digni. Earring",
+    })
     sets.midcast.MB.acc = set_combine(sets.midcast.nuking.acc, {
-        left_ring	=	"Mujin Band",    
-        --head		=	Merl.Head.MB,
-        --body		=	Merl.Body.MB,
-        neck		=	"Mizu. Kubikazari",
-        right_ring	=	"Locus Ring",
-    })	
-	
+        right_ring  =   "Locus Ring",
+    })
+
     -- Enfeebling
-
-	sets.midcast.Enfeebling = {} -- leave Empty
-	--Type A-pure macc no potency mod
+    sets.midcast.Enfeebling = {} -- leave Empty
+    -- Type A: pure magic accuracy
     sets.midcast.Enfeebling.macc = {
-        main		=	"Maxentius",
-        sub		=	"Ammurapi Shield",
-        ammo		=	"Regal Gem",
-        head		=	RELIC.Head,
-        --body		=	gear.Amalric_A_Body,
-        --hands		=	Kayk.Hands.A,
-        --legs		=	Chiro.Legs.Acc,
-        feet		=	RELIC.Feet,
-        neck		=	"Dls. Torque +2",
-        waist		=	"Porous Rope",
-        left_ear	=	"Odnowa Earring +1",
-        right_ear	=	"Enchntr. Earring +1",
-        left_ring	=	"Stikini Ring +1",
-        right_ring	=	"Stikini Ring",
-        back		=	RDMCape.MACC
+        ammo        =   "Pemphredo Tathlum",
+        head        =   RELIC.Head,             -- Enfeebling skill
+        body        =   AF.Body,                -- Enfeebling skill
+        hands       =   EMPY.Hands,             -- Enfeebling skill, DT
+        legs        =   "Chironic Hose",        -- M.Acc+28, Enfeebling skill +13
+        feet        =   RELIC.Feet,             -- Enfeebling skill and effect
+        neck        =   "Erra Pendant",         -- M.Acc+17
+        waist       =   "Luminary Sash",        -- M.Acc+10, MND+10
+        left_ear    =   "Regal Earring",
+        right_ear   =   "Digni. Earring",       -- M.Acc+10
+        left_ring   =   "Stikini Ring +1",
+        right_ring  =   "Stikini Ring +1",
+        back        =   RDMCape.MACC,
     }
-	sets.midcast["Stun"] = set_combine(sets.midcast.Enfeebling.macc, {
+    sets.midcast["Stun"] = sets.midcast.Enfeebling.macc
+    -- Type B: MND + potency (Paralyze, Slow, Addle)
+    sets.midcast.Enfeebling.mndpot = set_combine(sets.midcast.Enfeebling.macc, {
+        body        =   EMPY.Body,              -- Enfeebling magic effect
+        right_ring  =   "Metamor. Ring +1",     -- MND
+    })
+    -- Type C: INT + potency (Blind)
+    sets.midcast.Enfeebling.intpot = set_combine(sets.midcast.Enfeebling.macc, {
+        body        =   EMPY.Body,
+        right_ring  =   "Freke Ring",           -- INT
+    })
+    -- Type D: skill + potency (Frazzle, Distract)
+    sets.midcast.Enfeebling.skillpot = set_combine(sets.midcast.Enfeebling.macc, {
+        neck        =   "Incanter's Torque",    -- Magic skills +10
+    })
+    -- Type E: skill + MND + potency
+    sets.midcast.Enfeebling.skillmndpot = set_combine(sets.midcast.Enfeebling.skillpot, {
+        body        =   EMPY.Body,
+        right_ring  =   "Metamor. Ring +1",
+    })
+    -- Type F: potency gear only (Dia, Bio, Gravity). This set was missing, so those spells got no gear.
+    sets.midcast.Enfeebling.potency = set_combine(sets.midcast.Enfeebling.macc, {
+        body        =   EMPY.Body,
+    })
 
-	})
-	--Type B-potency from: Mnd & "Enfeeb Potency" gear
-    sets.midcast.Enfeebling.mndpot = {
-        main		=	"Maxentius",
-        sub		=	"Ammurapi Shield",
-        ammo		=	"Regal Gem",
-        head		=	RELIC.Head,
-        --body		=	gear.Amalric_A_Body,
-        --hands		=	Kayk.Hands.A,
-        --legs		=	Chiro.Legs.Acc,
-        feet		=	RELIC.Feet,
-        neck		=	"Dls. Torque +2",
-        waist		=	"Porous Rope",
-        left_ear	=	"Odnowa Earring +1",
-        right_ear	=	"Enchntr. Earring +1",
-        left_ring	=	"Stikini Ring +1",
-        right_ring	=	"Stikini Ring",
-        back		=	RDMCape.MACC
-    }
-	-- Type C-potency from: Int & "Enfeeb Potency" gear
-    sets.midcast.Enfeebling.intpot = {
-        main		=	"Maxentius",
-        sub		=	"Ammurapi Shield",
-        ammo		=	"Regal Gem",
-        head		=	RELIC.Head,
-        --body		=	gear.Amalric_A_Body,
-        --hands		=	Kayk.Hands.A,
-        --legs		=	Chiro.Legs.Acc,
-        feet		=	RELIC.Feet,
-        neck		=	"Dls. Torque +2",
-        waist		=	"Porous Rope",
-        left_ear	=	"Odnowa Earring +1",
-        right_ear	=	"Enchntr. Earring +1",
-        left_ring	=	"Stikini Ring +1",
-        right_ring	=	"Freke Ring",
-        back		=	RDMCape.MACC
-    }
-	--Type D-potency from: Enfeeb Skill & "Enfeeb Potency" gear
-    sets.midcast.Enfeebling.skillpot = {
-        main		=	"Maxentius",
-        sub		=	"Ammurapi Shield",
-        ammo		=	"Regal Gem",
-        head		=	RELIC.Head,
-        --body		=	gear.Amalric_A_Body,
-        --hands		=	Kayk.Hands.A,
-        --legs		=	Chiro.Legs.Acc,
-        feet		=	RELIC.Feet,
-        neck		=	"Dls. Torque +2",
-        waist		=	"Porous Rope",
-        left_ear	=	"Odnowa Earring +1",
-        right_ear	=	"Enchntr. Earring +1",
-        left_ring	=	"Stikini Ring +1",
-        right_ring	=	"Stikini Ring",
-        back		=	RDMCape.MACC
-    }
-	-- Tpe E-potency from: Enfeeb skill, Mnd, & "Enfeeb Potency" gear
-    sets.midcast.Enfeebling.skillmndpot = {
-        main		=	"Maxentius",
-        sub		=	"Ammurapi Shield",
-        ammo		=	"Regal Gem",
-        head		=	RELIC.Head,
-        --body		=	gear.Amalric_A_Body,
-        --hands		=	Kayk.Hands.A,
-        --legs		=	Chiro.Legs.Acc,
-        feet		=	RELIC.Feet,
-        neck		=	"Dls. Torque +2",
-        waist		=	"Porous Rope",
-        left_ear	=	"Odnowa Earring +1",
-        right_ear	=	"Enchntr. Earring +1",
-        left_ring	=	"Stikini Ring +1",
-        right_ring	=	"Stikini Ring",
-        back		=	RDMCape.MACC
-    }
-	-- Type F-potency from "Enfeebling potency" gear only
-    sets.midcast.Enfeebling.skillmndpot = {
-        main		=	"Maxentius",
-        sub		=	"Ammurapi Shield",
-        ammo		=	"Regal Gem",
-        head		=	RELIC.Head,
-        --body		=	gear.Amalric_A_Body,
-        --hands		=	Kayk.Hands.A,
-        --legs		=	Chiro.Legs.Acc,
-        feet		=	RELIC.Feet,
-        neck		=	"Dls. Torque +2",
-        waist		=	"Porous Rope",
-        left_ear	=	"Odnowa Earring +1",
-        right_ear	=	"Enchntr. Earring +1",
-        left_ring	=	"Stikini Ring +1",
-        right_ring	=	"Stikini Ring",
-        back		=	RDMCape.MACC
-    }
-	
-    -- Enhancing yourself 
+    -- Enhancing yourself (duration)
     sets.midcast.enhancing.duration = {
-        main		=	"Secespita",
-        sub		=	"Ammurapi Shield",
-        ammo		=	"Homiliary",
-        head		=	"Telchine Cap",
-        body		=	RELIC.Body,
-        hands		=	AF.Hands,
-        legs		=	"Telchine Braconi",
-        feet		=	EMPY.Feet,
-        neck		=	"Dls. Torque +2",
-        waist		=	"Olympus Sash",
-        left_ear	=	"Etiolation Earring",
-        right_ear	=	"Andoaa Earring",
-        left_ring	=	"Stikini Ring +1",
-        right_ring	=	"Stikini Ring",
-        back		=	RDMCape.MACC,
+        ammo        =   "Homiliary",
+        body        =   RELIC.Body,             -- Enhancing duration +10%
+        hands       =   AF.Hands,               -- Enhancing duration +18% (+2)
+        feet        =   EMPY.Feet,              -- Enhancing duration +35% (+2)
+        neck        =   "Incanter's Torque",
+        waist       =   "Olympus Sash",
+        left_ear    =   "Etiolation Earring",
+        right_ear   =   "Mimir Earring",        -- Enhancing skill +10
+        left_ring   =   "Stikini Ring +1",
+        right_ring  =   "Stikini Ring +1",
+        back        =   RDMCape.MACC,
     }
-    -- For Potency spells like Temper and Enspells
+    -- Potency spells like Temper and Enspells (skill)
     sets.midcast.enhancing.potency = set_combine(sets.midcast.enhancing.duration, {
-        main		=	"Secespita",
-        sub		=	"Ammurapi Shield",
-        ammo		=	"Homiliary",
-        --head		=	Carm.Head.D,
-        body		=	RELIC.Body,
-        hands		=	RELIC.Hands,
-        legs		=	AF.Legs,
-        feet		=	EMPY.Feet,
-        neck		=	"Dls. Torque +2",
-        waist		=	"Olympus Sash",
-        left_ear	=	"Etiolation Earring",
-        right_ear	=	"Andoaa Earring",
-        left_ring	=	"Stikini Ring +1",
-        right_ring	=	"Stikini Ring",
-        back		=	"Ghostfyre Cape",
-    }) 
-
-    -- This is used when casting under Composure but enhancing someone else other than yourself. 
+        hands       =   RELIC.Hands,            -- Enhancing skill
+        legs        =   AF.Legs,
+    })
+    -- Composure on someone else
     sets.midcast.enhancing.composure = set_combine(sets.midcast.enhancing.duration, {
-        head		=	EMPY.Head,
-        hands		=	AF.Hands,
-        legs		=	EMPY.Legs,
-        back		=	RDMCape.MACC,
-    })  
-
-
-    -- Phalanx
-    sets.midcast.phalanx =  set_combine(sets.midcast.enhancing.duration, {
-        --head		=	Taeon.Head.Phalanx,
-        --body		=	Taeon.Body.Phalanx,
-        --hands		=	Taeon.Hands.Phalanx,
-        --legs		=	Taeon.Legs.Phalanx,
-        --feet		=	Taeon.Feet.Phalanx,
+        head        =   EMPY.Head,
+        body        =   EMPY.Body,
+        legs        =   EMPY.Legs,
     })
 
-    -- Stoneskin
-    sets.midcast.stoneskin = set_combine(sets.midcast.enhancing.duration, {
-	waist		=	"Siegel Sash",
+    -- Phalanx: Taeon pieces with Phalanx +3
+    sets.midcast.phalanx = set_combine(sets.midcast.enhancing.duration, {
+        body        =   { name="Taeon Tabard", augments={'Accuracy+20 Attack+20','Spell interruption rate down -9%','Phalanx +3',}},
+        hands       =   { name="Taeon Gloves", augments={'Accuracy+22','Phalanx +3',}},
+        legs        =   { name="Taeon Tights", augments={'Accuracy+20 Attack+20','"Cure" potency +3%','Phalanx +3',}},
+        feet        =   { name="Taeon Boots", augments={'Accuracy+18 Attack+18','Spell interruption rate down -9%','Phalanx +3',}},
     })
+
+    sets.midcast.stoneskin = set_combine(sets.midcast.enhancing.duration, {})
     sets.midcast.refresh = set_combine(sets.midcast.enhancing.duration, {
-	--head		=	Amal.Head.A,
+        body        =   AF.Body,                -- Refresh potency
+        legs        =   EMPY.Legs,              -- Refresh potency
     })
+    sets.midcast.aquaveil = sets.midcast.refresh
 
-    sets.midcast.aquaveil = set_combine(sets.midcast.refresh, {
-	
-	})
-	
-    sets.midcast["Drain"] = set_combine(sets.midcast.nuking, {
-        main		=	"Rubicundity",
-	head		=	"Pixie Hairpin +1",
-	neck		=	"Erra Pendant",
+    sets.midcast["Drain"] = set_combine(sets.midcast.nuking.normal, {
+        head        =   "Pixie Hairpin +1",
+        neck        =   "Erra Pendant",
+        left_ring   =   "Archon Ring",
     })
     sets.midcast["Aspir"] = sets.midcast["Drain"]
- 	
+
     sets.midcast.cure = {} -- Leave This Empty
-    -- Cure Potency
-    sets.midcast.cure.normal = set_combine(sets.midcast.casting,{
-        main		=	"Chatoyant Staff",
-        ammo		=	"Homiliary",
-        head		=	"Vanya Hood",
-        body		=	"Gende. Bilaut +1",
-        hands		=	"Telchine Gloves", 
-        --legs		=	Chiro.Legs.Acc,
-        feet		=	RELIC.Feet,
-        neck		=	"Fylgja Torque +1",
-        waist		=	"Porous Rope",
-        left_ear	=	"Mendi. Earring",
-        right_ear	=	"Roundel Earring",
-        left_ring	=	"Stikini Ring +1",
-        right_ring	=	"Lebeche Ring",
-        back		=	"Ghostfyre Cape",
-        sub		=	"Enki Strap",
-    })
+    sets.midcast.cure.normal = {
+        ammo        =   "Homiliary",
+        head        =   "Nyame Helm",
+        body        =   "Nyame Mail",
+        hands       =   "Nyame Gauntlets",
+        legs        =   "Chironic Hose",        -- Cure potency
+        feet        =   "Medium's Sabots",      -- Cure potency
+        neck        =   "Incanter's Torque",
+        waist       =   "Luminary Sash",
+        left_ear    =   "Mendi. Earring",       -- Cure potency +5%
+        right_ear   =   "Regal Earring",
+        left_ring   =   "Stikini Ring +1",
+        right_ring  =   "Lebeche Ring",         -- Cure potency +3%
+        back        =   "Moonlight Cape",
+    }
     sets.midcast.cure.weather = set_combine(sets.midcast.cure.normal,{
-
-    })    
-
-    ------------
-    -- Regen
-    ------------	
-	sets.midcast.regen = set_combine(sets.midcast.enhancing.duration, {
-
+        waist       =   "Hachirin-no-Obi",
     })
 
-	
-    ------------
-    -- Aftercast
-    ------------
-      
-    -- I don't use aftercast sets, as we handle what to equip later depending on conditions using a function.
-	
+    sets.midcast.regen = set_combine(sets.midcast.enhancing.duration, {})
+
+    -- No aftercast sets: the library picks idle/melee gear itself.
+
 end

@@ -549,7 +549,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Confectioner's Ring | 1 | All |  |  |
 | Craftmaster's Ring | 1 | All |  |  |
 | Crepuscular Ring | 99 | All |  |  |
-| Defending Ring | 70 | All |  | BLM GEO RUN |
+| Defending Ring | 70 | All |  | BLM RUN |
 | Dim. Ring (Mea) | 99 | All |  | DNC DRK RUN THF |
 | Duck Ring | 1 | All |  |  |
 | Echad Ring | 1 | All |  | DNC DRK THF |
@@ -588,7 +588,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Petrov Ring | 99 | All |  | DRK PLD RUN |
 | Prolix Ring | 92 | All |  | BLM DNC GEO THF |
 | Prouesse Ring | 77 | All |  |  |
-| Purity Ring | 99 | All |  | DNC PLD RUN |
+| Purity Ring | 99 | All |  | DNC GEO PLD RUN |
 | Rajas Ring | 30 | All |  |  |
 | Regal Ring | 99 | 14 jobs |  | DNC PLD RUN THF |
 | Rufescent Ring | 99 | All |  |  |

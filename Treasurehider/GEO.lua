@@ -196,8 +196,8 @@ function get_sets()
     -- Luopan's Out --  notice sets.pan 
     -- This is the base for all perpetuation scenarios, as seen below
     -- Priority: Luopan DT cap (-87.5%, reached by Idris + Geomancy Mitaines), then Luopan regen, then your own DT.
-    -- Your DT: PDT-69 (Genmei 10, Hood 12, Loricate 6, Alabaster 5, Azimuth ear 5, Mitaines 3, Murky 10, Defending 10, Nyame 8),
-    -- MDT-56 (same minus Genmei and Mitaines). Both at the 50 cap. Refresh+4 from the Coat (was +5 from Shamash and two Stikinis, but DT was under the cap).
+    -- Your DT: PDT-59 (Genmei 10, Hood 12, Loricate 6, Alabaster 5, Azimuth ear 5, Mitaines 3, Murky 10, Nyame 8),
+    -- MDT-50 (same minus Genmei and Mitaines, plus Purity 4). Both at the 50 cap. Refresh+4 from the Coat (was +5 from Shamash and two Stikinis, but DT was under the cap).
     sets.pan.idle.normal = {
         main="Idris",
         sub="Genmei Shield",          -- PDT-10
@@ -209,7 +209,7 @@ function get_sets()
 		body="Azimuth Coat +3",       -- Refresh+4 (Shamash Robe: Refresh+3, PDT-10)
         hands="Geomancy Mitaines +3", -- Luopan DT-13, PDT-3
 		ring1="Murky Ring",           -- DT-10 (replaces a Stikini: without it PDT was 49 and MDT 36)
-		ring2="Defending Ring",       -- DT-10 (replaces the other Stikini: magic DT needs it to reach 50; the cape and sandals keep their luopan Regen)
+		ring2={name="Purity Ring", bag="wardrobe"}, -- MDT-4 (replaces the other Stikini so magic DT reaches 50; Defending Ring is in the Mog Locker, which GearSwap can't use)
         back="Nantosuelta's Cape",    -- Pet Regen
         waist="Isa Belt",
         legs="Nyame Flanchard",       -- DT-8

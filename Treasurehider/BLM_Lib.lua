@@ -525,12 +525,14 @@ function precast(spell)
          
             equip(sets.precast.cure)
         -- Enhancing Magic
-        elseif spell.skill == 'Magic' then
+        elseif spell.skill == 'Enhancing Magic' then
          
             equip(sets.precast.enhancing)
             if spell.name == 'Sneak' then
                 windower.ffxi.cancel_buff(71)--[[Cancels Sneak]]
             end
+        elseif spell.skill == 'Elemental Magic' then
+            equip(sets.precast.elemental)
         else
             -- For everything else we go with max fastcast
             equip(sets.precast.casting)

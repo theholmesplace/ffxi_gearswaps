@@ -60,7 +60,7 @@ include('Treasurehider-Globals.lua') -- I list all my Augmented gears in a sidec
 -- You can add or remove modes in the table below, they will get picked up in the cycle automatically. 
 -- to define sets for idle if you add more modes, name them: sets.me.idle.mymode and add 'mymode' in the group.
 -- Same idea for nuke modes. 
-idleModes = M('normal', 'dt')
+idleModes = M('normal')   -- one idle set with DT capped inside it (no separate DT mode)
 -- To add a new mode to nuking, you need to define both sets: sets.midcast.nuking.mynewmode as well as sets.midcast.MB.mynewmode
 nukeModes = M('normal', 'acc')
 
@@ -160,47 +160,42 @@ function get_sets()
 
     -- Capes:
     -- Toutatis's and such
+    -- No Taranus's Cape owned yet (top upgrade). You have two Bane Capes, so name the augments or GearSwap grabs either one.
     BLMCape = {}
-	BLMCape.IDLE		=	{ name="Toutatis's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Store TP"+10','Damage taken-5%',}}
-	BLMCape.NUKE		=	{ name="Toutatis's Cape", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','Weapon skill damage +10%',}}
+	BLMCape.NUKE		=	{ name="Bane Cape", augments={'Elem. magic skill +8','"Mag.Atk.Bns."+4',}}
+	BLMCape.FC			=	{ name="Bane Cape", augments={'Elem. magic skill +6','Dark magic skill +9','"Mag.Atk.Bns."+2','"Fast Cast"+5',}}
 
     sets.me = {}        		-- leave this empty
     sets.buff = {} 				-- leave this empty
     sets.me.idle = {}			-- leave this empty
 
     -- Your idle set
+    -- PDT-61 / MDT-51 (both capped at 50). Refresh: Shamash 3, Volte Gloves 1, Volte Gaiters 1, Stikini 1, Contemplator 1-2.
+    -- Old normal set was only PDT-36 / MDT-26; the DT mode is folded in here (Defending Ring is in the Mog Locker).
     sets.me.idle.normal = {
-        main="Contemplator +1",
+        main="Contemplator +1",			-- Refresh+1~2 (Unity)
         sub="Mensch Strap +1",			--5/0
         ammo="Staunch Tathlum +1",		--3/3
-        head="Volte Beret",
-        body="Shamash Robe",			--10/0
-        hands="Volte Gloves",
-        legs="Volte Brais",
-        feet="Herald's Gaiters",
+        head="Nyame Helm",				--7/7 (replaces Volte Beret Refresh+1; needed for MDT)
+        body="Shamash Robe",			--10/0, Refresh+3
+        hands="Volte Gloves",			-- Refresh+1
+        legs="Nyame Flanchard",			--8/8 (replaces Volte Brais Refresh+1; needed for MDT)
+        feet="Volte Gaiters",			-- Refresh+1 (Herald's Gaiters is not in your inventory; Crier's Gaiters on the run speed toggle)
         neck="Loricate Torque +1",		--6/6
         ear1="Odnowa Earring +1",		--3/5
         ear2="Etiolation Earring",		--0/3
-        ring1={name="Stikini Ring +1", bag="wardrobe4"},
-        ring2={name="Stikini Ring +1", bag="wardrobe5"},
+        ring1="Murky Ring",				--10/10
+        ring2={name="Stikini Ring +1", bag="wardrobe5"},	-- Refresh+1
         back="Moonlight Cape",			--6/6
         waist="Platinum Moogle Belt"	--3/3
     }
-
-    sets.me.idle.dt = set_combine(sets.me.idle.normal,{
-        head="Nyame Helm",				--7/7
-        hands="Nyame Gauntlets",		--7/7
-        legs="Nyame Flanchard",			--7/7
-        feet="Nyame Sollerets",
-        ring1="Defending Ring"			--10/10
-    })
 
 	sets.me.idle.sublimation = set_combine(sets.me.idle.normal,{
 
     })
 
-	-- Herald's Gaiters
-	sets.me.movespeed = {feet="Herald's Gaiters"}
+	-- Movement speed
+	sets.me.movespeed = {feet="Crier's Gaiters"}	-- Movement speed +12% (same as Herald's, which you no longer have)
 
     -- Your MP Recovered Whilst Resting Set
     sets.me.resting = { 
@@ -233,21 +228,22 @@ function get_sets()
     }
     
     -- Weapon Skill sets
+	-- Myrkr only works with Hvergelmir in hand, and it restores MP based on max MP and TP, so stack MP.
+	-- (Old set had Bagua pieces, which are GEO-only, and Niobid Strap / Karieyh Ring, which aren't in your inventory.)
 	sets.me["Myrkr"] = {
-        main="Lathi",
-		sub="Niobid Strap",
-        ammo="Ghastly Tathlum +1",
-        head="Amalric Coif +1",
-        body="Spaekona's Coat +3",
-        hands="Jhakri Cuffs +2",
-        legs="Bagua Pants +3",
-        feet="Bagua Sandals +3",
-		back="Bane Cape",
-        neck="Fotia Gorget",
-        ear1="Regal Earring",
-        ear2="Etiolation Earring",
-        ring2="Karieyh Ring +1",
-        waist="Fotia Belt",
+        ammo="Ghastly Tathlum +1",		-- MP+35
+        head="Amalric Coif +1",			-- MP+141
+        body="Amalric Doublet +1",		-- MP+153
+        hands="Spae. Gloves +3",		-- MP+106
+        legs="Spae. Tonban +3",			-- MP+158
+        feet="Nyame Sollerets",			-- MP+44
+        neck="Sanctity Necklace",
+        ear1="Moonshade Earring",		-- TP Bonus+250
+        ear2="Etiolation Earring",		-- MP+50
+        ring1="Lebeche Ring",			-- MP+40
+        ring2="Metamor. Ring +1",
+		back=BLMCape.NUKE,				-- Bane Cape MP+90
+        waist="Luminary Sash",			-- MP+45
     }
 
     sets.me["Gate of Tartarus"] = {
@@ -284,23 +280,28 @@ function get_sets()
     ----------
       
     -- Generic Casting Set that all others take off of. Here you should add all your fast cast  
+    -- Fast Cast 55 from gear (+15 on /RDM = 70; cap is 80). Old set was about 25.
     sets.precast.casting = {
-    --  /RDM --15
-        ammo="Sapience Orb", --2
-        head="Amalric Coif +1", --11
-        body="Jhakri Robe +2", --2
-        hands="Jhakri Cuffs +2", --2
-        feet="Jhakri Pigaches +2", --1
-        neck="Incanter's Torque",
-        ear1="Etiolation Earring", --1
-        ear2="Wicce Earring +2", --0
-        ring1="Kishar Ring", --4
-		ring2="Prolix Ring", --2
-    }   
+        ammo="Sapience Orb",			--2
+        head="Amalric Coif +1",			--11
+        body="Volte Doublet",			--10
+        hands="Volte Gloves",			--6
+        legs="Volte Brais",				--8
+        feet="Volte Gaiters",			--6
+        neck="Loricate Torque +1",		-- no FC neck owned; DT-6 while casting
+        ear1="Etiolation Earring",		--1
+        ear2="Odnowa Earring +1",		-- DT
+        ring1="Kishar Ring",			--4
+		ring2="Prolix Ring",			--2
+		back=BLMCape.FC,				--5
+		waist="Platinum Moogle Belt",	-- DT-3
+    }
+    -- Used by the lib when /SCH with Dark Arts / Addendum: Black
+    sets.precast.grimoire = sets.precast.casting
 
     -- Enhancing Magic, eg. Siegal Sash, etc
     sets.precast.enhancing = set_combine(sets.precast.casting,{
-		waist="Siegel Sash"
+
     })
 
     -- Enfeebling Magic
@@ -309,10 +310,9 @@ function get_sets()
     })
 
     -- Elemental Magic
+    -- Elemental magic casting time - stacks with FC
     sets.precast.elemental = set_combine(sets.precast.casting,{
-		neck="Sorcerer's Stole +2",
-		ear1="Barkarole earring",
-        ear2="Wicce Earring +2"
+		ear2="Barkaro. Earring",		-- Elemental casting time -3%
     })
   
     -- Stoneskin casting time -, works off of enhancing -
@@ -364,37 +364,46 @@ function get_sets()
     }
 	
 	-- Nuking
+    -- Free nuke. Based on the BG Wiki Community BLM Guide free-nuke set, using what you own.
     sets.midcast.nuking.normal = set_combine(sets.midcast.casting,{
-		main="Septoptic +1",
-		sub="Ammurapi Shield",
-		ammo="Pemphredo Tathlum",
-        head="Archmage's Petasos +3",
-        body="Amalric Doublet +1",
-        hands="Archmage's Gloves +3",
-        legs="Archmage's Tonban +3",
-        feet="Spaekona's Sabots +2",
-        neck="Incanter's Torque",
-        ear1="Barkarole Earring",
+		main="Daybreak",				-- M.Dmg+241 MAB+40 M.Acc+40 (beats Septoptic +1: M.Dmg+124 MAB+16)
+		sub="Ammurapi Shield",			-- MAB+38 M.Acc+38 INT+13
+		ammo="Ghastly Tathlum +1",		-- Magic Damage+11
+        head="Archmage's Petasos +3",	-- MAB+55 (Wicce +3 is BiS; your Wicce is NQ)
+        body="Spaekona's Coat +3",		-- M.Dmg+48 M.Acc+55 and returns 2% of damage as MP (guide's free-nuke body)
+        hands="Archmage's Gloves +3",	-- MAB+50
+        legs="Archmage's Tonban +3",	-- MAB+58 INT+50
+        feet="Archmage's Sabots +3",	-- MAB+54 (Spae. Sabots +2 only MAB+21 M.Dmg+30)
+        neck="Src. Stole +2",			-- M.Acc+30 MAB+7 INT+15 (Incanter's Torque was only skill+10)
+        ear1="Regal Earring",			-- INT+10 MAB+7 (Barkarole is INT+3 MAB+8)
         ear2="Wicce Earring +2",
         ring1="Freke Ring",
-        ring2="Locus Ring",
-        waist="Yamabuki-no-obi",
-		back="Bane Cape",
+        ring2="Metamor. Ring +1",		-- INT; Locus Ring only helps bursts
+        waist="Orpheus's Sash",			-- up to +15% at close range; Hachirin still swaps in on matching weather/day
+		back=BLMCape.NUKE,
     })
+	-- Magic Burst. MB Damage I caps at 40%: Stole 10 + Ea Hat 7 + Ea Houppe 9 + Ea Slops 8 + Jhakri feet 7 = 41.
+	-- MB Damage II is uncapped: Ea 7+9+8 + Spae. Gloves 8 = 32.
 	sets.midcast.MB.normal = set_combine(sets.midcast.nuking.normal, {
+		head="Ea Hat +1",
 		body="Ea Houppe. +1",
-		legs="Ea Slops +1"
+		hands="Spae. Gloves +3",		-- MBD II+8 (Arch. Gloves' MBD+20 would be wasted over the cap)
+		legs="Ea Slops +1",
+		feet="Jhakri Pigaches +2",		-- MBD+7 to reach the cap
 	})
     sets.midcast.nuking.acc = set_combine(sets.midcast.nuking.normal,{
-        back="Null Shawl",        -- M.Acc+50 vs Bane Cape's MAB+4/skill+8: worth it when nukes are getting resisted
+		ammo="Pemphredo Tathlum",
         head="Spaekona's Petasos +3",
-        body="Spaekona's Coat +3",
         hands="Spaekona's Gloves +3",
         legs="Spaekona's Tonban +3",
-        feet="Spaekona's Sabots +2",
+        feet="Spaekona's Sabots +2",	-- Spaekona set bonus adds M.Acc
+        back="Null Shawl",				-- M.Acc+50
+        waist="Null Belt",				-- M.Acc+30
     })
     sets.midcast.MB.acc = set_combine(sets.midcast.MB.normal, {
-
+		ammo="Pemphredo Tathlum",
+        back="Null Shawl",
+        waist="Null Belt",
     })
 
 	-- Enfeebling
@@ -407,14 +416,20 @@ function get_sets()
         hands="Spaekona's Gloves +3",
         legs="Spaekona's Tonban +3",
         feet="Spaekona's Sabots +2",
-        neck="Incanter's Torque",
+        neck="Src. Stole +2",			-- M.Acc+30 (was Incanter's, skill+10)
         ear1="Regal Earring",
-        ear2="Barkarole Earring",
-        ring1={name="Stikini Ring +1", bag="wardrobe4"},
+        ear2="Wicce Earring +2",		-- M.Acc+19 INT/MND+13 (was Barkarole)
+        ring1="Kishar Ring",			-- duration+10%, M.Acc+5
         ring2={name="Stikini Ring +1", bag="wardrobe5"},
-        waist="Luminary Sash",
+        waist="Null Belt",				-- M.Acc+30 (was Luminary Sash, M.Acc+10)
 		back="Null Shawl",        -- M.Acc+50 beats Altruistic Cape's small skill bonus for landing enfeebles
     })
+	-- White enfeebles on /RDM or /WHM (Slow, Paralyze, Silence). The lib calls this set; it was missing.
+	sets.midcast.MndEnfeebling = sets.midcast.IntEnfeebling
+
+	-- Dispelga needs Daybreak in the main hand during the cast
+	sets.midcast["Dispelga"] = set_combine(sets.midcast.IntEnfeebling, {main="Daybreak", sub="Ammurapi Shield"})
+	sets.precast["Dispelga"] = {main="Daybreak", sub="Ammurapi Shield"}
 	
     -- Enhancing
     sets.midcast.enhancing = set_combine(sets.midcast.casting,{
@@ -444,8 +459,8 @@ function get_sets()
         ear2="Wicce Earring +2",
         ring1="Archon Ring",
         ring2="Evanescence Ring",
-        waist="Austerity Belt +1",
-		back="Bane Cape",
+        waist="Fucho-no-Obi",			-- Drain/Aspir potency+8 (Austerity Belt +1 is +5)
+		back=BLMCape.FC,				-- the Bane Cape with Dark magic skill+9
 	})
 
 	sets.midcast["Aspir"] = sets.midcast["Drain"]

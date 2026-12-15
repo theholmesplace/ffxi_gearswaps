@@ -72,7 +72,6 @@ Sub,Enki Strap,Enki Strap,99,WHM BLM RDM BRD SMN SCH GEO,,1,BLM GEO
 Sub,Gada,Gada,119,WHM BLM SMN SCH GEO,"""Cure"" spellcasting time -4%; MND+3; Mag. Acc.+10; ""Mag.Atk.Bns.""+13; DMG:+5",1,BLM GEO
 Sub,Gandring,Gandring,119,THF,Path: A,1,
 Sub,Gandring,Gandring,119,THF,Path: C,1,
-Sub,Genbu's Shield,Genbu's Shield,74,WHM BLM RDM BRD SMN BLU SCH GEO,"""Cure"" potency +4%; ""Cure"" spellcasting time -8%; Mag. Acc.+3",1,
 Sub,Genmei Shield,Genmei Shield,119,WHM BLM RDM BRD SMN BLU SCH GEO,,1,BLM GEO
 Sub,Gleti's Knife,Gleti's Knife,119,RDM THF BRD RNG NIN COR DNC,Path: A,1,
 Sub,Gusterion,Gusterion,99,THF DNC,,1,
@@ -97,7 +96,6 @@ Sub,Purgation,Purgation,119,WAR BST,"Attack+10; ""Store TP""+6; Weapon skill dam
 Sub,Rounsey Wand,Rounsey Wand,30,All,,1,
 Sub,Rubicundity,Rubicundity,119,WHM BLM RDM SMN SCH GEO,"Mag. Acc.+10; ""Mag.Atk.Bns.""+10; Dark magic skill +10; ""Conserve MP""+7",1,BLM GEO
 Sub,Sagasinger,Sagasinger,90,WAR RDM PLD BRD DRG COR DNC,,1,
-Sub,Sandung,Sandung,119,THF,,1,
 Sub,Sea Rob. Cudgel,Sea Robber Cudgel,68,WHM,,1,
 Sub,Seawolf Cudgel,Seawolf Cudgel,68,WHM,,1,
 Sub,Septoptic +1,Septoptic +1,119,WHM BLM RDM SMN BLU SCH GEO,Path: A,1,BLM
@@ -195,7 +193,6 @@ Head,Hjarrandi Helm,Hjarrandi Helm,119,WAR PLD DRK DRG,,1,PLD
 Head,Horos Tiara +3,Horos Tiara +3,119,DNC,"Enhances ""Trance"" effect",1,DNC
 Head,Ig. Burgeonet +3,Ignominy Burgeonet +3,119,DRK,,1,
 Head,Jadeite Visor,Jadeite Visor,1,All,,1,
-Head,Jhakri Coronal +2,Jhakri Coronal +2,119,BLM RDM BLU SCH GEO,,1,
 Head,Jumalik Helm,Jumalik Helm,119,WAR PLD DRK BST DRG,"MND+10; ""Mag.Atk.Bns.""+15; Magic burst dmg.+10%; ""Refresh""+1",1,PLD
 Head,Lilitu Headpiece,Lilitu Headpiece,119,MNK THF BST RNG NIN BLU COR PUP DNC RUN,STR+10; DEX+10; Attack+15; Weapon skill damage +3%,1,
 Head,Loess Barbuta +1,Loess Barbuta +1,119,PLD DRK SAM DRG,Path: A,1,PLD
@@ -245,14 +242,11 @@ Neck,Bathy Choker +1,Bathy Choker +1,99,All,,1,DNC RUN THF
 Neck,Bone. Torque,Boneworker's Torque,70,All,,1,
 Neck,Caro Necklace,Caro Necklace,99,All,,1,GEO
 Neck,Carver's Torque,Carver's Torque,70,All,,1,
-Neck,Charis Necklace,Charis Necklace,80,DNC,,1,
 Neck,Chocobo Torque,Chocobo Torque,81,All,,1,
 Neck,Combatant's Torque,Combatant's Torque,99,All,,1,BLM GEO PLD RUN
-Neck,Elite Royal Collar,Elite Royal Collar,99,All,,1,
 Neck,Erra Pendant,Erra Pendant,99,WHM BLM RDM PLD DRK SMN BLU SCH GEO RUN,,1,BLM DRK GEO
 Neck,Erudit. Necklace,Erudition Necklace,99,THF RNG NIN,,1,
 Neck,Etoile Gorget +2,Etoile Gorget +2,99,DNC,Path: A,1,DNC
-Neck,Faith Torque,Faith Torque,73,All,,1,
 Neck,Fisher's Torque,Fisher's Torque,81,All,,1,
 Neck,Fotia Gorget,Fotia Gorget,72,All,,1,BLM DNC GEO PLD RUN THF
 Neck,Incanter's Torque,Incanter's Torque,99,All,,1,BLM GEO PLD RUN
@@ -270,7 +264,6 @@ Neck,Src. Stole +2,Sorcerer's Stole +2,99,BLM,Path: A,1,BLM
 Neck,Tanner's Torque,Tanner's Torque,70,All,,1,
 Neck,Unmoving Collar +1,Unmoving Collar +1,99,All,Path: A,1,DNC DRK PLD
 Neck,Warder's Charm +1,Warder's Charm +1,99,All,,1,DNC RUN THF
-Earring,Aesir Ear Pendant,Aesir Ear Pendant,75,All,,1,
 Earring,Alabaster Earring,Alabaster Earring,99,All,Path: A,1,DNC DRK
 Earring,Azimuth Earring +1,Azimuth Earring +1,99,GEO,System: 1 ID: 1676 Val: 0; Mag. Acc.+14; Damage taken-5%,1,GEO
 Earring,Barkaro. Earring,Barkarole Earring,99,BLM SCH GEO,,1,BLM GEO
@@ -281,7 +274,6 @@ Earring,Boii Earring +2,Boii Earring +2,99,WAR,System: 1 ID: 1676 Val: 0; Accura
 Earring,Brutal Earring,Brutal Earring,75,All,,1,DRK GEO
 Earring,Burana Earring,Burana Earring,99,PUP,,1,
 Earring,Cessance Earring,Cessance Earring,99,All,,1,BLM DRK PLD THF
-Earring,Colossus's Earring,Colossus's Earring,75,All,,1,
 Earring,Crep. Earring,Crepuscular Earring,99,All,,1,
 Earring,Cryptic Earring,Cryptic Earring,99,All,,1,DNC PLD RUN
 Earring,Dark Earring,Dark Earring,35,All,,1,DRK
@@ -294,17 +286,14 @@ Earring,Erilaz Earring +2,Erilaz Earring +2,99,RUN,System: 1 ID: 1676 Val: 0; Ac
 Earring,Etiolation Earring,Etiolation Earring,99,All,,1,BLM DNC GEO PLD RUN THF
 Earring,Friomisi Earring,Friomisi Earring,99,All,,1,DNC DRK RUN THF
 Earring,Genmei Earring,Genmei Earring,99,All,,1,RUN
-Earring,Gifted Earring,Gifted Earring,88,WHM BLM RDM BRD SMN BLU SCH GEO,,1,
 Earring,Halasz Earring,Halasz Earring,99,All,,1,DNC THF
 Earring,Handler's Earring +1,Handler's Earring +1,99,All,,1,DNC PLD
 Earring,Hearty Earring,Hearty Earring,96,All,,1,DNC PLD RUN
 Earring,Heath. Earring +1,Heathen's Earring +1,99,DRK,System: 1 ID: 1676 Val: 0; Accuracy+11; Mag. Acc.+11; Weapon skill damage +2%,1,DRK
 Earring,Hecate's Earring,Hecate's Earring,90,All,,1,PLD RUN
-Earring,Hermetic Earring,Hermetic Earring,99,All,,1,
 Earring,Hirudinea Earring,Hirudinea Earring,75,BLM DRK SCH GEO,,1,BLM DRK GEO
 Earring,Infused Earring,Infused Earring,99,All,,1,DRK
 Earring,Knightly Earring,Knightly Earring,59,PLD,,1,PLD
-Earring,Lifestorm Earring,Lifestorm Earring,99,All,,1,
 Earring,Liminus Earring,Liminus Earring,91,All,,1,
 Earring,Lugra Earring +1,Lugra Earring +1,99,WAR PLD DRK BST SAM NIN,Path: A,1,DRK PLD
 Earring,Mache Earring +1,Mache Earring +1,99,All,,1,DNC
@@ -551,7 +540,6 @@ Back,Ankou's Mantle,Ankou's Mantle,99,DRK,VIT+20; Accuracy+20 Attack+20; VIT+10;
 Back,Argocham. Mantle,Argochampsa Mantle,99,All,,1,DNC DRK RUN THF
 Back,Bane Cape,Bane Cape,99,BLM,"Elem. magic skill +6; Dark magic skill +9; ""Mag.Atk.Bns.""+2; ""Fast Cast""+5",1,BLM
 Back,Bane Cape,Bane Cape,99,BLM,"Elem. magic skill +8; ""Mag.Atk.Bns.""+4",1,BLM
-Back,Canny Cape,Canny Cape,99,THF,"DEX+3; AGI+5; ""Dual Wield""+3",1,
 Back,Chuparrosa Mantle,Chuparrosa Mantle,97,DRK,,1,DRK
 Back,Cichol's Mantle,Cichol's Mantle,99,WAR,"DEX+20; Accuracy+20 Attack+20; ""Dbl.Atk.""+10; Phys. dmg. taken-10%",1,
 Back,Cichol's Mantle,Cichol's Mantle,99,WAR,STR+20; Accuracy+20 Attack+20; STR+10; Weapon skill damage +10%; Phys. dmg. taken-10%,1,
@@ -564,7 +552,6 @@ Back,Moonlight Cape,Moonlight Cape,99,All,,1,BLM DNC DRK GEO PLD THF
 Back,Nantosuelta's Cape,Nantosuelta's Cape,99,GEO,"HP+60; Eva.+20 /Mag. Eva.+20; Mag. Acc.+10; Pet: ""Regen""+10; Pet: ""Regen""+5",1,GEO
 Back,Nexus Cape,Nexus Cape,30,All,,1,DNC
 Back,Niht Mantle,Niht Mantle,99,DRK,"Attack+12; Dark magic skill +9; ""Drain"" and ""Aspir"" potency +22; Weapon skill damage +4%",1,DRK
-Back,Niht Mantle,Niht Mantle,99,DRK,"Attack+9; ""Drain"" and ""Aspir"" potency +22",1,DRK
 Back,Null Shawl,Null Shawl,99,All,,1,BLM DNC DRK GEO PLD RUN
 Back,Ogma's Cape,Ogma's Cape,99,RUN,"DEX+20; Accuracy+20 Attack+20; DEX+10; ""Dbl.Atk.""+10; Phys. dmg. taken-10%",1,RUN
 Back,Ogma's Cape,Ogma's Cape,99,RUN,HP+60; Eva.+20 /Mag. Eva.+20; HP+20; Enmity+10; Spell interruption rate down-10%,1,RUN
@@ -652,7 +639,6 @@ Legs,Horos Tights +4,Horos Tights +4,119,DNC,,1,DNC
 Legs,Ig. Flanchard +4,Ignominy Flanchard +4,119,DRK,,1,DRK
 Legs,Ighwa Trousers,Ighwa Trousers,119,MNK THF RNG NIN BLU COR PUP DNC RUN,,1,THF
 Legs,Jadeite Chausses,Jadeite Chausses,1,All,,1,
-Legs,Jhakri Slops +1,Jhakri Slops +1,119,BLM RDM BLU SCH GEO,,1,
 Legs,Maculele Tights +3,Maculele Tights +3,119,DNC,,1,DNC
 Legs,Maxixi Tights +2,Maxixi Tights +2,119,DNC,,1,DNC
 Legs,Meg. Chausses +2,Meghanada Chausses +2,119,THF BST RNG COR DNC RUN,,1,

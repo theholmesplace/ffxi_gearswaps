@@ -3,7 +3,7 @@
 Snapshot from the GearSwap export of 2026-11-30 (all bags GearSwap can see: inventory, wardrobes, safe, storage, locker, satchel, sack, case).
 Items stored on **Porter Moogle storage slips are not included** — you own 18 slips, so older AF/Relic/Empyrean pieces may be there.
 
-Equipment: **747** pieces (742 distinct; Kirin's Pole and Uther's Grip discarded 2026-12-15; Null Shawl added by hand 2026-12-09, Chango, Ephramad's Ring, Duty Cyclas and Horos Tights +4 added 2026-12-14 from the Guildwork obtained-items log; Azimuth Coat/Gloves/Tights +2 and Gaiters +3 updated by hand 2026-12-14, Coat +3 on 2026-12-15, Gloves/Tights +3 on 2026-12-15). Machine-readable copy: [`inventory.csv`](inventory.csv).
+Equipment: **733** pieces (728 distinct; Kirin's Pole, Uther's Grip, Aesir Ear Pendant, Colossus's Earring, Hermetic Earring, Gifted Earring, Lifestorm Earring, Sandung, Canny Cape and the Attack+9 Niht Mantle discarded 2026-12-15; six pieces moved to slips, listed below; Null Shawl added by hand 2026-12-09, Chango, Ephramad's Ring, Duty Cyclas and Horos Tights +4 added 2026-12-14 from the Guildwork obtained-items log; Azimuth Coat/Gloves/Tights +2 and Gaiters +3 updated by hand 2026-12-14, Coat +3 on 2026-12-15, Gloves/Tights +3 on 2026-12-15). Machine-readable copy: [`inventory.csv`](inventory.csv).
 
 Columns: **iLv** = item level (for weapons that share a name across upgrade stages, such as Relic, Mythic and Empyrean weapons, this shows the highest stage); **Jobs** = who can equip it; **Main LUAs** = which of your main-job LUAs reference it (blank = none of DRK/GEO/DNC/THF/RUN/PLD/BLM use it).
 
@@ -61,7 +61,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Verethragna | 119 | MNK PUP |  |  |
 | Zantetsuken X | 119 | PLD DRK RUN |  |  |
 
-## Sub (66)
+## Sub (64)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -89,7 +89,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Gada | 119 | WHM BLM SMN SCH GEO | "Cure" spellcasting time -4%; MND+3; Mag. Acc.+10; "Mag.Atk.Bns."+13; DMG:+5 | BLM GEO |
 | Gandring | 119 | THF | Path: A |  |
 | Gandring | 119 | THF | Path: C |  |
-| Genbu's Shield | 74 | WHM BLM RDM BRD SMN BLU SCH GEO | "Cure" potency +4%; "Cure" spellcasting time -8%; Mag. Acc.+3 |  |
 | Genmei Shield | 119 | WHM BLM RDM BRD SMN BLU SCH GEO |  | BLM GEO |
 | Gleti's Knife | 119 | RDM THF BRD RNG NIN COR DNC | Path: A |  |
 | Gusterion | 99 | THF DNC |  |  |
@@ -114,7 +113,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Rounsey Wand | 30 | All |  |  |
 | Rubicundity | 119 | WHM BLM RDM SMN SCH GEO | Mag. Acc.+10; "Mag.Atk.Bns."+10; Dark magic skill +10; "Conserve MP"+7 | BLM GEO |
 | Sagasinger | 90 | WAR RDM PLD BRD DRG COR DNC |  |  |
-| Sandung | 119 | THF |  |  |
 | Sea Rob. Cudgel | 68 | WHM |  |  |
 | Seawolf Cudgel | 68 | WHM |  |  |
 | Septoptic +1 | 119 | WHM BLM RDM SMN BLU SCH GEO | Path: A | BLM |
@@ -188,7 +186,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Yamarang | 99 | THF NIN DNC RUN |  | DNC RUN THF |
 | Yetshila +1 | 99 | WAR RDM THF DRK NIN COR RUN |  | THF |
 
-## Head (74)
+## Head (73)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -227,7 +225,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Horos Tiara +3 | 119 | DNC | Enhances "Trance" effect | DNC |
 | Ig. Burgeonet +3 | 119 | DRK |  |  |
 | Jadeite Visor | 1 | All |  |  |
-| Jhakri Coronal +2 | 119 | BLM RDM BLU SCH GEO |  |  |
 | Jumalik Helm | 119 | WAR PLD DRK BST DRG | MND+10; "Mag.Atk.Bns."+15; Magic burst dmg.+10%; "Refresh"+1 | PLD |
 | Lilitu Headpiece | 119 | MNK THF BST RNG NIN BLU COR PUP DNC RUN | STR+10; DEX+10; Attack+15; Weapon skill damage +3% |  |
 | Loess Barbuta +1 | 119 | PLD DRK SAM DRG | Path: A | PLD |
@@ -267,7 +264,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Wicce Petasos | 109 | BLM |  | BLM |
 | Ziamet Khud | 1 | All |  |  |
 
-## Neck (36)
+## Neck (33)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -282,14 +279,11 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Bone. Torque | 70 | All |  |  |
 | Caro Necklace | 99 | All |  | GEO |
 | Carver's Torque | 70 | All |  |  |
-| Charis Necklace | 80 | DNC |  |  |
 | Chocobo Torque | 81 | All |  |  |
 | Combatant's Torque | 99 | All |  | BLM GEO PLD RUN |
-| Elite Royal Collar | 99 | All |  |  |
 | Erra Pendant | 99 | WHM BLM RDM PLD DRK SMN BLU SCH GEO RUN |  | BLM DRK GEO |
 | Erudit. Necklace | 99 | THF RNG NIN |  |  |
 | Etoile Gorget +2 | 99 | DNC | Path: A | DNC |
-| Faith Torque | 73 | All |  |  |
 | Fisher's Torque | 81 | All |  |  |
 | Fotia Gorget | 72 | All |  | BLM DNC GEO PLD RUN THF |
 | Incanter's Torque | 99 | All |  | BLM GEO PLD RUN |
@@ -308,11 +302,10 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Unmoving Collar +1 | 99 | All | Path: A | DNC DRK PLD |
 | Warder's Charm +1 | 99 | All |  | DNC RUN THF |
 
-## Earring (58)
+## Earring (53)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
-| Aesir Ear Pendant | 75 | All |  |  |
 | Alabaster Earring | 99 | All | Path: A | DNC DRK |
 | Azimuth Earring +1 | 99 | GEO | System: 1 ID: 1676 Val: 0; Mag. Acc.+14; Damage taken-5% | GEO |
 | Barkaro. Earring | 99 | BLM SCH GEO |  | BLM GEO |
@@ -323,7 +316,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Brutal Earring | 75 | All |  | DRK GEO |
 | Burana Earring | 99 | PUP |  |  |
 | Cessance Earring | 99 | All |  | BLM DRK PLD THF |
-| Colossus's Earring | 75 | All |  |  |
 | Crep. Earring | 99 | All |  |  |
 | Cryptic Earring | 99 | All |  | DNC PLD RUN |
 | Dark Earring | 35 | All |  | DRK |
@@ -336,17 +328,14 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Etiolation Earring | 99 | All |  | BLM DNC GEO PLD RUN THF |
 | Friomisi Earring | 99 | All |  | DNC DRK RUN THF |
 | Genmei Earring | 99 | All |  | RUN |
-| Gifted Earring | 88 | WHM BLM RDM BRD SMN BLU SCH GEO |  |  |
 | Halasz Earring | 99 | All |  | DNC THF |
 | Handler's Earring +1 | 99 | All |  | DNC PLD |
 | Hearty Earring | 96 | All |  | DNC PLD RUN |
 | Heath. Earring +1 | 99 | DRK | System: 1 ID: 1676 Val: 0; Accuracy+11; Mag. Acc.+11; Weapon skill damage +2% | DRK |
 | Hecate's Earring | 90 | All |  | PLD RUN |
-| Hermetic Earring | 99 | All |  |  |
 | Hirudinea Earring | 75 | BLM DRK SCH GEO |  | BLM DRK GEO |
 | Infused Earring | 99 | All |  | DRK |
 | Knightly Earring | 59 | PLD |  | PLD |
-| Lifestorm Earring | 99 | All |  |  |
 | Liminus Earring | 91 | All |  |  |
 | Lugra Earring +1 | 99 | WAR PLD DRK BST SAM NIN | Path: A | DRK PLD |
 | Mache Earring +1 | 99 | All |  | DNC |
@@ -600,7 +589,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Warp Ring | 1 | All |  | DNC DRK RUN THF |
 | Wuji Ring | 99 | All |  | PLD |
 
-## Back (44)
+## Back (42)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -613,7 +602,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Argocham. Mantle | 99 | All |  | DNC DRK RUN THF |
 | Bane Cape | 99 | BLM | Elem. magic skill +6; Dark magic skill +9; "Mag.Atk.Bns."+2; "Fast Cast"+5 | BLM |
 | Bane Cape | 99 | BLM | Elem. magic skill +8; "Mag.Atk.Bns."+4 | BLM |
-| Canny Cape | 99 | THF | DEX+3; AGI+5; "Dual Wield"+3 |  |
 | Chuparrosa Mantle | 97 | DRK |  | DRK |
 | Cichol's Mantle | 99 | WAR | DEX+20; Accuracy+20 Attack+20; "Dbl.Atk."+10; Phys. dmg. taken-10% |  |
 | Cichol's Mantle | 99 | WAR | STR+20; Accuracy+20 Attack+20; STR+10; Weapon skill damage +10%; Phys. dmg. taken-10% |  |
@@ -627,7 +615,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Nexus Cape | 30 | All |  | DNC |
 | Null Shawl | 99 | All | Acc/R.Acc/M.Acc+50, Eva/M.Eva+50, Double Attack+7%, Store TP+7 (no augments; added 2026-12-09) | BLM DNC DRK GEO PLD RUN |
 | Niht Mantle | 99 | DRK | Attack+12; Dark magic skill +9; "Drain" and "Aspir" potency +22; Weapon skill damage +4% | DRK |
-| Niht Mantle | 99 | DRK | Attack+9; "Drain" and "Aspir" potency +22 | DRK |
 | Ogma's Cape | 99 | RUN | DEX+20; Accuracy+20 Attack+20; DEX+10; "Dbl.Atk."+10; Phys. dmg. taken-10% | RUN |
 | Ogma's Cape | 99 | RUN | HP+60; Eva.+20 /Mag. Eva.+20; HP+20; Enmity+10; Spell interruption rate down-10% | RUN |
 | Ogma's Cape | 99 | RUN | HP+60; Eva.+20 /Mag. Eva.+20; Mag. Evasion+10; Enmity+10; Parrying rate+5% | RUN |
@@ -686,7 +673,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Windbuffet Belt +1 | 99 | All |  | DRK RUN |
 | Yamabuki-no-Obi | 99 | 13 jobs |  | BLM GEO RUN |
 
-## Legs (63)
+## Legs (62)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -724,7 +711,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Ig. Flanchard +4 | 119 | DRK |  | DRK |
 | Ighwa Trousers | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN |  | THF |
 | Jadeite Chausses | 1 | All |  |  |
-| Jhakri Slops +1 | 119 | BLM RDM BLU SCH GEO |  |  |
 | Maculele Tights +3 | 119 | DNC |  | DNC |
 | Maxixi Tights +2 | 119 | DNC |  | DNC |
 | Meg. Chausses +2 | 119 | THF BST RNG COR DNC RUN |  |  |
@@ -818,6 +804,19 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Waders | 1 | All |  |  |
 | Wicce Sabots | 109 | BLM |  |  |
 | Ziamet Nails | 1 | All |  |  |
+
+## Stored on storage slips (tracked by hand)
+
+The GearSwap export can't see slips, so pieces Holmes moves onto a slip are listed here.
+
+| Item | Slip | Stored |
+|---|---|---|
+| Jhakri Coronal +2 | 23 | 2026-12-15 |
+| Jhakri Slops +1 | 23 | 2026-12-15 |
+| Elite Royal Collar | 03 | 2026-12-15 |
+| Charis Necklace | 08 | 2026-12-15 |
+| Faith Torque | 02 | 2026-12-15 |
+| Genbu's Shield | 02 | 2026-12-15 |
 
 ## Other items (non-equipment)
 

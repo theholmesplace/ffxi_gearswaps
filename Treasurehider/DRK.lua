@@ -63,7 +63,7 @@ sets.engaged.[CombatForm][CombatWeapon][Offense or HybridMode][CustomMeleeGroups
 CombatForm = Haste, DW, SW
 CombatWeapon = GreatSword, Scythe, Apocalypse, Ragnarok, Caladbolg, Liberator, Anguta
 OffenseMode = Mid, Acc -- I got rid of this shit
-HybridMode = PDT
+HybridMode = DT, Acc
 CustomMeleeGroups = AM3, AM, Haste
 CustomClass = OhShit 
 
@@ -129,7 +129,7 @@ end
 function user_setup()
     -- Options: Override default values
     state.OffenseMode:options('Normal')--, 'Mid', 'Acc')
-    state.HybridMode:options('Normal', 'PDT')
+    state.HybridMode:options('Normal', 'DT', 'Acc')   -- Normal / DT (Sakpata's, ~50%) / Acc (high-accuracy build for tough targets)
     state.WeaponskillMode:options('Normal')--, 'Mid', 'Acc')
     state.CastingMode:options('Normal')--, 'Acc')
     state.IdleMode:options('Normal')--, 'Sphere')
@@ -624,10 +624,10 @@ function init_gear_sets()
     })
 
     -- Hybrid
-    sets.engaged.PDT = set_combine(sets.engaged, sets.Defensive)
+    sets.engaged.DT = set_combine(sets.engaged, sets.Defensive)
 
     -- Hybrid with capped delay
-    sets.engaged.Haste.PDT = set_combine(sets.engaged.PDT, sets.DefensiveHigh)
+    sets.engaged.Haste.DT = set_combine(sets.engaged.DT, sets.DefensiveHigh)
 
     -- Liberator
     sets.engaged.Liberator = set_combine(sets.engaged, {
@@ -655,16 +655,16 @@ function init_gear_sets()
     })
 
     -- Hybrid
-    sets.engaged.Liberator.PDT = set_combine(sets.engaged.Liberator, {
+    sets.engaged.Liberator.DT = set_combine(sets.engaged.Liberator, {
         ring1="Murky Ring",
         legs=EMPY.Legs
     })
 
-    sets.engaged.Liberator.PDT.AM3 = set_combine(sets.engaged.Liberator.AM3, sets.Defensive)
+    sets.engaged.Liberator.DT.AM3 = set_combine(sets.engaged.Liberator.AM3, sets.Defensive)
     -- Hybrid with capped delay
-    sets.engaged.Haste.Liberator.PDT = set_combine(sets.engaged.Liberator.PDT, sets.DefensiveHigh)
+    sets.engaged.Haste.Liberator.DT = set_combine(sets.engaged.Liberator.DT, sets.DefensiveHigh)
     -- Hybrid with capped delay + AM3 up
-    sets.engaged.Haste.Liberator.PDT.AM3 = set_combine(sets.engaged.Liberator.PDT.AM3, sets.Defensive)
+    sets.engaged.Haste.Liberator.DT.AM3 = set_combine(sets.engaged.Liberator.DT.AM3, sets.Defensive)
 
     -- Apocalypse
     sets.engaged.Apocalypse = set_combine(sets.engaged, {})
@@ -677,48 +677,48 @@ function init_gear_sets()
     })
 
     -- Hybrid
-    sets.engaged.Apocalypse.PDT = set_combine(sets.engaged.Apocalypse, {})
+    sets.engaged.Apocalypse.DT = set_combine(sets.engaged.Apocalypse, {})
     -- Hybrid with relic AM 
-    -- sets.engaged.Apocalypse.PDT.AM = set_combine(sets.engaged.Apocalypse, sets.Defensive)
+    -- sets.engaged.Apocalypse.DT.AM = set_combine(sets.engaged.Apocalypse, sets.Defensive)
     -- Hybrid with capped delay
-    sets.engaged.Haste.Apocalypse.PDT = set_combine(sets.engaged.Apocalypse.PDT, sets.DefensiveHigh)
+    sets.engaged.Haste.Apocalypse.DT = set_combine(sets.engaged.Apocalypse.DT, sets.DefensiveHigh)
     -- Hybrid with capped delay + AM3 up
-    -- sets.engaged.Haste.Apocalypse.PDT.AM3 = set_combine(sets.engaged.Apocalypse.PDT.AM3, sets.DefensiveHigh)
+    -- sets.engaged.Haste.Apocalypse.DT.AM3 = set_combine(sets.engaged.Apocalypse.DT.AM3, sets.DefensiveHigh)
 
     -- generic scythe
     sets.engaged.Scythe = set_combine(sets.engaged, {})
 
-    sets.engaged.Scythe.PDT = set_combine(sets.engaged.Scythe, sets.Defensive)
+    sets.engaged.Scythe.DT = set_combine(sets.engaged.Scythe, sets.Defensive)
 
     sets.engaged.Haste.Scythe = set_combine(sets.engaged.Haste, {})
 
-    sets.engaged.Haste.Scythe.PDT = set_combine(sets.engaged.Scythe.PDT, sets.DefensiveHigh)
+    sets.engaged.Haste.Scythe.DT = set_combine(sets.engaged.Scythe.DT, sets.DefensiveHigh)
 
     -- generic great sword
     sets.engaged.GreatSword = set_combine(sets.engaged, {
     })
 
-    sets.engaged.GreatSword.PDT = set_combine(sets.engaged.GreatSword, sets.Defensive)
+    sets.engaged.GreatSword.DT = set_combine(sets.engaged.GreatSword, sets.Defensive)
 
     sets.engaged.Haste.GreatSword = set_combine(sets.engaged.Haste, {})
 
-    sets.engaged.Haste.GreatSword.PDT = set_combine(sets.engaged.GreatSword.PDT, sets.DefensiveHigh)
+    sets.engaged.Haste.GreatSword.DT = set_combine(sets.engaged.GreatSword.DT, sets.DefensiveHigh)
 
     -- Ragnarok
     sets.engaged.Ragnarok = set_combine(sets.engaged.GreatSword, {})
     
-    sets.engaged.Ragnarok.PDT = set_combine(sets.engaged.Ragnarok, sets.Defensive)
+    sets.engaged.Ragnarok.DT = set_combine(sets.engaged.Ragnarok, sets.Defensive)
     
     -- Caladbolg
     sets.engaged.Caladbolg = set_combine(sets.engaged.GreatSword, {})
 
-    sets.engaged.Caladbolg.PDT = set_combine(sets.engaged.Caladbolg, sets.Defensive)
+    sets.engaged.Caladbolg.DT = set_combine(sets.engaged.Caladbolg, sets.Defensive)
     
     sets.engaged.Haste.Caladbolg = set_combine(sets.engaged.Caladbolg, { 
         waist="Windbuffet Belt +1"
     })
 
-    sets.engaged.Haste.Caladbolg.PDT = set_combine(sets.engaged.Caladbolg.PDT, sets.DefensiveHigh)
+    sets.engaged.Haste.Caladbolg.DT = set_combine(sets.engaged.Caladbolg.DT, sets.DefensiveHigh)
     
     -- dual wield
     sets.engaged.DW = set_combine(sets.engaged, {
@@ -751,6 +751,45 @@ function init_gear_sets()
     }
 
     sets.SchereEarring = {ear2="Schere Earring"}
+
+    -- Accuracy build (HybridMode 'Acc'): stacks accuracy for high-evasion targets.
+    -- Heathen's +3 head/body/hands/feet carry Acc+60ish each (more than Emi. Gauntlets +1's Acc+57) and body/hands add DT-23%.
+    sets.Accuracy = {
+        ammo="Seething Bomblet +1",                     -- Acc+13
+        head=EMPY.Head,                                 -- Acc+61, DA+6%
+        neck="Abyssal Beads +2",                        -- Acc+15
+        ear1="Telos Earring",                           -- Acc+10, STP+5
+        ear2="Crep. Earring",                           -- Acc+10, STP+5
+        body=EMPY.Body,                                 -- Acc+64, DT-13%
+        hands=EMPY.Hands,                               -- Acc+62, DT-10%
+        ring1="Niqmaddu Ring",
+        ring2={name="Chirich Ring +1", bag="wardrobe5"},-- Acc+10, STP+6
+        back="Null Shawl",                              -- Acc+50, DA+7%, STP+7
+        waist="Null Belt",                              -- Acc+30
+        legs=AF.Legs,                                   -- Acc+59, DA+10%
+        feet=EMPY.Feet,                                 -- Acc+60
+    }
+    sets.DefensiveHigh = sets.DefensiveHigh or sets.Defensive
+
+    -- Build an .Acc variant next to every engaged set (and its AM3 child), so the Acc mode works for every weapon.
+    -- Mote looks sets up as engaged[CombatForm][Weapon][HybridMode][AM3], e.g. sets.engaged.Haste.Liberator.Acc.AM3.
+    -- (set_combine copies child sets too, so the tree has shared tables and loops; 'seen' visits each table once)
+    local seen = {}
+    local function add_acc(node)
+        if seen[node] then return end
+        seen[node] = true
+        for k, child in pairs(node) do
+            if type(child) == 'table' and type(k) == 'string' and k:match('^%u') and k ~= 'DT' and k ~= 'Acc' and k ~= 'AM3' and child.name == nil then
+                add_acc(child)
+            end
+        end
+        local made = false
+        if not node.Acc then node.Acc = set_combine(node, sets.Accuracy); made = true end
+        if node.AM3 and (made or not node.Acc.AM3) then
+            node.Acc.AM3 = set_combine(node.AM3, sets.Accuracy)
+        end
+    end
+    add_acc(sets.engaged)
 end
 
 function job_pretarget(spell, action, spellMap, eventArgs)
@@ -803,7 +842,7 @@ function job_post_midcast(spell, action, spellMap, eventArgs)
         end
     end
 
-    if (state.HybridMode.current == 'PDT' and state.PhysicalDefenseMode.current == 'Reraise') then
+    if (state.HybridMode.current == 'DT' and state.PhysicalDefenseMode.current == 'Reraise') then
         equip(sets.Reraise)
     end
 end

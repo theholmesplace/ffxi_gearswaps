@@ -87,7 +87,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Gada | 119 | WHM BLM SMN SCH GEO | "Cure" spellcasting time -4%; MND+3; Mag. Acc.+10; "Mag.Atk.Bns."+13; DMG:+5 | BLM |
 | Gandring | 119 | THF | Path: A |  |
 | Gandring | 119 | THF | Path: C |  |
-| Genbu's Shield | 74 | WHM BLM RDM BRD SMN BLU SCH GEO | "Cure" potency +4%; "Cure" spellcasting time -8%; Mag. Acc.+3 |  |
 | Genmei Shield | 119 | WHM BLM RDM BRD SMN BLU SCH GEO |  | BLM GEO |
 | Gleti's Knife | 119 | RDM THF BRD RNG NIN COR DNC | Path: A |  |
 | Gusterion | 99 | THF DNC |  |  |
@@ -330,7 +329,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Hirudinea Earring | 75 | BLM DRK SCH GEO |  | BLM DRK GEO |
 | Infused Earring | 99 | All |  | DRK |
 | Knightly Earring | 59 | PLD |  | PLD |
-| Lifestorm Earring | 99 | All |  |  |
 | Liminus Earring | 91 | All |  |  |
 | Lugra Earring +1 | 99 | WAR PLD DRK BST SAM NIN | Path: A | DRK PLD |
 | Mache Earring +1 | 99 | All |  | DNC |
@@ -598,7 +596,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Nantosuelta's Cape | 99 | GEO | HP+60; Eva.+20 /Mag. Eva.+20; Mag. Acc.+10; Pet: "Regen"+10; Pet: "Regen"+5 | GEO |
 | Nexus Cape | 30 | All |  | DNC |
 | Niht Mantle | 99 | DRK | Attack+12; Dark magic skill +9; "Drain" and "Aspir" potency +22; Weapon skill damage +4% | DRK |
-| Niht Mantle | 99 | DRK | Attack+9; "Drain" and "Aspir" potency +22 | DRK |
 | Null Shawl | 99 | All |  | BLM DNC DRK GEO PLD RUN |
 | Ogma's Cape | 99 | RUN | DEX+20; Accuracy+20 Attack+20; DEX+10; "Dbl.Atk."+10; Phys. dmg. taken-10% | RUN |
 | Ogma's Cape | 99 | RUN | HP+60; Eva.+20 /Mag. Eva.+20; HP+20; Enmity+10; Spell interruption rate down-10% | RUN |

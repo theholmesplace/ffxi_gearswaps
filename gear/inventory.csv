@@ -70,7 +70,6 @@ Sub,Enki Strap,Enki Strap,99,WHM BLM RDM BRD SMN SCH GEO,,1,BLM GEO
 Sub,Gada,Gada,119,WHM BLM SMN SCH GEO,"""Cure"" spellcasting time -4%; MND+3; Mag. Acc.+10; ""Mag.Atk.Bns.""+13; DMG:+5",1,BLM
 Sub,Gandring,Gandring,119,THF,Path: A,1,
 Sub,Gandring,Gandring,119,THF,Path: C,1,
-Sub,Genbu's Shield,Genbu's Shield,74,WHM BLM RDM BRD SMN BLU SCH GEO,"""Cure"" potency +4%; ""Cure"" spellcasting time -8%; Mag. Acc.+3",1,
 Sub,Genmei Shield,Genmei Shield,119,WHM BLM RDM BRD SMN BLU SCH GEO,,1,BLM GEO
 Sub,Gleti's Knife,Gleti's Knife,119,RDM THF BRD RNG NIN COR DNC,Path: A,1,
 Sub,Gusterion,Gusterion,99,THF DNC,,1,
@@ -288,7 +287,6 @@ Earring,Hecate's Earring,Hecate's Earring,90,All,,1,PLD RUN
 Earring,Hirudinea Earring,Hirudinea Earring,75,BLM DRK SCH GEO,,1,BLM DRK GEO
 Earring,Infused Earring,Infused Earring,99,All,,1,DRK
 Earring,Knightly Earring,Knightly Earring,59,PLD,,1,PLD
-Earring,Lifestorm Earring,Lifestorm Earring,99,All,,1,
 Earring,Liminus Earring,Liminus Earring,91,All,,1,
 Earring,Lugra Earring +1,Lugra Earring +1,99,WAR PLD DRK BST SAM NIN,Path: A,1,DRK PLD
 Earring,Mache Earring +1,Mache Earring +1,99,All,,1,DNC
@@ -536,7 +534,6 @@ Back,Moonlight Cape,Moonlight Cape,99,All,,1,BLM DNC DRK GEO PLD THF
 Back,Nantosuelta's Cape,Nantosuelta's Cape,99,GEO,"HP+60; Eva.+20 /Mag. Eva.+20; Mag. Acc.+10; Pet: ""Regen""+10; Pet: ""Regen""+5",1,GEO
 Back,Nexus Cape,Nexus Cape,30,All,,1,DNC
 Back,Niht Mantle,Niht Mantle,99,DRK,"Attack+12; Dark magic skill +9; ""Drain"" and ""Aspir"" potency +22; Weapon skill damage +4%",1,DRK
-Back,Niht Mantle,Niht Mantle,99,DRK,"Attack+9; ""Drain"" and ""Aspir"" potency +22",1,DRK
 Back,Null Shawl,Null Shawl,99,All,,1,BLM DNC DRK GEO PLD RUN
 Back,Ogma's Cape,Ogma's Cape,99,RUN,"DEX+20; Accuracy+20 Attack+20; DEX+10; ""Dbl.Atk.""+10; Phys. dmg. taken-10%",1,RUN
 Back,Ogma's Cape,Ogma's Cape,99,RUN,HP+60; Eva.+20 /Mag. Eva.+20; HP+20; Enmity+10; Spell interruption rate down-10%,1,RUN

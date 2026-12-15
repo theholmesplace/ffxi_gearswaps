@@ -3,11 +3,11 @@
 Snapshot from the GearSwap export of 2026-11-30 (all bags GearSwap can see: inventory, wardrobes, safe, storage, locker, satchel, sack, case).
 Items stored on **Porter Moogle storage slips are not included** — you own 18 slips, so older AF/Relic/Empyrean pieces may be there.
 
-Equipment: **749** pieces (744 distinct; Null Shawl added by hand 2026-12-09, Chango, Ephramad's Ring, Duty Cyclas and Horos Tights +4 added 2026-12-14 from the Guildwork obtained-items log; Azimuth Coat/Gloves/Tights +2 and Gaiters +3 updated by hand 2026-12-14, Coat +3 on 2026-12-15). Machine-readable copy: [`inventory.csv`](inventory.csv).
+Equipment: **747** pieces (742 distinct; Kirin's Pole and Uther's Grip discarded 2026-12-15; Null Shawl added by hand 2026-12-09, Chango, Ephramad's Ring, Duty Cyclas and Horos Tights +4 added 2026-12-14 from the Guildwork obtained-items log; Azimuth Coat/Gloves/Tights +2 and Gaiters +3 updated by hand 2026-12-14, Coat +3 on 2026-12-15). Machine-readable copy: [`inventory.csv`](inventory.csv).
 
 Columns: **iLv** = item level (for weapons that share a name across upgrade stages, such as Relic, Mythic and Empyrean weapons, this shows the highest stage); **Jobs** = who can equip it; **Main LUAs** = which of your main-job LUAs reference it (blank = none of DRK/GEO/DNC/THF/RUN/PLD/BLM use it).
 
-## Main (50)
+## Main (49)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -41,7 +41,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Hodadenon | 119 | WAR |  |  |
 | Hvergelmir | 119 | BLM SMN SCH |  |  |
 | Iapetus | 1 | All |  |  |
-| Kirin's Pole | 75 | MNK WHM BLM PLD DRG SMN SCH GEO | DMG:+24; Enha.mag. skill +10; Accuracy+4 |  |
 | Koresuke | 119 | DRG | STR+10; Accuracy+10; "Store TP"+6; DMG:+15 |  |
 | Koresuke | 119 | DRG | STR+5; DMG:+8 |  |
 | Lament | 1 | All |  |  |
@@ -62,7 +61,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Verethragna | 119 | MNK PUP |  |  |
 | Zantetsuken X | 119 | PLD DRK RUN |  |  |
 
-## Sub (67)
+## Sub (66)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -130,7 +129,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Twashtar | 119 | THF BRD DNC | Path: A |  |
 | Twinned Blade | 1 | All |  |  |
 | Twinned Shield | 1 | All |  |  |
-| Uther's Grip | 90 | All |  |  |
 | Utu Grip | 99 | WAR DRK SAM DRG RUN |  | DRK RUN |
 | Wizard's Rod | 119 | BLM RDM SCH GEO |  | GEO |
 

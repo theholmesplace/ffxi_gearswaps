@@ -9,7 +9,7 @@ Main,Beorc Sword,Beorc Sword,109,RUN,,1,
 Main,Borealis,Borealis,99,PLD DRK RUN,,1,
 Main,Brass Zaghnal +1,Brass Zaghnal +1,10,WAR DRK BST,,1,
 Main,Caladbolg,Caladbolg,119,PLD DRK,Path: A,1,DRK
-Main,Chango,Chango,119,WAR,,1,WAR
+Main,Chango,Chango,119,WAR,,1,
 Main,Chastisers,Chastisers,119,MNK PUP,,1,
 Main,Claustrum,Claustrum,119,BLM SMN,,1,BLM
 Main,Cobra Staff,Cobra Staff,1,All,,1,
@@ -26,13 +26,12 @@ Main,Godhands,Godhands,119,MNK PUP,,1,
 Main,Grioavolr,Grioavolr,119,WHM BLM RDM BRD SMN SCH GEO,"Mag. crit. hit dmg. +3%; Mag. Acc.+22; ""Mag.Atk.Bns.""+21; Magic Damage +6",1,
 Main,Helheim,Helheim,119,WAR PLD DRK RUN,,1,
 Main,Himthige,Himthige,99,WAR,,1,
-Main,Hodadenon,Hodadenon,119,WAR,,1,
 Main,Hvergelmir,Hvergelmir,119,BLM SMN SCH,,1,
 Main,Iapetus,Iapetus,1,All,,1,
 Main,Koresuke,Koresuke,119,DRG,"STR+10; Accuracy+10; ""Store TP""+6; DMG:+15",1,
 Main,Koresuke,Koresuke,119,DRG,STR+5; DMG:+8,1,
 Main,Lament,Lament,1,All,,1,
-Main,Lathi,Lathi,119,BLM,"INT+15; ""Mag.Atk.Bns.""+15; Mag. Acc.+15",1,BLM
+Main,Lathi,Lathi,119,BLM,"INT+15; ""Mag.Atk.Bns.""+15; Mag. Acc.+15",1,
 Main,Liberator,Liberator,119,DRK,Path: A,1,DRK
 Main,Lionheart,Lionheart,119,RUN,,1,RUN
 Main,Misanthropy,Misanthropy,119,DRK,,1,
@@ -41,13 +40,12 @@ Main,Mutsunokami +1,Mutsunokami +1,1,All,,1,
 Main,Ragnarok,Ragnarok,119,WAR PLD DRK,,1,DRK
 Main,Ram Staff,Ram Staff,1,All,,1,
 Main,Router,Router,119,WAR,,1,
-Main,Serenity,Serenity,119,WHM BLM RDM BRD SMN SCH GEO,"MP+50; Enha.mag. skill +10; ""Cure"" potency +5%; ""Cure"" spellcasting time -10%",1,
+Main,Serenity,Serenity,119,WHM BLM RDM BRD SMN SCH GEO,"MP+50; Enha.mag. skill +10; ""Cure"" potency +5%; ""Cure"" spellcasting time -10%",1,GEO
 Main,Soboro Sukehiro,Soboro Sukehiro,50,SAM,,1,
 Main,Tenkomaru,Tenkomaru,99,SAM,,1,
 Main,Tokkosho,Tokkosho,1,All,,1,
 Main,Ukonvasara,Ukonvasara,119,WAR,,1,
 Main,Verethragna,Verethragna,119,MNK PUP,,1,
-Main,Zantetsuken X,Zantetsuken X,119,PLD DRK RUN,,1,
 Sub,Aegis,Aegis,99,PLD,,1,PLD
 Sub,Aeneas,Aeneas,119,THF BRD DNC,,1,
 Sub,Aern Axe,Aern Axe,1,All,,1,
@@ -64,18 +62,19 @@ Sub,Burtgang,Burtgang,119,PLD,,1,PLD
 Sub,Centovente,Centovente,99,THF BRD DNC,TP Bonus +1000,1,
 Sub,Chac-chacs,Chac-Chacs,1,All,,1,
 Sub,Chicken Knife II,Chicken Knife Ii,1,All,,1,
-Sub,Daybreak,Daybreak,119,WHM BLM RDM BRD SMN SCH GEO,,1,GEO
+Sub,Daybreak,Daybreak,119,WHM BLM RDM BRD SMN SCH GEO,,1,BLM
 Sub,Debahocho +1,Debahocho +1,1,All,,1,
 Sub,Demers. Degen +1,Demersal Degen +1,119,WAR RDM PLD BRD DRG COR DNC,,1,
 Sub,Divinity,Divinity,119,WAR WHM PLD GEO,Attack+10; Accuracy+10; Phys. dmg. taken -3%; DMG:+15,1,
 Sub,Enki Strap,Enki Strap,99,WHM BLM RDM BRD SMN SCH GEO,,1,BLM GEO
-Sub,Gada,Gada,119,WHM BLM SMN SCH GEO,"""Cure"" spellcasting time -4%; MND+3; Mag. Acc.+10; ""Mag.Atk.Bns.""+13; DMG:+5",1,BLM GEO
+Sub,Gada,Gada,119,WHM BLM SMN SCH GEO,"""Cure"" spellcasting time -4%; MND+3; Mag. Acc.+10; ""Mag.Atk.Bns.""+13; DMG:+5",1,BLM
 Sub,Gandring,Gandring,119,THF,Path: A,1,
 Sub,Gandring,Gandring,119,THF,Path: C,1,
+Sub,Genbu's Shield,Genbu's Shield,74,WHM BLM RDM BRD SMN BLU SCH GEO,"""Cure"" potency +4%; ""Cure"" spellcasting time -8%; Mag. Acc.+3",1,
 Sub,Genmei Shield,Genmei Shield,119,WHM BLM RDM BRD SMN BLU SCH GEO,,1,BLM GEO
 Sub,Gleti's Knife,Gleti's Knife,119,RDM THF BRD RNG NIN COR DNC,Path: A,1,
 Sub,Gusterion,Gusterion,99,THF DNC,,1,
-Sub,Idris,Idris,119,GEO,,1,GEO
+Sub,Idris,Idris,119,GEO,Path: A,1,GEO
 Sub,Kam'lanaut's Sword,Kam'Lanaut's Sword,1,All,,1,
 Sub,Kanaria,Kanaria,119,NIN,Phys. dmg. taken -2%; DEX+6; Accuracy+24; Attack+11; DMG:+13,1,
 Sub,Kraken Club,Kraken Club,63,WAR MNK WHM BLM RDM THF PLD DRK BST BRD RNG SAM NIN DRG SMN,,1,
@@ -83,7 +82,7 @@ Sub,Loxotic Mace +1,Loxotic Mace +1,119,WAR DRK RUN,Path: A,1,
 Sub,Malevolence,Malevolence,119,WAR BLM RDM THF PLD DRK BST BRD RNG SAM NIN DRG SMN SCH GEO,"INT+10; Mag. Acc.+10; ""Mag.Atk.Bns.""+10; ""Fast Cast""+5",1,GEO
 Sub,Mandau,Mandau,119,RDM THF BRD,,1,
 Sub,Matron's Knife,Matron's Knife,71,WAR THF PLD DRK BRD RNG SAM NIN DRG COR PUP DNC,,1,
-Sub,Maxentius,Maxentius,119,WHM BLM RDM SMN BLU SCH GEO,,1,BLM GEO
+Sub,Maxentius,Maxentius,119,WHM BLM RDM SMN BLU SCH GEO,,1,BLM
 Sub,Mensch Strap +1,Mensch Strap +1,99,WAR WHM BLM RDM DRK BRD SAM DRG SMN SCH GEO RUN,,1,BLM RUN
 Sub,Mpu Gandring,Mpu Gandring,119,RDM THF BRD DNC,,1,
 Sub,Naegling,Naegling,119,WAR RDM THF PLD DRK BST BRD RNG NIN DRG BLU COR RUN,,1,DRK
@@ -98,10 +97,10 @@ Sub,Rubicundity,Rubicundity,119,WHM BLM RDM SMN SCH GEO,"Mag. Acc.+10; ""Mag.Atk
 Sub,Sagasinger,Sagasinger,90,WAR RDM PLD BRD DRG COR DNC,,1,
 Sub,Sea Rob. Cudgel,Sea Robber Cudgel,68,WHM,,1,
 Sub,Seawolf Cudgel,Seawolf Cudgel,68,WHM,,1,
-Sub,Septoptic +1,Septoptic +1,119,WHM BLM RDM SMN BLU SCH GEO,Path: A,1,BLM
+Sub,Septoptic +1,Septoptic +1,119,WHM BLM RDM SMN BLU SCH GEO,Path: A,1,
 Sub,Setan Kober,Setan Kober,119,DNC,Path: A,1,
 Sub,Smythe's Shield,Smythe's Shield,1,All,,1,
-Sub,Sors Shield,Sors Shield,109,WHM BLM RDM PLD DRK SMN BLU SCH GEO RUN,,1,BLM GEO
+Sub,Sors Shield,Sors Shield,109,WHM BLM RDM PLD DRK SMN BLU SCH GEO RUN,,1,BLM
 Sub,Srivatsa,Srivatsa,119,PLD,,1,PLD
 Sub,Taming Sari,Taming Sari,119,THF BRD DNC,STR+8; DEX+9; DMG:+13,1,
 Sub,Tengu War Fan,Tengu War Fan,1,All,,1,
@@ -133,28 +132,27 @@ Ammo,Barathrum,Barathrum,99,WAR THF DRK NIN RUN,,1,THF
 Ammo,C. Palug Stone,Cath Palug Stone,99,THF NIN DNC RUN,,1,DNC THF
 Ammo,Charis Feather,Charis Feather,84,DNC,,1,DNC
 Ammo,Coiste Bodhar,Coiste Bodhar,99,WAR MNK RDM THF PLD DRK BST BRD RNG SAM NIN DRG BLU COR DNC RUN,Path: A,1,DNC DRK RUN
-Ammo,Crepuscular Pebble,Crepuscular Pebble,99,All,,1,
+Ammo,Crepuscular Pebble,Crepuscular Pebble,99,All,,1,DNC
 Ammo,Drill Calamary,Drill Calamary,1,All,,1,
 Ammo,Dwarf Pugil,Dwarf Pugil,1,All,,4,
-Ammo,Esper Stone +1,Esper Stone +1,99,WHM BLM RDM BRD SMN SCH GEO,,1,BLM GEO
+Ammo,Esper Stone +1,Esper Stone +1,99,WHM BLM RDM BRD SMN SCH GEO,,1,BLM
 Ammo,Floestone,Floestone,99,All,,1,PLD
 Ammo,Fly Lure,Fly Lure,1,All,,1,
 Ammo,Frog Lure,Frog Lure,1,All,,1,
-Ammo,Ghastly Tathlum +1,Ghastly Tathlum +1,99,All,Path: A,1,BLM GEO
+Ammo,Ghastly Tathlum +1,Ghastly Tathlum +1,99,All,Path: A,1,BLM
 Ammo,Ginsen,Ginsen,99,WAR MNK RDM THF PLD DRK BST BRD RNG SAM NIN DRG BLU COR DNC RUN,,1,PLD
 Ammo,Homiliary,Homiliary,99,WHM RDM PLD SCH RUN,,1,RUN
 Ammo,Knobkierrie,Knobkierrie,99,WAR MNK DRK SAM DRG RUN,,1,DRK
-Ammo,Oshasha's Treatise,Oshasha's Treatise,99,All,,1,
-Ammo,Pemphredo Tathlum,Pemphredo Tathlum,99,All,,1,BLM DNC DRK GEO
+Ammo,Pemphredo Tathlum,Pemphredo Tathlum,99,All,,1,BLM DNC DRK
 Ammo,Per. Lucky Egg,Perfect Lucky Egg,99,All,,1,DNC DRK RUN
 Ammo,Robber Rig,Robber Rig,1,All,,1,
 Ammo,Sabiki Rig,Sabiki Rig,1,All,,1,
 Ammo,Sapience Orb,Sapience Orb,99,All,,1,BLM DNC DRK PLD RUN THF
 Ammo,Sea Dragon Liver,Sea Dragon Liver,1,All,,1,
-Ammo,Seeth. Bomblet +1,Seething Bomblet +1,99,WAR THF DRK NIN RUN,Path: A,1,RUN THF
+Ammo,Seeth. Bomblet +1,Seething Bomblet +1,99,WAR THF DRK NIN RUN,Path: A,1,DRK RUN THF
 Ammo,Shrimp Lure,Shrimp Lure,1,All,,1,
 Ammo,Slice of Carp,Slice Of Moat Carp,1,All,,1,
-Ammo,Staunch Tathlum +1,Staunch Tathlum +1,99,All,,1,BLM DNC DRK GEO PLD RUN THF
+Ammo,Staunch Tathlum +1,Staunch Tathlum +1,99,All,,1,BLM DNC DRK PLD RUN THF
 Ammo,Voluspa Tathlum,Voluspa Tathlum,99,MNK RDM THF BST RNG NIN DRG COR PUP DNC RUN,,1,DNC
 Ammo,Yamarang,Yamarang,99,THF NIN DNC RUN,,1,DNC RUN THF
 Ammo,Yetshila +1,Yetshila +1,99,WAR RDM THF DRK NIN COR RUN,,1,THF
@@ -163,7 +161,6 @@ Head,Acro Helm,Acro Helm,119,WAR PLD DRK BST SAM DRG,Attack+25; Weapon Skill Acc
 Head,Adhemar Bonnet +1,Adhemar Bonnet +1,119,MNK THF RNG NIN BLU COR DNC RUN,STR+12; DEX+12; Attack+20,1,THF
 Head,Amalric Coif +1,Amalric Coif +1,119,BLM RDM SMN BLU SCH GEO,"MP+80; Mag. Acc.+20; ""Mag.Atk.Bns.""+20",1,BLM GEO
 Head,Arch. Petasos +3,Archmage's Petasos +3,119,BLM,Increases Ancient Magic damage and magic burst damage,1,BLM
-Head,Armada Celata,Armada Celata,73,WAR DRK BST,,1,
 Head,Aurum Armet,Aurum Armet,72,WAR PLD DRK BST DRG,,1,
 Head,Azimuth Hood +3,Azimuth Hood +3,119,GEO,,1,GEO
 Head,Bagua Galero +3,Bagua Galero +3,119,GEO,"Enhances ""Primeval Zeal"" effect",1,GEO
@@ -191,7 +188,7 @@ Head,Hecatomb Cap +1,Hecatomb Cap +1,73,WAR THF PLD DRK BST BRD DRG RUN,"""Dbl.A
 Head,Herculean Helm,Herculean Helm,119,MNK THF RNG NIN BLU COR PUP DNC RUN,"CHR+5; Weapon skill damage +2%; Mag. Acc.+19 ""Mag.Atk.Bns.""+19",1,THF
 Head,Hjarrandi Helm,Hjarrandi Helm,119,WAR PLD DRK DRG,,1,PLD
 Head,Horos Tiara +3,Horos Tiara +3,119,DNC,"Enhances ""Trance"" effect",1,DNC
-Head,Ig. Burgeonet +3,Ignominy Burgeonet +3,119,DRK,,1,
+Head,Ig. Burgeonet +3,Ignominy Burgeonet +3,119,DRK,,1,DRK
 Head,Jadeite Visor,Jadeite Visor,1,All,,1,
 Head,Jumalik Helm,Jumalik Helm,119,WAR PLD DRK BST DRG,"MND+10; ""Mag.Atk.Bns.""+15; Magic burst dmg.+10%; ""Refresh""+1",1,PLD
 Head,Lilitu Headpiece,Lilitu Headpiece,119,MNK THF BST RNG NIN BLU COR PUP DNC RUN,STR+10; DEX+10; Attack+15; Weapon skill damage +3%,1,
@@ -204,13 +201,12 @@ Head,Mummu Bonnet +2,Mummu Bonnet +2,119,MNK THF RNG NIN COR DNC,,1,DNC THF
 Head,Nocturnus Helm,Nocturnus Helm,75,WAR PLD DRK BST SAM DRG,,1,
 Head,Nyame Helm,Nyame Helm,119,All,Path: C,1,BLM DNC DRK GEO RUN THF
 Head,Odyssean Helm,Odyssean Helm,119,WAR PLD DRK,STR+10; MND+3; Weapon skill damage +8%; Accuracy+16 Attack+16,1,PLD
-Head,Otomi Helm,Otomi Helm,115,WAR PLD DRK BST SAM DRG,"Haste+2; ""Snapshot""+2; STR+8",1,
 Head,Pill. Bonnet +3,Pillager's Bonnet +3,119,THF,,1,THF
 Head,Pixie Hairpin +1,Pixie Hairpin +1,118,All,,1,DRK
 Head,Plun. Bonnet +3,Plunderer's Bonnet +3,119,THF,"Enhances ""Aura Steal"" effect",1,THF
 Head,Pup. Taj,Puppetry Taj,60,PUP,,1,
 Head,Ratri Sallet +1,Ratri Sallet +1,119,DRK,,1,DRK
-Head,Rogue's Bonnet,Rogue's Bonnet,54,THF,,1,
+Head,Rogue's Bonnet,Rogue's Bonnet,54,THF,,1,THF
 Head,Rune. Bandeau +3,Runeist Bandeau +3,119,RUN,,1,RUN
 Head,Sakpata's Helm,Sakpata's Helm,119,WAR PLD DRK,Path: A,1,DRK
 Head,Shaded Specs.,Shaded Spectacles,1,All,,1,
@@ -219,17 +215,16 @@ Head,Souv. Schaller +1,Souveran Schaller +1,119,WAR PLD,"HP+105; Enmity+9; Poten
 Head,Spae. Petasos +3,Spaekona's Petasos +3,119,BLM,,1,BLM
 Head,Straw Hat,Straw Hat,1,All,,1,
 Head,Striga Crown,Striga Crown,97,BLM DRK SCH GEO,,1,
-Head,Sulevia's Mask +2,Sulevia's Mask +2,119,WAR PLD DRK DRG,,1,
 Head,Taeon Chapeau,Taeon Chapeau,119,MNK RDM THF BST RNG NIN DRG BLU COR PUP DNC RUN,Evasion+25; Spell interruption rate down -8%; HP+45,1,THF
 Head,Tlahtlamah Glasses,Tlahtlamah Glasses,1,All,,1,
 Head,Turms Cap +1,Turms Cap +1,119,THF DNC RUN,,1,DNC RUN THF
 Head,Twilight Helm,Twilight Helm,90,WAR PLD DRK BST SAM DRG,,1,PLD
-Head,Volte Beret,Volte Beret,119,WHM BLM RDM BRD SMN SCH GEO,,1,BLM
+Head,Volte Beret,Volte Beret,119,WHM BLM RDM BRD SMN SCH GEO,,1,
 Head,Volte Cap,Volte Cap,119,All,,1,DNC DRK RUN
 Head,Volte Salade,Volte Salade,119,WAR PLD DRK,,1,PLD
 Head,Volte Tiara,Volte Tiara,119,WAR MNK RDM THF PLD DRK BST BRD RNG SAM NIN DRG BLU COR PUP DNC RUN,,1,
 Head,Wh. Rarab Cap +1,White Rarab Cap +1,1,All,,1,PLD
-Head,Wicce Petasos,Wicce Petasos,109,BLM,,1,BLM
+Head,Wicce Petasos +2,Wicce Petasos +2,119,BLM,,1,
 Head,Ziamet Khud,Ziamet Khud,1,All,,1,
 Neck,Abyssal Beads +2,Abyssal Bead Necklace +2,99,DRK,Path: A,1,DRK
 Neck,Adoulin's Refuge +1,Adoulin's Refuge +1,99,All,,1,
@@ -238,33 +233,32 @@ Neck,Alchemst. Torque,Alchemist's Torque,70,All,,1,
 Neck,Asn. Gorget +2,Assassin's Gorget +2,99,THF,Path: A,1,THF
 Neck,Baetyl Pendant,Baetyl Pendant,99,All,,1,DNC GEO RUN THF
 Neck,Bagua Charm +2,Bagua Charm +2,99,GEO,Path: A,1,GEO
-Neck,Bathy Choker +1,Bathy Choker +1,99,All,,1,DNC RUN THF
+Neck,Bathy Choker +1,Bathy Choker +1,99,All,,1,DNC GEO RUN THF
 Neck,Bone. Torque,Boneworker's Torque,70,All,,1,
-Neck,Caro Necklace,Caro Necklace,99,All,,1,GEO
 Neck,Carver's Torque,Carver's Torque,70,All,,1,
 Neck,Chocobo Torque,Chocobo Torque,81,All,,1,
-Neck,Combatant's Torque,Combatant's Torque,99,All,,1,BLM GEO PLD RUN
+Neck,Combatant's Torque,Combatant's Torque,99,All,,1,BLM PLD RUN
 Neck,Erra Pendant,Erra Pendant,99,WHM BLM RDM PLD DRK SMN BLU SCH GEO RUN,,1,BLM DRK GEO
 Neck,Erudit. Necklace,Erudition Necklace,99,THF RNG NIN,,1,
 Neck,Etoile Gorget +2,Etoile Gorget +2,99,DNC,Path: A,1,DNC
 Neck,Fisher's Torque,Fisher's Torque,81,All,,1,
-Neck,Fotia Gorget,Fotia Gorget,72,All,,1,BLM DNC GEO PLD RUN THF
+Neck,Fotia Gorget,Fotia Gorget,72,All,,1,DNC GEO PLD RUN THF
 Neck,Incanter's Torque,Incanter's Torque,99,All,,1,BLM GEO PLD RUN
 Neck,Iskur Gorget,Iskur Gorget,99,THF RNG NIN COR,,1,
-Neck,Loricate Torque +1,Loricate Torque +1,99,All,Path: A,1,BLM DNC PLD RUN
+Neck,Loricate Torque +1,Loricate Torque +1,99,All,Path: A,1,BLM DNC GEO PLD RUN
 Neck,Moonlight Necklace,Moonlight Necklace,99,WAR MNK PLD NIN RUN,,1,PLD RUN
 Neck,Nicander's Necklace,Nicander's Necklace,99,All,,1,PLD RUN
 Neck,Pentalagus Charm,Pentalagus Charm,99,THF,,1,THF
 Neck,Portafurnace,Portafurnace,1,All,,1,
-Neck,Rep. Plat. Medal,Republican Platinum Medal,99,All,,1,
-Neck,Sanctity Necklace,Sanctity Necklace,99,All,,1,DRK PLD RUN
-Neck,Sibyl Scarf,Sibyl Scarf,99,All,,1,
+Neck,Rep. Plat. Medal,Republican Platinum Medal,99,All,,1,GEO
+Neck,Sanctity Necklace,Sanctity Necklace,99,All,,1,BLM DRK PLD RUN
+Neck,Sibyl Scarf,Sibyl Scarf,99,All,,1,GEO
 Neck,Smithy's Torque,Smithy's Torque,70,All,,1,
 Neck,Src. Stole +2,Sorcerer's Stole +2,99,BLM,Path: A,1,BLM
 Neck,Tanner's Torque,Tanner's Torque,70,All,,1,
 Neck,Unmoving Collar +1,Unmoving Collar +1,99,All,Path: A,1,DNC DRK PLD
-Neck,Warder's Charm +1,Warder's Charm +1,99,All,,1,DNC RUN THF
-Earring,Alabaster Earring,Alabaster Earring,99,All,Path: A,1,DNC DRK
+Neck,Warder's Charm +1,Warder's Charm +1,99,All,,1,DNC RUN
+Earring,Alabaster Earring,Alabaster Earring,99,All,Path: A,1,DNC DRK GEO
 Earring,Azimuth Earring +1,Azimuth Earring +1,99,GEO,System: 1 ID: 1676 Val: 0; Mag. Acc.+14; Damage taken-5%,1,GEO
 Earring,Barkaro. Earring,Barkarole Earring,99,BLM SCH GEO,,1,BLM GEO
 Earring,Beatific Earring,Beatific Earring,99,All,,1,PLD RUN
@@ -273,14 +267,14 @@ Earring,Bhikku Earring +2,Bhikku Earring +2,99,MNK,"System: 1 ID: 1676 Val: 0; A
 Earring,Boii Earring +2,Boii Earring +2,99,WAR,System: 1 ID: 1676 Val: 0; Accuracy+16; Mag. Acc.+16; Crit.hit rate+6; STR+7 VIT+7,1,
 Earring,Brutal Earring,Brutal Earring,75,All,,1,DRK GEO
 Earring,Burana Earring,Burana Earring,99,PUP,,1,
-Earring,Cessance Earring,Cessance Earring,99,All,,1,BLM DRK PLD THF
+Earring,Cessance Earring,Cessance Earring,99,All,,1,BLM DRK PLD
 Earring,Crep. Earring,Crepuscular Earring,99,All,,1,
 Earring,Cryptic Earring,Cryptic Earring,99,All,,1,DNC PLD RUN
 Earring,Dark Earring,Dark Earring,35,All,,1,DRK
-Earring,Dedition Earring,Dedition Earring,99,All,,1,DRK THF
-Earring,Digni. Earring,Dignitary's Earring,99,All,,1,DNC GEO RUN THF
+Earring,Dedition Earring,Dedition Earring,99,All,,1,DRK
+Earring,Digni. Earring,Dignitary's Earring,99,All,,1,DNC RUN THF
 Earring,Eabani Earring,Eabani Earring,99,All,,1,DRK THF
-Earring,Enchntr. Earring +1,Enchanter's Earring +1,99,All,,1,DNC
+Earring,Enchntr. Earring +1,Enchanter's Earring +1,99,All,,1,DNC GEO RUN
 Earring,Enervating Earring,Enervating Earring,99,All,,1,
 Earring,Erilaz Earring +2,Erilaz Earring +2,99,RUN,System: 1 ID: 1676 Val: 0; Accuracy+16; Mag. Acc.+16; Damage taken-6%; STR+7 MND+7,1,RUN
 Earring,Etiolation Earring,Etiolation Earring,99,All,,1,BLM DNC GEO PLD RUN THF
@@ -294,6 +288,7 @@ Earring,Hecate's Earring,Hecate's Earring,90,All,,1,PLD RUN
 Earring,Hirudinea Earring,Hirudinea Earring,75,BLM DRK SCH GEO,,1,BLM DRK GEO
 Earring,Infused Earring,Infused Earring,99,All,,1,DRK
 Earring,Knightly Earring,Knightly Earring,59,PLD,,1,PLD
+Earring,Lifestorm Earring,Lifestorm Earring,99,All,,1,
 Earring,Liminus Earring,Liminus Earring,91,All,,1,
 Earring,Lugra Earring +1,Lugra Earring +1,99,WAR PLD DRK BST SAM NIN,Path: A,1,DRK PLD
 Earring,Mache Earring +1,Mache Earring +1,99,All,,1,DNC
@@ -301,11 +296,11 @@ Earring,Macu. Earring +1,Maculele Earring +1,99,DNC,"System: 1 ID: 1676 Val: 0; 
 Earring,Magnetic Earring,Magnetic Earring,72,All,,1,DNC RUN
 Earring,Mendi. Earring,Mendicant's Earring,99,All,,1,BLM GEO
 Earring,Mimir Earring,Mimir Earring,99,All,,1,RUN
-Earring,Moonshade Earring,Moonshade Earring,90,All,Attack+4; TP Bonus +250,1,DNC DRK GEO PLD RUN THF
+Earring,Moonshade Earring,Moonshade Earring,90,All,Attack+4; TP Bonus +250,1,BLM DNC DRK GEO PLD RUN THF
 Earring,Odnowa Earring +1,Odnowa Earring +1,99,All,Path: A,1,BLM DRK PLD RUN
 Earring,Odr Earring,Odr Earring,99,MNK THF RNG NIN BLU COR DNC RUN,,1,DNC THF
 Earring,Regal Earring,Regal Earring,99,WHM BLM RDM BRD BLU SCH GEO,,1,BLM GEO
-Earring,Sanare Earring,Sanare Earring,99,All,,1,DNC GEO THF
+Earring,Sanare Earring,Sanare Earring,99,All,,1,DNC THF
 Earring,Schere Earring,Schere Earring,99,WAR MNK DRK SAM PUP,,1,DRK
 Earring,Sherida Earring,Sherida Earring,99,MNK RDM THF BST RNG DRG DNC RUN,,1,DNC RUN THF
 Earring,Signal Pearl,Signal Pearl,5,All,,1,
@@ -317,7 +312,6 @@ Earring,Thrud Earring,Thrud Earring,99,WAR PLD DRK BST SAM DRG,,1,DRK PLD
 Earring,Trux Earring,Trux Earring,99,All,,1,DNC PLD RUN
 Earring,Tuisto Earring,Tuisto Earring,99,All,,1,DRK PLD RUN
 Earring,Wicce Earring +2,Wicce Earring +2,99,BLM,System: 1 ID: 1676 Val: 0; Mag. Acc.+19; Enmity-9; INT+13 MND+13,1,BLM
-Body,Abnoba Kaftan,Abnoba Kaftan,119,MNK THF RNG NIN BLU COR PUP DNC RUN,,1,
 Body,Amalric Doublet +1,Amalric Doublet +1,119,BLM RDM SMN BLU SCH GEO,"MP+80; Mag. Acc.+20; ""Mag.Atk.Bns.""+20",1,BLM GEO
 Body,Anhur Robe,Anhur Robe,90,WHM BLM RDM BRD SMN PUP SCH GEO,,1,
 Body,Arch. Coat +3,Archmage's Coat +3,119,BLM,"Enhances ""Manafont"" effect",1,BLM
@@ -333,9 +327,9 @@ Body,Chironic Doublet,Chironic Doublet,119,WHM RDM BRD SCH,,1,
 Body,Chocobo Shirt,Chocobo Shirt,1,All,,1,
 Body,Councilor's Garb,Councilor's Garb,1,All,,1,
 Body,Custom Gilet +1,Custom Gilet +1,1,All,,1,
-Body,Dalmatica,Dalmatica,73,WHM BLM RDM BRD SMN GEO,"Occ. quickens spellcasting +1%; ""Fast Cast""+5; Pet: ""Mag.Def.Bns.""+4",1,
+Body,Dalmatica,Dalmatica,73,WHM BLM RDM BRD SMN GEO,"Occ. quickens spellcasting +1%; ""Fast Cast""+5; Pet: ""Mag.Def.Bns.""+4",1,GEO
 Body,Delegate's Garb,Delegate's Garb,1,All,,1,
-Body,Duty Cyclas,Duty Cyclas,119,MNK THF BST PUP DNC,,1,DNC
+Body,Duty Cyclas,Duty Cyclas,119,MNK THF BST PUP DNC,,1,DNC THF
 Body,Ea Houppe. +1,Ea Houppelande +1,119,BLM RDM GEO,,1,BLM GEO
 Body,Emet Harness +1,Emet Harness +1,119,WAR MNK RDM THF PLD DRK BST BRD SAM NIN DRG BLU COR DNC RUN,Path: A,1,DNC RUN
 Body,Erilaz Surcoat +3,Erilaz Surcoat +3,119,RUN,,1,RUN
@@ -344,16 +338,13 @@ Body,Esthete's Coat,Esthete's Coat,1,All,,1,
 Body,Fall. Cuirass +3,Fallen's Cuirass +3,119,DRK,"Enhances ""Blood Weapon"" effect",1,DRK
 Body,Fazheluo R. Mail,Fazheluo Radiant Mail,90,WAR PLD DRK BST SAM DRG,,1,
 Body,Fisherman's Smock,Fisherman's Smock,1,All,,1,
-Body,Flamma Korazin +2,Flamma Korazin +2,119,WAR PLD DRK SAM DRG,,1,
 Body,Futhark Coat +3,Futhark Coat +3,119,RUN,"Enhances ""Elemental Sforzo"" effect",1,RUN
-Body,Geo. Tunic +4,Geomancy Tunic +4,119,GEO,,1,
+Body,Geo. Tunic +4,Geomancy Tunic +4,119,GEO,,1,GEO
 Body,Gleti's Cuirass,Gleti's Cuirass,119,THF BST DRG BLU DNC,Path: A,1,DNC THF
 Body,Hachiryu Haramaki,Hachiryu Haramaki,75,WAR MNK RNG SAM NIN,,1,
 Body,Hct. Harness +1,Hecatomb Harness +1,73,WAR THF PLD DRK BST BRD DRG RUN,DEX+4; Attack+6,1,
 Body,Heath. Cuirass +3,Heathen's Cuirass +3,119,DRK,,1,DRK
 Body,Heka's Kalasiris,Heka's Kalasiris,95,WHM BLM RDM BRD SMN PUP SCH GEO,,1,
-Body,Herculean Vest,Herculean Vest,119,MNK THF RNG NIN BLU COR PUP DNC RUN,,1,
-Body,Herculean Vest,Herculean Vest,119,MNK THF RNG NIN BLU COR PUP DNC RUN,"Spell interruption rate down -8%; ""Mag.Atk.Bns.""+24",1,
 Body,Hjarrandi Breast.,Hjarrandi Breastplate,119,WAR PLD DRK DRG,,1,DRK PLD
 Body,Horos Casaque +3,Horos Casaque +3,119,DNC,"Enhances ""No Foot Rise"" effect",1,DNC
 Body,Ig. Cuirass +4,Ignominy Cuirass +4,119,DRK,,1,DRK
@@ -382,28 +373,24 @@ Body,Sakpata's Plate,Sakpata's Breastplate,119,WAR PLD DRK,Path: A,1,DRK
 Body,Samnuha Coat,Samnuha Coat,119,MNK THF RNG NIN BLU COR PUP DNC RUN,"Mag. Acc.+13; ""Mag.Atk.Bns.""+14; ""Fast Cast""+3; ""Dual Wield""+4",1,
 Body,Seidr Cotehardie,Seidr Cotehardie,99,WHM BLM RDM BRD SMN SCH GEO,,1,
 Body,Shadow Lord Shirt,Shadow Lord Shirt,1,All,,1,
-Body,Shamash Robe,Shamash Robe,119,WHM BLM RDM BLU SCH GEO,,1,BLM GEO
+Body,Shamash Robe,Shamash Robe,119,WHM BLM RDM BLU SCH GEO,,1,BLM
 Body,Skulker's Vest +3,Skulker's Vest +3,119,THF,,1,THF
 Body,Spaekona's Coat +3,Spaekona's Coat +3,119,BLM,,1,BLM
-Body,Sulevia's Plate. +2,Sulevia's Platemail +2,119,WAR PLD DRK DRG,,1,
 Body,Ta Moko +1,Ta Moko +1,1,All,,1,
 Body,Taeon Tabard,Taeon Tabard,119,MNK RDM THF BST RNG NIN DRG BLU COR PUP DNC RUN,Accuracy+20 Attack+20; Spell interruption rate down -9%; Phalanx +3,1,THF
 Body,Tartarus Platemail,Tartarus Platemail,119,WAR PLD DRK BST SAM DRG,,1,
-Body,Terminal Plate,Terminal Plate,119,WAR PLD DRK SAM DRG,,1,
 Body,Tidal Talisman,Tidal Talisman,1,All,,1,DNC THF
 Body,Toci's Harness,Toci's Harness,95,MNK THF BST RNG NIN BLU COR PUP DNC RUN,,1,
 Body,Twilight Mail,Twilight Mail,90,WAR PLD DRK BST SAM DRG,,1,PLD
-Body,Uac Jerkin,Uac Jerkin,119,WAR PLD DRK BST SAM NIN,,1,
 Body,Udug Jacket,Udug Jacket,119,BST SMN PUP,,1,
 Body,Valorous Mail,Valorous Mail,119,WAR PLD DRK BST SAM DRG,,1,PLD
 Body,Valorous Mail,Valorous Mail,119,WAR PLD DRK BST SAM DRG,"Accuracy+18; ""Dbl.Atk.""+5; DEX+5; Attack+15",1,PLD
-Body,Volte Doublet,Volte Doublet,119,WHM BLM RDM BRD SMN SCH GEO,,1,
+Body,Volte Doublet,Volte Doublet,119,WHM BLM RDM BRD SMN SCH GEO,,1,BLM
 Body,Volte Jupon,Volte Jupon,119,All,,1,BLM DNC DRK RUN
-Body,Wicce Coat,Wicce Coat,109,BLM,,1,BLM
+Body,Wicce Coat +2,Wicce Coat +2,119,BLM,,1,
 Body,Wyrmking Suit +1,Wyrmking Suit +1,1,All,,1,
 Body,Ziamet Peti,Ziamet Peti,1,All,,1,
 Hands,Acro Gauntlets,Acro Gauntlets,119,WAR PLD DRK BST SAM DRG,"Accuracy+19; ""Store TP""+5",1,
-Hands,Adaman Mufflers,Adaman Mufflers,73,WAR DRK BST,,1,
 Hands,Adhemar Wrist. +1,Adhemar Wristbands +1,119,MNK THF RNG NIN BLU COR DNC RUN,DEX+12; AGI+12; Accuracy+20,1,
 Hands,Amalric Gages +1,Amalric Gages +1,119,BLM RDM SMN BLU SCH GEO,"INT+12; Mag. Acc.+20; ""Mag.Atk.Bns.""+20",1,GEO
 Hands,Angler's Gloves,Angler's Gloves,15,All,,1,
@@ -442,7 +429,7 @@ Hands,Macu. Bangles +3,Maculele Bangles +3,119,DNC,,1,DNC
 Hands,Malignance Gloves,Malignance Gloves,119,MNK RDM THF BST RNG NIN BLU COR PUP DNC,,1,
 Hands,Maxixi Bangles +4,Maxixi Bangles +4,119,DNC,,1,DNC
 Hands,Meg. Gloves +2,Meghanada Gloves +2,119,THF BST RNG COR DNC RUN,,1,THF
-Hands,Nyame Gauntlets,Nyame Gauntlets,119,All,Path: B,1,BLM DNC DRK GEO RUN THF
+Hands,Nyame Gauntlets,Nyame Gauntlets,119,All,Path: B,1,DNC DRK GEO RUN THF
 Hands,Odyssean Gauntlets,Odyssean Gauntlets,119,WAR PLD DRK,Attack+18; Weapon skill damage +4%; DEX+3; Accuracy+8,1,PLD
 Hands,Pavor Gauntlets,Pavor Gauntlets,93,DRK,,1,DRK
 Hands,Plun. Armlets +3,Plunderer's Armlets +3,119,THF,"Enhances ""Perfect Dodge"" effect",1,THF
@@ -466,11 +453,11 @@ Hands,Volte Bracers,Volte Bracers,119,All,,1,BLM DNC DRK RUN
 Hands,Volte Gloves,Volte Gloves,119,WHM BLM RDM BRD SMN SCH GEO,,1,BLM
 Hands,Volte Mittens,Volte Mittens,119,WAR MNK RDM THF PLD DRK BST BRD RNG SAM NIN DRG BLU COR PUP DNC RUN,,1,
 Hands,Volte Moufles,Volte Moufles,119,WAR PLD DRK,,1,DRK PLD
-Hands,Wicce Gloves,Wicce Gloves,109,BLM,,1,BLM
+Hands,Wicce Gloves +2,Wicce Gloves +2,119,BLM,,1,
 Hands,Ziamet Bazubands,Ziamet Bazubands,1,All,,1,
 Ring,Acumen Ring,Acumen Ring,99,All,,1,RUN THF
 Ring,Albatross Ring,Albatross Ring,15,All,,1,
-Ring,Apate Ring,Apate Ring,99,All,,1,GEO PLD
+Ring,Apate Ring,Apate Ring,99,All,,1,PLD
 Ring,Archon Ring,Archon Ring,90,All,,1,BLM DRK
 Ring,Artificer's Ring,Artificer's Ring,1,All,,1,
 Ring,Asklepian Ring,Asklepian Ring,96,All,,1,DNC PLD THF
@@ -479,21 +466,21 @@ Ring,Chirich Ring +1,Chirich Ring +1,99,All,,2,BLM DNC DRK GEO PLD THF
 Ring,Confectioner's Ring,Confectioner's Ring,1,All,,1,
 Ring,Craftmaster's Ring,Craftmaster's Ring,1,All,,1,
 Ring,Crepuscular Ring,Crepuscular Ring,99,All,,1,
-Ring,Defending Ring,Defending Ring,70,All,,1,BLM RUN
+Ring,Defending Ring,Defending Ring,70,All,,1,RUN
 Ring,Dim. Ring (Mea),Dimensional Ring (Mea),99,All,,1,DNC DRK RUN THF
 Ring,Duck Ring,Duck Ring,1,All,,1,
 Ring,Echad Ring,Echad Ring,1,All,,1,DNC DRK THF
 Ring,Eihwaz Ring,Eihwaz Ring,99,All,,1,DNC PLD RUN
 Ring,Endorsement Ring,Endorsement Ring,99,All,,1,
 Ring,Epaminondas's Ring,Epaminondas's Ring,99,All,,1,DNC DRK GEO PLD THF
-Ring,Ephramad's Ring,Ephramad's Ring,99,All,,1,DNC DRK WAR
-Ring,Epona's Ring,Epona's Ring,89,MNK THF BST RNG NIN BLU COR PUP DNC RUN,,1,DNC RUN
+Ring,Ephramad's Ring,Ephramad's Ring,99,All,,1,DNC DRK THF
+Ring,Epona's Ring,Epona's Ring,89,MNK THF BST RNG NIN BLU COR PUP DNC RUN,,1,RUN
 Ring,Eshmun's Ring,Eshmun's Ring,96,All,,1,PLD RUN THF
-Ring,Evanescence Ring,Evanescence Ring,99,All,,1,DNC DRK RUN THF
+Ring,Evanescence Ring,Evanescence Ring,99,All,,1,BLM DNC DRK RUN THF
 Ring,Fenian Ring,Fenian Ring,71,All,,1,PLD
 Ring,Flamma Ring,Flamma Ring,99,WAR PLD DRK SAM DRG,,1,PLD
 Ring,Freke Ring,Freke Ring,99,WHM BLM RDM SMN SCH GEO,,1,BLM GEO
-Ring,Gelatinous Ring +1,Gelatinous Ring +1,99,All,Path: A,1,DRK GEO PLD RUN
+Ring,Gelatinous Ring +1,Gelatinous Ring +1,99,All,Path: A,1,DRK PLD RUN
 Ring,Gere Ring,Gere Ring,99,MNK THF BST NIN PUP DNC,,1,DNC THF
 Ring,Heron Ring,Heron Ring,15,All,,1,
 Ring,Hetairoi Ring,Hetairoi Ring,99,All,,1,PLD THF
@@ -502,13 +489,11 @@ Ring,Jubilee Ring,Jubilee Ring,1,All,,1,
 Ring,Kishar Ring,Kishar Ring,99,WHM BLM RDM PLD DRK BRD NIN SMN BLU COR SCH GEO RUN,,1,BLM DRK GEO PLD RUN
 Ring,Kupofried's Ring,Kupofried's Ring,1,All,,1,
 Ring,Lebeche Ring,Lebeche Ring,99,All,,1,BLM DNC GEO THF
-Ring,Lehko's Ring,Lehko Habhoka's Ring,99,All,,1,DNC
-Ring,Locus Ring,Locus Ring,99,All,,1,BLM GEO RUN
+Ring,Locus Ring,Locus Ring,99,All,,1,GEO RUN
 Ring,Metamor. Ring +1,Metamorph Ring +1,99,All,Path: A,1,BLM DNC DRK GEO
 Ring,Minerva's Ring,Minerva's Ring,75,All,,1,
 Ring,Moonlight Ring,Moonlight Ring,99,WAR THF PLD DRK BST BRD DRG DNC RUN,,1,DNC DRK PLD RUN THF
-Ring,Murky Ring,Murky Ring,99,All,Path: A,1,DNC DRK GEO PLD THF
-Ring,Naji's Loop,Naji's Loop,1,All,,1,
+Ring,Murky Ring,Murky Ring,99,All,Path: A,1,BLM DNC DRK GEO PLD THF
 Ring,Niqmaddu Ring,Niqmaddu Ring,99,WAR MNK DRK SAM DRG PUP RUN,,1,DRK RUN
 Ring,Olduum Ring,Olduum Ring,60,All,,1,
 Ring,Orvail Ring +1,Orvail Ring +1,99,All,,1,
@@ -521,17 +506,17 @@ Ring,Prouesse Ring,Prouesse Ring,77,All,,1,
 Ring,Purity Ring,Purity Ring,99,All,,1,DNC GEO PLD RUN
 Ring,Rajas Ring,Rajas Ring,30,All,,1,
 Ring,Regal Ring,Regal Ring,99,WAR MNK THF PLD DRK BST RNG SAM NIN DRG COR PUP DNC RUN,,1,DNC PLD RUN THF
-Ring,Rufescent Ring,Rufescent Ring,99,All,,1,
+Ring,Rufescent Ring,Rufescent Ring,99,All,,1,GEO
 Ring,Shadow Ring,Shadow Ring,75,All,,1,
-Ring,Sheltered Ring,Sheltered Ring,96,All,,1,PLD THF
+Ring,Sheltered Ring,Sheltered Ring,96,All,,1,PLD
 Ring,Smith's Ring,Smith's Ring,1,All,,1,
-Ring,Sroda Ring,Sroda Ring,99,WAR MNK RDM THF PLD DRK BST BRD RNG SAM NIN DRG BLU COR PUP DNC RUN,,1,DRK
+Ring,Sroda Ring,Sroda Ring,99,WAR MNK RDM THF PLD DRK BST BRD RNG SAM NIN DRG BLU COR PUP DNC RUN,,1,
 Ring,Stikini Ring +1,Stikini Ring +1,99,All,,2,BLM DNC DRK GEO PLD RUN
 Ring,Tavnazian Ring,Tavnazian Ring,60,All,,1,
 Ring,Ulthalam's Ring,Ulthalam's Ring,50,All,,1,
 Ring,Warp Ring,Warp Ring,1,All,,1,DNC DRK RUN THF
 Ring,Wuji Ring,Wuji Ring,99,All,,1,PLD
-Back,Altruistic Cape,Altruistic Cape,73,All,,1,RUN
+Back,Altruistic Cape,Altruistic Cape,73,All,,1,PLD RUN
 Back,Anchoret's Mantle,Anchoret's Mantle,99,MNK,,1,
 Back,Ankou's Mantle,Ankou's Mantle,99,DRK,"DEX+20; Accuracy+20 Attack+20; Accuracy+10; ""Store TP""+10; Damage taken-5%",1,
 Back,Ankou's Mantle,Ankou's Mantle,99,DRK,"DEX+20; Accuracy+20 Attack+20; DEX+10; ""Dbl.Atk.""+10; Phys. dmg. taken-10%",1,
@@ -539,7 +524,6 @@ Back,Ankou's Mantle,Ankou's Mantle,99,DRK,STR+20; Accuracy+20 Attack+20; STR+10;
 Back,Ankou's Mantle,Ankou's Mantle,99,DRK,VIT+20; Accuracy+20 Attack+20; VIT+10; Weapon skill damage +10%; Phys. dmg. taken-10%,1,
 Back,Argocham. Mantle,Argochampsa Mantle,99,All,,1,DNC DRK RUN THF
 Back,Bane Cape,Bane Cape,99,BLM,"Elem. magic skill +6; Dark magic skill +9; ""Mag.Atk.Bns.""+2; ""Fast Cast""+5",1,BLM
-Back,Bane Cape,Bane Cape,99,BLM,"Elem. magic skill +8; ""Mag.Atk.Bns.""+4",1,BLM
 Back,Chuparrosa Mantle,Chuparrosa Mantle,97,DRK,,1,DRK
 Back,Cichol's Mantle,Cichol's Mantle,99,WAR,"DEX+20; Accuracy+20 Attack+20; ""Dbl.Atk.""+10; Phys. dmg. taken-10%",1,
 Back,Cichol's Mantle,Cichol's Mantle,99,WAR,STR+20; Accuracy+20 Attack+20; STR+10; Weapon skill damage +10%; Phys. dmg. taken-10%,1,
@@ -552,6 +536,7 @@ Back,Moonlight Cape,Moonlight Cape,99,All,,1,BLM DNC DRK GEO PLD THF
 Back,Nantosuelta's Cape,Nantosuelta's Cape,99,GEO,"HP+60; Eva.+20 /Mag. Eva.+20; Mag. Acc.+10; Pet: ""Regen""+10; Pet: ""Regen""+5",1,GEO
 Back,Nexus Cape,Nexus Cape,30,All,,1,DNC
 Back,Niht Mantle,Niht Mantle,99,DRK,"Attack+12; Dark magic skill +9; ""Drain"" and ""Aspir"" potency +22; Weapon skill damage +4%",1,DRK
+Back,Niht Mantle,Niht Mantle,99,DRK,"Attack+9; ""Drain"" and ""Aspir"" potency +22",1,DRK
 Back,Null Shawl,Null Shawl,99,All,,1,BLM DNC DRK GEO PLD RUN
 Back,Ogma's Cape,Ogma's Cape,99,RUN,"DEX+20; Accuracy+20 Attack+20; DEX+10; ""Dbl.Atk.""+10; Phys. dmg. taken-10%",1,RUN
 Back,Ogma's Cape,Ogma's Cape,99,RUN,HP+60; Eva.+20 /Mag. Eva.+20; HP+20; Enmity+10; Spell interruption rate down-10%,1,RUN
@@ -570,22 +555,22 @@ Back,Solemnity Cape,Solemnity Cape,99,All,,1,DNC DRK PLD
 Back,Tempered Cape +1,Tempered Cape +1,99,WHM BLM RDM BRD SMN BLU PUP SCH GEO RUN,,1,BLM GEO
 Back,Tengu Shawl,Tengu Shawl,1,All,,1,DRK
 Back,Toetapper Mantle,Toetapper Mantle,99,DNC,"""Store TP""+1; ""Dual Wield""+1; ""Rev. Flourish""+25; Weapon skill damage +5%",1,DNC
-Back,Toutatis's Cape,Toutatis's Cape,99,THF,"DEX+20; Accuracy+20 Attack+20; Accuracy+10; ""Store TP""+10; Damage taken-5%",1,BLM THF
-Back,Toutatis's Cape,Toutatis's Cape,99,THF,DEX+20; Accuracy+20 Attack+20; DEX+10; Weapon skill damage +10%,1,BLM THF
+Back,Toutatis's Cape,Toutatis's Cape,99,THF,"DEX+20; Accuracy+20 Attack+20; Accuracy+10; ""Store TP""+10; Damage taken-5%",1,THF
+Back,Toutatis's Cape,Toutatis's Cape,99,THF,DEX+20; Accuracy+20 Attack+20; DEX+10; Weapon skill damage +10%,1,THF
 Back,Weard Mantle,Weard Mantle,99,PLD,VIT+3; Enmity+5; Phalanx +4,1,PLD
 Waist,Asklepian Belt,Asklepian Belt,99,WAR PLD DRK BST DRG,,1,PLD
 Waist,Audumbla Sash,Audumbla Sash,99,WAR MNK PLD NIN RUN,,1,PLD
-Waist,Austerity Belt +1,Austerity Belt +1,99,WHM BLM RDM PLD DRK SMN BLU SCH GEO RUN,,1,BLM GEO
+Waist,Austerity Belt +1,Austerity Belt +1,99,WHM BLM RDM PLD DRK SMN BLU SCH GEO RUN,,1,GEO
 Waist,Casso Sash,Casso Sash,93,All,,1,DRK
 Waist,Chaac Belt,Chaac Belt,99,All,,1,DNC DRK PLD RUN
-Waist,Cornelia's Belt,Cornelia's Belt,99,All,,1,
+Waist,Cornelia's Belt,Cornelia's Belt,99,All,,1,GEO
 Waist,Creed Baudrier,Creed Baudrier,84,PLD,,1,PLD
 Waist,Eschan Stone,Eschan Stone,99,All,,1,DNC DRK PLD RUN
 Waist,Fisherman's Belt,Fisherman's Belt,1,All,,1,
 Waist,Flume Belt +1,Flume Belt +1,99,WAR RDM THF PLD DRK BST BRD RNG SAM NIN DRG BLU COR DNC RUN,,1,PLD RUN
-Waist,Fotia Belt,Fotia Belt,87,All,,1,BLM DNC DRK GEO PLD RUN THF
+Waist,Fotia Belt,Fotia Belt,87,All,,1,DNC DRK GEO PLD RUN THF
 Waist,Fucho-no-Obi,Fucho-No-Obi,99,MNK WHM BLM RDM PLD BRD RNG SMN BLU PUP SCH GEO RUN,,1,BLM GEO PLD RUN
-Waist,Gishdubar Sash,Gishdubar Sash,99,All,,1,DRK PLD RUN THF
+Waist,Gishdubar Sash,Gishdubar Sash,99,All,,1,DRK GEO PLD RUN THF
 Waist,Grunfeld Rope,Grunfeld Rope,99,All,,1,BLM GEO
 Waist,Hachirin-no-Obi,Hachirin-No-Obi,71,All,,1,BLM GEO THF
 Waist,Ioskeha Belt +1,Ioskeha Belt +1,99,WAR DRK SAM DRG RUN,,1,DRK
@@ -595,25 +580,24 @@ Waist,Kentarch Belt +1,Kentarch Belt +1,99,WAR RDM THF PLD DRK BST BRD RNG SAM N
 Waist,Key Ring Belt,Key Ring Belt,20,THF,,1,THF
 Waist,Latria Sash,Latria Sash,99,MNK WHM BLM RDM PLD BRD RNG SMN BLU PUP SCH GEO RUN,,1,PLD
 Waist,Luminary Sash,Luminary Sash,99,MNK WHM BLM RDM PLD BRD RNG SMN BLU PUP SCH GEO RUN,,1,BLM GEO
-Waist,Null Belt,Null Belt,99,All,,1,
-Waist,Olseni Belt,Olseni Belt,99,All,,1,DNC GEO
+Waist,Null Belt,Null Belt,99,All,,1,BLM
+Waist,Olseni Belt,Olseni Belt,99,All,,1,DNC
 Waist,Olympus Sash,Olympus Sash,93,All,,1,RUN
-Waist,Orpheus's Sash,Orpheus's Sash,99,All,,1,DNC DRK THF
+Waist,Orpheus's Sash,Orpheus's Sash,99,All,,1,BLM DNC DRK GEO THF
 Waist,Plat. Mog. Belt,Platinum Moogle Belt,99,All,,1,BLM DNC DRK THF
 Waist,Reiki Yotai,Reiki Yotai,99,WAR MNK RDM THF PLD DRK BST BRD SAM NIN DRG BLU COR DNC RUN,,1,THF
 Waist,Rumination Sash,Rumination Sash,99,MNK WHM BLM RDM PLD BRD RNG SMN BLU PUP SCH GEO RUN,,1,
-Waist,Sailfi Belt +1,Sailfi Belt +1,99,WAR RDM THF PLD DRK BST BRD RNG SAM NIN DRG BLU COR DNC RUN,Path: A,1,DRK PLD
-Waist,Windbuffet Belt +1,Windbuffet Belt +1,99,All,,1,DRK RUN
+Waist,Sailfi Belt +1,Sailfi Belt +1,99,WAR RDM THF PLD DRK BST BRD RNG SAM NIN DRG BLU COR DNC RUN,Path: A,1,DNC DRK PLD
+Waist,Windbuffet Belt +1,Windbuffet Belt +1,99,All,,1,DNC DRK RUN
 Waist,Yamabuki-no-Obi,Yamabuki-No-Obi,99,MNK WHM BLM RDM PLD BRD RNG SMN BLU PUP SCH GEO RUN,,1,BLM GEO RUN
 Legs,Acro Breeches,Acro Breeches,119,WAR PLD DRK BST SAM DRG,"Accuracy+22; ""Store TP""+5; STR+6 DEX+6",1,
-Legs,Adaman Breeches,Adaman Breeches,73,WAR DRK BST,,1,
 Legs,Angler's Hose,Angler's Hose,15,All,,1,
 Legs,Arch. Tonban +3,Archmage's Tonban +3,119,BLM,Increases Elemental Magic debuff time and potency,1,BLM
 Legs,Assassin's Culottes,Assassin's Culottes,74,THF,,1,THF
 Legs,Aurum Cuisses,Aurum Cuisses,72,WAR PLD DRK BST DRG,,1,
 Legs,Aya. Cosciales +2,Ayanmo Cosciales +2,119,WHM RDM BRD BLU RUN,,1,RUN
 Legs,Azimuth Tights +3,Azimuth Tights +3,119,GEO,,1,GEO
-Legs,Bagua Pants +3,Bagua Pants +3,119,GEO,"Enhances ""Mending Halation"" effect",1,BLM GEO
+Legs,Bagua Pants +3,Bagua Pants +3,119,GEO,"Enhances ""Mending Halation"" effect",1,GEO
 Legs,Blood Cuisses,Blood Cuisses,73,RDM PLD DRK RNG DRG BLU COR RUN,"""Fast Cast""+4; Mag. Evasion+5; ""Mag.Def.Bns.""+3",1,
 Legs,Cab. Breeches +1,Caballarius Breeches +1,119,PLD,"Enhances ""Invincible"" effect",1,
 Legs,Carmine Cuisses +1,Carmine Cuisses +1,119,RDM PLD DRK RNG DRG BLU COR RUN,Accuracy+12; DEX+12; MND+20,1,DRK PLD RUN
@@ -633,9 +617,9 @@ Legs,Futhark Trousers +3,Futhark Trousers +3,119,RUN,"Enhances ""Inspire"" effec
 Legs,Geomancy Pants +3,Geomancy Pants +3,119,GEO,,1,GEO
 Legs,Gleti's Breeches,Gleti's Breeches,119,THF BST DRG BLU DNC,Path: A,1,DNC THF
 Legs,Hct. Subligar +1,Hecatomb Subligar +1,73,WAR THF PLD DRK BST BRD DRG RUN,Crit.hit rate+3; Pet: Accuracy+3 Pet: Rng. Acc.+3,1,
-Legs,Heath. Flanchard +3,Heathen's Flanchards +3,119,DRK,,1,
+Legs,Heath. Flanchard +3,Heathen's Flanchards +3,119,DRK,,1,DRK
 Legs,Herculean Trousers,Herculean Trousers,119,MNK THF RNG NIN BLU COR PUP DNC RUN,"Mag. Acc.+8 ""Mag.Atk.Bns.""+8; Weapon skill damage +3%; ""Mag.Atk.Bns.""+15",1,
-Legs,Horos Tights +4,Horos Tights +4,119,DNC,,1,DNC
+Legs,Horos Tights +4,Horos Tights +4,119,DNC,"Enhances ""Saber Dance"" effect",1,DNC
 Legs,Ig. Flanchard +4,Ignominy Flanchard +4,119,DRK,,1,DRK
 Legs,Ighwa Trousers,Ighwa Trousers,119,MNK THF RNG NIN BLU COR PUP DNC RUN,,1,THF
 Legs,Jadeite Chausses,Jadeite Chausses,1,All,,1,
@@ -661,23 +645,21 @@ Legs,Ta'lab Trousers,Ta'Lab Trousers,119,MNK THF RNG NIN BLU COR PUP DNC RUN,Acc
 Legs,Taeon Tights,Taeon Tights,119,MNK RDM THF BST RNG NIN DRG BLU COR PUP DNC RUN,"Accuracy+20 Attack+20; ""Cure"" potency +3%; Phalanx +3",1,
 Legs,Teutates Subligar,Teutates Subligar,78,WAR RDM THF PLD DRK BST BRD RNG SAM NIN DRG BLU COR DNC RUN,,1,
 Legs,Valorous Hose,Valorous Hose,119,WAR PLD DRK BST SAM DRG,"Accuracy+22 Attack+22; ""Store TP""+6; AGI+2; Accuracy+7; Attack+5",1,PLD
-Legs,Volte Brais,Volte Brais,119,WHM BLM RDM BRD SMN SCH GEO,,1,BLM GEO
+Legs,Volte Brais,Volte Brais,119,WHM BLM RDM BRD SMN SCH GEO,,1,BLM
 Legs,Volte Brayettes,Volte Brayettes,119,WAR PLD DRK,,1,PLD
 Legs,Volte Hose,Volte Hose,119,All,,1,DNC DRK RUN
 Legs,Volte Tights,Volte Tights,119,WAR MNK RDM THF PLD DRK BST BRD RNG SAM NIN DRG BLU COR PUP DNC RUN,,1,DRK
-Legs,Wicce Chausses,Wicce Chausses,109,BLM,,1,
 Legs,Ziamet Salvars,Ziamet Salvars,1,All,,1,
 Feet,Acro Leggings,Acro Leggings,119,WAR PLD DRK BST SAM DRG,Accuracy+18 Attack+18; Weapon Skill Acc.+19; Weapon skill damage +3%,1,
-Feet,Adaman Sollerets,Adaman Sollerets,73,WAR DRK BST,,1,
 Feet,Ahosi Leggings,Ahosi Leggings,119,MNK THF RNG NIN BLU COR PUP DNC RUN,,1,DNC
 Feet,Amm Greaves,Amm Greaves,119,WAR PLD DRK BST SAM NIN DRG,HP+50; VIT+10; Accuracy+15; Damage taken-2%,1,PLD
 Feet,Arch. Sabots +3,Archmage's Sabots +3,119,BLM,Increases Aspir absorption amount,1,BLM
 Feet,Aurum Sabatons,Aurum Sabatons,72,WAR PLD DRK BST DRG,,1,
 Feet,Azimuth Gaiters +3,Azimuth Gaiters +3,119,GEO,,1,GEO
-Feet,Bagua Sandals +3,Bagua Sandals +3,119,GEO,"Enhances ""Radial Arcana"" effect",1,BLM GEO
+Feet,Bagua Sandals +3,Bagua Sandals +3,119,GEO,"Enhances ""Radial Arcana"" effect",1,GEO
 Feet,Cab. Leggings +3,Caballarius Leggings +3,119,PLD,"Enhances ""Guardian"" effect",1,PLD
 Feet,Carmine Greaves +1,Carmine Greaves +1,119,RDM PLD DRK RNG DRG BLU COR RUN,Accuracy+12; DEX+12; MND+20,1,DRK
-Feet,Crier's Gaiters,Crier's Gaiters,70,MNK WHM BLM SMN SCH GEO,,1,
+Feet,Crier's Gaiters,Crier's Gaiters,70,MNK WHM BLM SMN SCH GEO,,1,BLM
 Feet,Dream Boots +1,Dream Boots +1,1,All,,1,
 Feet,Erilaz Greaves +3,Erilaz Greaves +3,119,RUN,,1,RUN
 Feet,Fallen's So. +4,Fallen's Sollerets +4,119,DRK,"Enhances ""Desperate Blows"" effect",1,DRK
@@ -688,8 +670,7 @@ Feet,Geo. Sandals +3,Geomancy Sandals +3,119,GEO,,1,GEO
 Feet,Gleti's Boots,Gleti's Boots,119,THF BST DRG BLU DNC,Path: A,1,DNC THF
 Feet,Hct. Leggings +1,Hecatomb Leggings +1,73,WAR THF PLD DRK BST BRD DRG RUN,STR+3; Attack+2,1,
 Feet,Heath. Sollerets +3,Heathen's Sollerets +3,119,DRK,,1,DRK
-Feet,Herculean Boots,Herculean Boots,119,MNK THF RNG NIN BLU COR PUP DNC RUN,"""Mag.Atk.Bns.""+30; Mag. Acc.+5 ""Mag.Atk.Bns.""+5",1,RUN THF
-Feet,Herculean Boots,Herculean Boots,119,MNK THF RNG NIN BLU COR PUP DNC RUN,"Pet: Haste+1; ""Mag.Atk.Bns.""+23; Accuracy+15 Attack+15; Mag. Acc.+20 ""Mag.Atk.Bns.""+20",1,RUN THF
+Feet,Herculean Boots,Herculean Boots,119,MNK THF RNG NIN BLU COR PUP DNC RUN,"Pet: Haste+1; ""Mag.Atk.Bns.""+23; Accuracy+15 Attack+15; Mag. Acc.+20 ""Mag.Atk.Bns.""+20",1,RUN
 Feet,Horos T. Shoes +3,Horos Toe Shoes +3,119,DNC,"Enhances ""Closed Position"" effect",1,DNC
 Feet,Jadeite Jambeaux,Jadeite Jambeaux,1,All,,1,
 Feet,Jhakri Pigaches +2,Jhakri Pigaches +2,119,BLM RDM BLU SCH GEO,,1,BLM GEO
@@ -700,14 +681,14 @@ Feet,Mannequin Pumps,Mannequin Pumps,35,All,,1,
 Feet,Maxixi Toe Shoes +2,Maxixi Toe Shoes +2,119,DNC,,1,DNC
 Feet,Medium's Sabots,Medium's Sabots,119,WHM BLM RDM BRD SMN BLU SCH GEO,"MP+30; MND+8; ""Cure"" potency +2%",1,BLM GEO
 Feet,Meg. Jam. +2,Meghanada Jambeaux +2,119,THF BST RNG COR DNC RUN,,1,
-Feet,Nyame Sollerets,Nyame Sollerets,119,All,Path: B,1,BLM DNC DRK GEO RUN THF
+Feet,Nyame Sollerets,Nyame Sollerets,119,All,Path: B,1,BLM DNC DRK GEO RUN
 Feet,Odyssean Greaves,Odyssean Greaves,119,WAR PLD DRK,MND+1; Spell interruption rate down -11%; Accuracy+12 Attack+12,1,DRK PLD
 Feet,Pill. Poulaines +3,Pillager's Poulaines +3,119,THF,,1,THF
 Feet,Plun. Poulaines +4,Plunderer's Poulaines +4,119,THF,"Enhances ""Assassin's Charge"" effect",1,THF
 Feet,Ptn. Babouches +1,Pantin Babouches +1,75,PUP,,1,
 Feet,Pup. Babouches,Puppetry Babouches,54,PUP,,1,
 Feet,Rat. Sollerets +1,Ratri Sollerets +1,119,DRK,,1,DRK
-Feet,Runeist Bottes +3,Runeist Bottes +3,119,RUN,,1,
+Feet,Runeist Bottes +3,Runeist Bottes +3,119,RUN,,1,RUN
 Feet,Sakpata's Leggings,Sakpata's Leggings,119,WAR PLD DRK,,1,DRK
 Feet,Skd. Jambeaux +1,Skadi's Jambeaux +1,99,THF BST RNG COR DNC RUN,,1,DNC
 Feet,Skulk. Poulaines +3,Skulker's Poulaines +3,119,THF,,1,THF
@@ -718,12 +699,10 @@ Feet,Taeon Boots,Taeon Boots,119,MNK RDM THF BST RNG NIN DRG BLU COR PUP DNC RUN
 Feet,Talaria,Talaria,1,All,,1,
 Feet,Thatch Boots,Thatch Boots,1,All,,1,
 Feet,Turms Leggings +1,Turms Leggings +1,119,THF DNC RUN,,1,RUN
-Feet,Valorous Greaves,Valorous Greaves,119,WAR PLD DRK BST SAM DRG,,1,PLD
 Feet,Valorous Greaves,Valorous Greaves,119,WAR PLD DRK BST SAM DRG,"Accuracy+29; ""Dbl.Atk.""+3; DEX+5; Attack+11",1,PLD
 Feet,Volte Boots,Volte Boots,119,All,,1,DNC DRK RUN
 Feet,Volte Gaiters,Volte Gaiters,119,WHM BLM RDM BRD SMN SCH GEO,,1,BLM
 Feet,Volte Sollerets,Volte Sollerets,119,WAR PLD DRK,,1,
-Feet,Volte Spats,Volte Spats,119,WAR MNK RDM THF PLD DRK BST BRD RNG SAM NIN DRG BLU COR PUP DNC RUN,,1,
+Feet,Volte Spats,Volte Spats,119,WAR MNK RDM THF PLD DRK BST BRD RNG SAM NIN DRG BLU COR PUP DNC RUN,,1,THF
 Feet,Waders,Waders,1,All,,1,
-Feet,Wicce Sabots,Wicce Sabots,109,BLM,,1,
 Feet,Ziamet Nails,Ziamet Nails,1,All,,1,

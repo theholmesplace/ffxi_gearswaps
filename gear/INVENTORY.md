@@ -1,13 +1,13 @@
 # Treasurehider gear inventory
 
-Snapshot from the GearSwap export of 2026-11-30 (all bags GearSwap can see: inventory, wardrobes, safe, storage, locker, satchel, sack, case).
+Snapshot from the GearSwap export of 2026-12-15 (3:21 PM) (all bags GearSwap can see: inventory, wardrobes, safe, storage, locker, satchel, sack, case).
 Items stored on **Porter Moogle storage slips are not included** — you own 18 slips, so older AF/Relic/Empyrean pieces may be there.
 
-Equipment: **733** pieces (728 distinct; Kirin's Pole, Uther's Grip, Aesir Ear Pendant, Colossus's Earring, Hermetic Earring, Gifted Earring, Lifestorm Earring, Sandung, Canny Cape and the Attack+9 Niht Mantle discarded 2026-12-15; six pieces moved to slips, listed below; Null Shawl added by hand 2026-12-09, Chango, Ephramad's Ring, Duty Cyclas and Horos Tights +4 added 2026-12-14 from the Guildwork obtained-items log; Azimuth Coat/Gloves/Tights +2 and Gaiters +3 updated by hand 2026-12-14, Coat +3 on 2026-12-15, Gloves/Tights +3 on 2026-12-15). Machine-readable copy: [`inventory.csv`](inventory.csv).
+Equipment: **712** pieces (707 distinct). Machine-readable copy: [`inventory.csv`](inventory.csv).
 
 Columns: **iLv** = item level (for weapons that share a name across upgrade stages, such as Relic, Mythic and Empyrean weapons, this shows the highest stage); **Jobs** = who can equip it; **Main LUAs** = which of your main-job LUAs reference it (blank = none of DRK/GEO/DNC/THF/RUN/PLD/BLM use it).
 
-## Main (49)
+## Main (47)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Borealis | 99 | PLD DRK RUN |  |  |
 | Brass Zaghnal +1 | 10 | WAR DRK BST |  |  |
 | Caladbolg | 119 | PLD DRK | Path: A | DRK |
-| Chango | 119 | WAR | (seen on Guildwork 2026-12-08) | WAR |
+| Chango | 119 | WAR |  |  |
 | Chastisers | 119 | MNK PUP |  |  |
 | Claustrum | 119 | BLM SMN |  | BLM |
 | Cobra Staff | 1 | All |  |  |
@@ -38,13 +38,12 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Grioavolr | 119 | WHM BLM RDM BRD SMN SCH GEO | Mag. crit. hit dmg. +3%; Mag. Acc.+22; "Mag.Atk.Bns."+21; Magic Damage +6 |  |
 | Helheim | 119 | WAR PLD DRK RUN |  |  |
 | Himthige | 99 | WAR |  |  |
-| Hodadenon | 119 | WAR |  |  |
 | Hvergelmir | 119 | BLM SMN SCH |  |  |
 | Iapetus | 1 | All |  |  |
 | Koresuke | 119 | DRG | STR+10; Accuracy+10; "Store TP"+6; DMG:+15 |  |
 | Koresuke | 119 | DRG | STR+5; DMG:+8 |  |
 | Lament | 1 | All |  |  |
-| Lathi | 119 | BLM | INT+15; "Mag.Atk.Bns."+15; Mag. Acc.+15 | BLM |
+| Lathi | 119 | BLM | INT+15; "Mag.Atk.Bns."+15; Mag. Acc.+15 |  |
 | Liberator | 119 | DRK | Path: A | DRK |
 | Lionheart | 119 | RUN |  | RUN |
 | Misanthropy | 119 | DRK |  |  |
@@ -53,15 +52,14 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Ragnarok | 119 | WAR PLD DRK |  | DRK |
 | Ram Staff | 1 | All |  |  |
 | Router | 119 | WAR |  |  |
-| Serenity | 119 | WHM BLM RDM BRD SMN SCH GEO | MP+50; Enha.mag. skill +10; "Cure" potency +5%; "Cure" spellcasting time -10% |  |
+| Serenity | 119 | WHM BLM RDM BRD SMN SCH GEO | MP+50; Enha.mag. skill +10; "Cure" potency +5%; "Cure" spellcasting time -10% | GEO |
 | Soboro Sukehiro | 50 | SAM |  |  |
 | Tenkomaru | 99 | SAM |  |  |
 | Tokkosho | 1 | All |  |  |
 | Ukonvasara | 119 | WAR |  |  |
 | Verethragna | 119 | MNK PUP |  |  |
-| Zantetsuken X | 119 | PLD DRK RUN |  |  |
 
-## Sub (64)
+## Sub (65)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -81,18 +79,19 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Centovente | 99 | THF BRD DNC | TP Bonus +1000 |  |
 | Chac-chacs | 1 | All |  |  |
 | Chicken Knife II | 1 | All |  |  |
-| Daybreak | 119 | WHM BLM RDM BRD SMN SCH GEO |  | GEO |
+| Daybreak | 119 | WHM BLM RDM BRD SMN SCH GEO |  | BLM |
 | Debahocho +1 | 1 | All |  |  |
 | Demers. Degen +1 | 119 | WAR RDM PLD BRD DRG COR DNC |  |  |
 | Divinity | 119 | WAR WHM PLD GEO | Attack+10; Accuracy+10; Phys. dmg. taken -3%; DMG:+15 |  |
 | Enki Strap | 99 | WHM BLM RDM BRD SMN SCH GEO |  | BLM GEO |
-| Gada | 119 | WHM BLM SMN SCH GEO | "Cure" spellcasting time -4%; MND+3; Mag. Acc.+10; "Mag.Atk.Bns."+13; DMG:+5 | BLM GEO |
+| Gada | 119 | WHM BLM SMN SCH GEO | "Cure" spellcasting time -4%; MND+3; Mag. Acc.+10; "Mag.Atk.Bns."+13; DMG:+5 | BLM |
 | Gandring | 119 | THF | Path: A |  |
 | Gandring | 119 | THF | Path: C |  |
+| Genbu's Shield | 74 | WHM BLM RDM BRD SMN BLU SCH GEO | "Cure" potency +4%; "Cure" spellcasting time -8%; Mag. Acc.+3 |  |
 | Genmei Shield | 119 | WHM BLM RDM BRD SMN BLU SCH GEO |  | BLM GEO |
 | Gleti's Knife | 119 | RDM THF BRD RNG NIN COR DNC | Path: A |  |
 | Gusterion | 99 | THF DNC |  |  |
-| Idris | 119 | GEO |  | GEO |
+| Idris | 119 | GEO | Path: A | GEO |
 | Kam'lanaut's Sword | 1 | All |  |  |
 | Kanaria | 119 | NIN | Phys. dmg. taken -2%; DEX+6; Accuracy+24; Attack+11; DMG:+13 |  |
 | Kraken Club | 63 | 15 jobs |  |  |
@@ -100,7 +99,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Malevolence | 119 | 15 jobs | INT+10; Mag. Acc.+10; "Mag.Atk.Bns."+10; "Fast Cast"+5 | GEO |
 | Mandau | 119 | RDM THF BRD |  |  |
 | Matron's Knife | 71 | 12 jobs |  |  |
-| Maxentius | 119 | WHM BLM RDM SMN BLU SCH GEO |  | BLM GEO |
+| Maxentius | 119 | WHM BLM RDM SMN BLU SCH GEO |  | BLM |
 | Mensch Strap +1 | 99 | 12 jobs |  | BLM RUN |
 | Mpu Gandring | 119 | RDM THF BRD DNC |  |  |
 | Naegling | 119 | 13 jobs |  | DRK |
@@ -115,10 +114,10 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Sagasinger | 90 | WAR RDM PLD BRD DRG COR DNC |  |  |
 | Sea Rob. Cudgel | 68 | WHM |  |  |
 | Seawolf Cudgel | 68 | WHM |  |  |
-| Septoptic +1 | 119 | WHM BLM RDM SMN BLU SCH GEO | Path: A | BLM |
+| Septoptic +1 | 119 | WHM BLM RDM SMN BLU SCH GEO | Path: A |  |
 | Setan Kober | 119 | DNC | Path: A |  |
 | Smythe's Shield | 1 | All |  |  |
-| Sors Shield | 109 | WHM BLM RDM PLD DRK SMN BLU SCH GEO RUN |  | BLM GEO |
+| Sors Shield | 109 | WHM BLM RDM PLD DRK SMN BLU SCH GEO RUN |  | BLM |
 | Srivatsa | 119 | PLD |  | PLD |
 | Taming Sari | 119 | THF BRD DNC | STR+8; DEX+9; DMG:+13 |  |
 | Tengu War Fan | 1 | All |  |  |
@@ -148,7 +147,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Nobility | 119 | RNG | AGI+10; Crit.hit rate+4; "Store TP"+8; DMG:+15 |  |
 | Turbo Animator | 40 | PUP |  |  |
 
-## Ammo (33)
+## Ammo (32)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -160,33 +159,32 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | C. Palug Stone | 99 | THF NIN DNC RUN |  | DNC THF |
 | Charis Feather | 84 | DNC |  | DNC |
 | Coiste Bodhar | 99 | 16 jobs | Path: A | DNC DRK RUN |
-| Crepuscular Pebble | 99 | All |  |  |
+| Crepuscular Pebble | 99 | All |  | DNC |
 | Drill Calamary | 1 | All |  |  |
 | Dwarf Pugil ×4 | 1 | All |  |  |
-| Esper Stone +1 | 99 | WHM BLM RDM BRD SMN SCH GEO |  | BLM GEO |
+| Esper Stone +1 | 99 | WHM BLM RDM BRD SMN SCH GEO |  | BLM |
 | Floestone | 99 | All |  | PLD |
 | Fly Lure | 1 | All |  |  |
 | Frog Lure | 1 | All |  |  |
-| Ghastly Tathlum +1 | 99 | All | Path: A | BLM GEO |
+| Ghastly Tathlum +1 | 99 | All | Path: A | BLM |
 | Ginsen | 99 | 16 jobs |  | PLD |
 | Homiliary | 99 | WHM RDM PLD SCH RUN |  | RUN |
 | Knobkierrie | 99 | WAR MNK DRK SAM DRG RUN |  | DRK |
-| Oshasha's Treatise | 99 | All |  |  |
-| Pemphredo Tathlum | 99 | All |  | BLM DNC DRK GEO |
+| Pemphredo Tathlum | 99 | All |  | BLM DNC DRK |
 | Per. Lucky Egg | 99 | All |  | DNC DRK RUN |
 | Robber Rig | 1 | All |  |  |
 | Sabiki Rig | 1 | All |  |  |
 | Sapience Orb | 99 | All |  | BLM DNC DRK PLD RUN THF |
 | Sea Dragon Liver | 1 | All |  |  |
-| Seeth. Bomblet +1 | 99 | WAR THF DRK NIN RUN | Path: A | RUN THF |
+| Seeth. Bomblet +1 | 99 | WAR THF DRK NIN RUN | Path: A | DRK RUN THF |
 | Shrimp Lure | 1 | All |  |  |
 | Slice of Carp | 1 | All |  |  |
-| Staunch Tathlum +1 | 99 | All |  | BLM DNC DRK GEO PLD RUN THF |
+| Staunch Tathlum +1 | 99 | All |  | BLM DNC DRK PLD RUN THF |
 | Voluspa Tathlum | 99 | 11 jobs |  | DNC |
 | Yamarang | 99 | THF NIN DNC RUN |  | DNC RUN THF |
 | Yetshila +1 | 99 | WAR RDM THF DRK NIN COR RUN |  | THF |
 
-## Head (73)
+## Head (70)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -195,7 +193,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Adhemar Bonnet +1 | 119 | MNK THF RNG NIN BLU COR DNC RUN | STR+12; DEX+12; Attack+20 | THF |
 | Amalric Coif +1 | 119 | BLM RDM SMN BLU SCH GEO | MP+80; Mag. Acc.+20; "Mag.Atk.Bns."+20 | BLM GEO |
 | Arch. Petasos +3 | 119 | BLM | Increases Ancient Magic damage and magic burst damage | BLM |
-| Armada Celata | 73 | WAR DRK BST |  |  |
 | Aurum Armet | 72 | WAR PLD DRK BST DRG |  |  |
 | Azimuth Hood +3 | 119 | GEO |  | GEO |
 | Bagua Galero +3 | 119 | GEO | Enhances "Primeval Zeal" effect | GEO |
@@ -223,7 +220,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Herculean Helm | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN | CHR+5; Weapon skill damage +2%; Mag. Acc.+19 "Mag.Atk.Bns."+19 | THF |
 | Hjarrandi Helm | 119 | WAR PLD DRK DRG |  | PLD |
 | Horos Tiara +3 | 119 | DNC | Enhances "Trance" effect | DNC |
-| Ig. Burgeonet +3 | 119 | DRK |  |  |
+| Ig. Burgeonet +3 | 119 | DRK |  | DRK |
 | Jadeite Visor | 1 | All |  |  |
 | Jumalik Helm | 119 | WAR PLD DRK BST DRG | MND+10; "Mag.Atk.Bns."+15; Magic burst dmg.+10%; "Refresh"+1 | PLD |
 | Lilitu Headpiece | 119 | MNK THF BST RNG NIN BLU COR PUP DNC RUN | STR+10; DEX+10; Attack+15; Weapon skill damage +3% |  |
@@ -236,13 +233,12 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Nocturnus Helm | 75 | WAR PLD DRK BST SAM DRG |  |  |
 | Nyame Helm | 119 | All | Path: C | BLM DNC DRK GEO RUN THF |
 | Odyssean Helm | 119 | WAR PLD DRK | STR+10; MND+3; Weapon skill damage +8%; Accuracy+16 Attack+16 | PLD |
-| Otomi Helm | 115 | WAR PLD DRK BST SAM DRG | Haste+2; "Snapshot"+2; STR+8 |  |
 | Pill. Bonnet +3 | 119 | THF |  | THF |
 | Pixie Hairpin +1 | 118 | All |  | DRK |
 | Plun. Bonnet +3 | 119 | THF | Enhances "Aura Steal" effect | THF |
 | Pup. Taj | 60 | PUP |  |  |
 | Ratri Sallet +1 | 119 | DRK |  | DRK |
-| Rogue's Bonnet | 54 | THF |  |  |
+| Rogue's Bonnet | 54 | THF |  | THF |
 | Rune. Bandeau +3 | 119 | RUN |  | RUN |
 | Sakpata's Helm | 119 | WAR PLD DRK | Path: A | DRK |
 | Shaded Specs. | 1 | All |  |  |
@@ -251,20 +247,19 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Spae. Petasos +3 | 119 | BLM |  | BLM |
 | Straw Hat | 1 | All |  |  |
 | Striga Crown | 97 | BLM DRK SCH GEO |  |  |
-| Sulevia's Mask +2 | 119 | WAR PLD DRK DRG |  |  |
 | Taeon Chapeau | 119 | 12 jobs | Evasion+25; Spell interruption rate down -8%; HP+45 | THF |
 | Tlahtlamah Glasses | 1 | All |  |  |
 | Turms Cap +1 | 119 | THF DNC RUN |  | DNC RUN THF |
 | Twilight Helm | 90 | WAR PLD DRK BST SAM DRG |  | PLD |
-| Volte Beret | 119 | WHM BLM RDM BRD SMN SCH GEO |  | BLM |
+| Volte Beret | 119 | WHM BLM RDM BRD SMN SCH GEO |  |  |
 | Volte Cap | 119 | All |  | DNC DRK RUN |
 | Volte Salade | 119 | WAR PLD DRK |  | PLD |
 | Volte Tiara | 119 | 17 jobs |  |  |
 | Wh. Rarab Cap +1 | 1 | All |  | PLD |
-| Wicce Petasos | 109 | BLM |  | BLM |
+| Wicce Petasos +2 | 119 | BLM |  |  |
 | Ziamet Khud | 1 | All |  |  |
 
-## Neck (33)
+## Neck (32)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -275,38 +270,37 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Asn. Gorget +2 | 99 | THF | Path: A | THF |
 | Baetyl Pendant | 99 | All |  | DNC GEO RUN THF |
 | Bagua Charm +2 | 99 | GEO | Path: A | GEO |
-| Bathy Choker +1 | 99 | All |  | DNC RUN THF |
+| Bathy Choker +1 | 99 | All |  | DNC GEO RUN THF |
 | Bone. Torque | 70 | All |  |  |
-| Caro Necklace | 99 | All |  | GEO |
 | Carver's Torque | 70 | All |  |  |
 | Chocobo Torque | 81 | All |  |  |
-| Combatant's Torque | 99 | All |  | BLM GEO PLD RUN |
+| Combatant's Torque | 99 | All |  | BLM PLD RUN |
 | Erra Pendant | 99 | WHM BLM RDM PLD DRK SMN BLU SCH GEO RUN |  | BLM DRK GEO |
 | Erudit. Necklace | 99 | THF RNG NIN |  |  |
 | Etoile Gorget +2 | 99 | DNC | Path: A | DNC |
 | Fisher's Torque | 81 | All |  |  |
-| Fotia Gorget | 72 | All |  | BLM DNC GEO PLD RUN THF |
+| Fotia Gorget | 72 | All |  | DNC GEO PLD RUN THF |
 | Incanter's Torque | 99 | All |  | BLM GEO PLD RUN |
 | Iskur Gorget | 99 | THF RNG NIN COR |  |  |
-| Loricate Torque +1 | 99 | All | Path: A | BLM DNC PLD RUN |
+| Loricate Torque +1 | 99 | All | Path: A | BLM DNC GEO PLD RUN |
 | Moonlight Necklace | 99 | WAR MNK PLD NIN RUN |  | PLD RUN |
 | Nicander's Necklace | 99 | All |  | PLD RUN |
 | Pentalagus Charm | 99 | THF |  | THF |
 | Portafurnace | 1 | All |  |  |
-| Rep. Plat. Medal | 99 | All |  |  |
-| Sanctity Necklace | 99 | All |  | DRK PLD RUN |
-| Sibyl Scarf | 99 | All |  |  |
+| Rep. Plat. Medal | 99 | All |  | GEO |
+| Sanctity Necklace | 99 | All |  | BLM DRK PLD RUN |
+| Sibyl Scarf | 99 | All |  | GEO |
 | Smithy's Torque | 70 | All |  |  |
 | Src. Stole +2 | 99 | BLM | Path: A | BLM |
 | Tanner's Torque | 70 | All |  |  |
 | Unmoving Collar +1 | 99 | All | Path: A | DNC DRK PLD |
-| Warder's Charm +1 | 99 | All |  | DNC RUN THF |
+| Warder's Charm +1 | 99 | All |  | DNC RUN |
 
-## Earring (53)
+## Earring (54)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
-| Alabaster Earring | 99 | All | Path: A | DNC DRK |
+| Alabaster Earring | 99 | All | Path: A | DNC DRK GEO |
 | Azimuth Earring +1 | 99 | GEO | System: 1 ID: 1676 Val: 0; Mag. Acc.+14; Damage taken-5% | GEO |
 | Barkaro. Earring | 99 | BLM SCH GEO |  | BLM GEO |
 | Beatific Earring | 99 | All |  | PLD RUN |
@@ -315,14 +309,14 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Boii Earring +2 | 99 | WAR | System: 1 ID: 1676 Val: 0; Accuracy+16; Mag. Acc.+16; Crit.hit rate+6; STR+7 VIT+7 |  |
 | Brutal Earring | 75 | All |  | DRK GEO |
 | Burana Earring | 99 | PUP |  |  |
-| Cessance Earring | 99 | All |  | BLM DRK PLD THF |
+| Cessance Earring | 99 | All |  | BLM DRK PLD |
 | Crep. Earring | 99 | All |  |  |
 | Cryptic Earring | 99 | All |  | DNC PLD RUN |
 | Dark Earring | 35 | All |  | DRK |
-| Dedition Earring | 99 | All |  | DRK THF |
-| Digni. Earring | 99 | All |  | DNC GEO RUN THF |
+| Dedition Earring | 99 | All |  | DRK |
+| Digni. Earring | 99 | All |  | DNC RUN THF |
 | Eabani Earring | 99 | All |  | DRK THF |
-| Enchntr. Earring +1 | 99 | All |  | DNC |
+| Enchntr. Earring +1 | 99 | All |  | DNC GEO RUN |
 | Enervating Earring | 99 | All |  |  |
 | Erilaz Earring +2 | 99 | RUN | System: 1 ID: 1676 Val: 0; Accuracy+16; Mag. Acc.+16; Damage taken-6%; STR+7 MND+7 | RUN |
 | Etiolation Earring | 99 | All |  | BLM DNC GEO PLD RUN THF |
@@ -336,6 +330,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Hirudinea Earring | 75 | BLM DRK SCH GEO |  | BLM DRK GEO |
 | Infused Earring | 99 | All |  | DRK |
 | Knightly Earring | 59 | PLD |  | PLD |
+| Lifestorm Earring | 99 | All |  |  |
 | Liminus Earring | 91 | All |  |  |
 | Lugra Earring +1 | 99 | WAR PLD DRK BST SAM NIN | Path: A | DRK PLD |
 | Mache Earring +1 | 99 | All |  | DNC |
@@ -343,11 +338,11 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Magnetic Earring | 72 | All |  | DNC RUN |
 | Mendi. Earring | 99 | All |  | BLM GEO |
 | Mimir Earring | 99 | All |  | RUN |
-| Moonshade Earring | 90 | All | Attack+4; TP Bonus +250 | DNC DRK GEO PLD RUN THF |
+| Moonshade Earring | 90 | All | Attack+4; TP Bonus +250 | BLM DNC DRK GEO PLD RUN THF |
 | Odnowa Earring +1 | 99 | All | Path: A | BLM DRK PLD RUN |
 | Odr Earring | 99 | MNK THF RNG NIN BLU COR DNC RUN |  | DNC THF |
 | Regal Earring | 99 | WHM BLM RDM BRD BLU SCH GEO |  | BLM GEO |
-| Sanare Earring | 99 | All |  | DNC GEO THF |
+| Sanare Earring | 99 | All |  | DNC THF |
 | Schere Earring | 99 | WAR MNK DRK SAM PUP |  | DRK |
 | Sherida Earring | 99 | MNK RDM THF BST RNG DRG DNC RUN |  | DNC RUN THF |
 | Signal Pearl | 5 | All |  |  |
@@ -360,17 +355,16 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Tuisto Earring | 99 | All |  | DRK PLD RUN |
 | Wicce Earring +2 | 99 | BLM | System: 1 ID: 1676 Val: 0; Mag. Acc.+19; Enmity-9; INT+13 MND+13 | BLM |
 
-## Body (85)
+## Body (78)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
-| Abnoba Kaftan | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN |  |  |
 | Amalric Doublet +1 | 119 | BLM RDM SMN BLU SCH GEO | MP+80; Mag. Acc.+20; "Mag.Atk.Bns."+20 | BLM GEO |
 | Anhur Robe | 90 | WHM BLM RDM BRD SMN PUP SCH GEO |  |  |
 | Arch. Coat +3 | 119 | BLM | Enhances "Manafont" effect | BLM |
 | Armada Hauberk | 73 | WAR DRK BST | "Dbl.Atk."+2; "Subtle Blow"+5; "Store TP"+3 |  |
 | Aurum Cuirass | 72 | WAR PLD DRK BST DRG |  |  |
-| Azimuth Coat +3 | 119 | GEO | Refresh+4, MAB+59, M.Acc+64, Magic Damage+34, MBD II+5 (2026-12-15) | GEO |
+| Azimuth Coat +3 | 119 | GEO |  | GEO |
 | Bagua Tunic +3 | 119 | GEO | Enhances "Bolster" effect | GEO |
 | Behemoth Suit +1 | 1 | All |  |  |
 | Blksmith. Smock | 1 | All |  |  |
@@ -380,9 +374,9 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Chocobo Shirt | 1 | All |  |  |
 | Councilor's Garb | 1 | All |  |  |
 | Custom Gilet +1 | 1 | All |  |  |
-| Dalmatica | 73 | WHM BLM RDM BRD SMN GEO | Occ. quickens spellcasting +1%; "Fast Cast"+5; Pet: "Mag.Def.Bns."+4 |  |
+| Dalmatica | 73 | WHM BLM RDM BRD SMN GEO | Occ. quickens spellcasting +1%; "Fast Cast"+5; Pet: "Mag.Def.Bns."+4 | GEO |
 | Delegate's Garb | 1 | All |  |  |
-| Duty Cyclas | 119 | MNK THF BST PUP DNC | (seen on Guildwork 2026-12-08) | DNC |
+| Duty Cyclas | 119 | MNK THF BST PUP DNC |  | DNC THF |
 | Ea Houppe. +1 | 119 | BLM RDM GEO |  | BLM GEO |
 | Emet Harness +1 | 119 | 15 jobs | Path: A | DNC RUN |
 | Erilaz Surcoat +3 | 119 | RUN |  | RUN |
@@ -391,16 +385,13 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Fall. Cuirass +3 | 119 | DRK | Enhances "Blood Weapon" effect | DRK |
 | Fazheluo R. Mail | 90 | WAR PLD DRK BST SAM DRG |  |  |
 | Fisherman's Smock | 1 | All |  |  |
-| Flamma Korazin +2 | 119 | WAR PLD DRK SAM DRG |  |  |
 | Futhark Coat +3 | 119 | RUN | Enhances "Elemental Sforzo" effect | RUN |
-| Geo. Tunic +4 | 119 | GEO |  |  |
+| Geo. Tunic +4 | 119 | GEO |  | GEO |
 | Gleti's Cuirass | 119 | THF BST DRG BLU DNC | Path: A | DNC THF |
 | Hachiryu Haramaki | 75 | WAR MNK RNG SAM NIN |  |  |
 | Hct. Harness +1 | 73 | WAR THF PLD DRK BST BRD DRG RUN | DEX+4; Attack+6 |  |
 | Heath. Cuirass +3 | 119 | DRK |  | DRK |
 | Heka's Kalasiris | 95 | WHM BLM RDM BRD SMN PUP SCH GEO |  |  |
-| Herculean Vest | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN |  |  |
-| Herculean Vest | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN | Spell interruption rate down -8%; "Mag.Atk.Bns."+24 |  |
 | Hjarrandi Breast. | 119 | WAR PLD DRK DRG |  | DRK PLD |
 | Horos Casaque +3 | 119 | DNC | Enhances "No Foot Rise" effect | DNC |
 | Ig. Cuirass +4 | 119 | DRK |  | DRK |
@@ -429,40 +420,36 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Samnuha Coat | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN | Mag. Acc.+13; "Mag.Atk.Bns."+14; "Fast Cast"+3; "Dual Wield"+4 |  |
 | Seidr Cotehardie | 99 | WHM BLM RDM BRD SMN SCH GEO |  |  |
 | Shadow Lord Shirt | 1 | All |  |  |
-| Shamash Robe | 119 | WHM BLM RDM BLU SCH GEO |  | BLM GEO |
+| Shamash Robe | 119 | WHM BLM RDM BLU SCH GEO |  | BLM |
 | Skulker's Vest +3 | 119 | THF |  | THF |
 | Spaekona's Coat +3 | 119 | BLM |  | BLM |
-| Sulevia's Plate. +2 | 119 | WAR PLD DRK DRG |  |  |
 | Ta Moko +1 | 1 | All |  |  |
 | Taeon Tabard | 119 | 12 jobs | Accuracy+20 Attack+20; Spell interruption rate down -9%; Phalanx +3 | THF |
 | Tartarus Platemail | 119 | WAR PLD DRK BST SAM DRG |  |  |
-| Terminal Plate | 119 | WAR PLD DRK SAM DRG |  |  |
 | Tidal Talisman | 1 | All |  | DNC THF |
 | Toci's Harness | 95 | MNK THF BST RNG NIN BLU COR PUP DNC RUN |  |  |
 | Twilight Mail | 90 | WAR PLD DRK BST SAM DRG |  | PLD |
-| Uac Jerkin | 119 | WAR PLD DRK BST SAM NIN |  |  |
 | Udug Jacket | 119 | BST SMN PUP |  |  |
 | Valorous Mail | 119 | WAR PLD DRK BST SAM DRG |  | PLD |
 | Valorous Mail | 119 | WAR PLD DRK BST SAM DRG | Accuracy+18; "Dbl.Atk."+5; DEX+5; Attack+15 | PLD |
-| Volte Doublet | 119 | WHM BLM RDM BRD SMN SCH GEO |  |  |
+| Volte Doublet | 119 | WHM BLM RDM BRD SMN SCH GEO |  | BLM |
 | Volte Jupon | 119 | All |  | BLM DNC DRK RUN |
-| Wicce Coat | 109 | BLM |  | BLM |
+| Wicce Coat +2 | 119 | BLM |  |  |
 | Wyrmking Suit +1 | 1 | All |  |  |
 | Ziamet Peti | 1 | All |  |  |
 
-## Hands (66)
+## Hands (65)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
 | Acro Gauntlets | 119 | WAR PLD DRK BST SAM DRG | Accuracy+19; "Store TP"+5 |  |
-| Adaman Mufflers | 73 | WAR DRK BST |  |  |
 | Adhemar Wrist. +1 | 119 | MNK THF RNG NIN BLU COR DNC RUN | DEX+12; AGI+12; Accuracy+20 |  |
 | Amalric Gages +1 | 119 | BLM RDM SMN BLU SCH GEO | INT+12; Mag. Acc.+20; "Mag.Atk.Bns."+20 | GEO |
 | Angler's Gloves | 15 | All |  |  |
 | Arch. Gloves +3 | 119 | BLM | Increases Elemental Magic accuracy | BLM |
 | Assim. Bazu. +1 | 119 | BLU |  |  |
 | Aurum Gauntlets | 72 | WAR PLD DRK BST DRG |  |  |
-| Azimuth Gloves +3 | 119 | GEO | DT-12%, MAB+52, M.Acc+62, Magic Damage+32, Enfeebling skill+28 (2026-12-15) | GEO |
+| Azimuth Gloves +3 | 119 | GEO |  | GEO |
 | Bagua Mitaines +4 | 119 | GEO | Enhances "Curative Recantation" effect | GEO |
 | Bonewrk. Cuffs | 1 | All |  |  |
 | Cab. Gauntlets +3 | 119 | PLD | Enhances "Chivalry" effect | PLD |
@@ -494,7 +481,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Malignance Gloves | 119 | MNK RDM THF BST RNG NIN BLU COR PUP DNC |  |  |
 | Maxixi Bangles +4 | 119 | DNC |  | DNC |
 | Meg. Gloves +2 | 119 | THF BST RNG COR DNC RUN |  | THF |
-| Nyame Gauntlets | 119 | All | Path: B | BLM DNC DRK GEO RUN THF |
+| Nyame Gauntlets | 119 | All | Path: B | DNC DRK GEO RUN THF |
 | Odyssean Gauntlets | 119 | WAR PLD DRK | Attack+18; Weapon skill damage +4%; DEX+3; Accuracy+8 | PLD |
 | Pavor Gauntlets | 93 | DRK |  | DRK |
 | Plun. Armlets +3 | 119 | THF | Enhances "Perfect Dodge" effect | THF |
@@ -518,16 +505,16 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Volte Gloves | 119 | WHM BLM RDM BRD SMN SCH GEO |  | BLM |
 | Volte Mittens | 119 | 17 jobs |  |  |
 | Volte Moufles | 119 | WAR PLD DRK |  | DRK PLD |
-| Wicce Gloves | 109 | BLM |  | BLM |
+| Wicce Gloves +2 | 119 | BLM |  |  |
 | Ziamet Bazubands | 1 | All |  |  |
 
-## Ring (63)
+## Ring (61)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
 | Acumen Ring | 99 | All |  | RUN THF |
 | Albatross Ring | 15 | All |  |  |
-| Apate Ring | 99 | All |  | GEO PLD |
+| Apate Ring | 99 | All |  | PLD |
 | Archon Ring | 90 | All |  | BLM DRK |
 | Artificer's Ring | 1 | All |  |  |
 | Asklepian Ring | 96 | All |  | DNC PLD THF |
@@ -536,21 +523,21 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Confectioner's Ring | 1 | All |  |  |
 | Craftmaster's Ring | 1 | All |  |  |
 | Crepuscular Ring | 99 | All |  |  |
-| Defending Ring | 70 | All |  | BLM RUN |
+| Defending Ring | 70 | All |  | RUN |
 | Dim. Ring (Mea) | 99 | All |  | DNC DRK RUN THF |
 | Duck Ring | 1 | All |  |  |
 | Echad Ring | 1 | All |  | DNC DRK THF |
 | Eihwaz Ring | 99 | All |  | DNC PLD RUN |
 | Endorsement Ring | 99 | All |  |  |
 | Epaminondas's Ring | 99 | All |  | DNC DRK GEO PLD THF |
-| Ephramad's Ring | 99 | All | (seen on Guildwork 2026-12-08) | DNC DRK WAR |
-| Epona's Ring | 89 | MNK THF BST RNG NIN BLU COR PUP DNC RUN |  | DNC RUN |
+| Ephramad's Ring | 99 | All |  | DNC DRK THF |
+| Epona's Ring | 89 | MNK THF BST RNG NIN BLU COR PUP DNC RUN |  | RUN |
 | Eshmun's Ring | 96 | All |  | PLD RUN THF |
-| Evanescence Ring | 99 | All |  | DNC DRK RUN THF |
+| Evanescence Ring | 99 | All |  | BLM DNC DRK RUN THF |
 | Fenian Ring | 71 | All |  | PLD |
 | Flamma Ring | 99 | WAR PLD DRK SAM DRG |  | PLD |
 | Freke Ring | 99 | WHM BLM RDM SMN SCH GEO |  | BLM GEO |
-| Gelatinous Ring +1 | 99 | All | Path: A | DRK GEO PLD RUN |
+| Gelatinous Ring +1 | 99 | All | Path: A | DRK PLD RUN |
 | Gere Ring | 99 | MNK THF BST NIN PUP DNC |  | DNC THF |
 | Heron Ring | 15 | All |  |  |
 | Hetairoi Ring | 99 | All |  | PLD THF |
@@ -559,13 +546,11 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Kishar Ring | 99 | 13 jobs |  | BLM DRK GEO PLD RUN |
 | Kupofried's Ring | 1 | All |  |  |
 | Lebeche Ring | 99 | All |  | BLM DNC GEO THF |
-| Lehko's Ring | 99 | All |  | DNC |
-| Locus Ring | 99 | All |  | BLM GEO RUN |
+| Locus Ring | 99 | All |  | GEO RUN |
 | Metamor. Ring +1 | 99 | All | Path: A | BLM DNC DRK GEO |
 | Minerva's Ring | 75 | All |  |  |
 | Moonlight Ring | 99 | WAR THF PLD DRK BST BRD DRG DNC RUN |  | DNC DRK PLD RUN THF |
-| Murky Ring | 99 | All | Path: A | DNC DRK GEO PLD THF |
-| Naji's Loop | 1 | All |  |  |
+| Murky Ring | 99 | All | Path: A | BLM DNC DRK GEO PLD THF |
 | Niqmaddu Ring | 99 | WAR MNK DRK SAM DRG PUP RUN |  | DRK RUN |
 | Olduum Ring | 60 | All |  |  |
 | Orvail Ring +1 | 99 | All |  |  |
@@ -578,11 +563,11 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Purity Ring | 99 | All |  | DNC GEO PLD RUN |
 | Rajas Ring | 30 | All |  |  |
 | Regal Ring | 99 | 14 jobs |  | DNC PLD RUN THF |
-| Rufescent Ring | 99 | All |  |  |
+| Rufescent Ring | 99 | All |  | GEO |
 | Shadow Ring | 75 | All |  |  |
-| Sheltered Ring | 96 | All |  | PLD THF |
+| Sheltered Ring | 96 | All |  | PLD |
 | Smith's Ring | 1 | All |  |  |
-| Sroda Ring | 99 | 17 jobs |  | DRK |
+| Sroda Ring | 99 | 17 jobs |  |  |
 | Stikini Ring +1 ×2 | 99 | All |  | BLM DNC DRK GEO PLD RUN |
 | Tavnazian Ring | 60 | All |  |  |
 | Ulthalam's Ring | 50 | All |  |  |
@@ -593,7 +578,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
-| Altruistic Cape | 73 | All |  | RUN |
+| Altruistic Cape | 73 | All |  | PLD RUN |
 | Anchoret's Mantle | 99 | MNK |  |  |
 | Ankou's Mantle | 99 | DRK | DEX+20; Accuracy+20 Attack+20; Accuracy+10; "Store TP"+10; Damage taken-5% |  |
 | Ankou's Mantle | 99 | DRK | DEX+20; Accuracy+20 Attack+20; DEX+10; "Dbl.Atk."+10; Phys. dmg. taken-10% |  |
@@ -601,7 +586,6 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Ankou's Mantle | 99 | DRK | VIT+20; Accuracy+20 Attack+20; VIT+10; Weapon skill damage +10%; Phys. dmg. taken-10% |  |
 | Argocham. Mantle | 99 | All |  | DNC DRK RUN THF |
 | Bane Cape | 99 | BLM | Elem. magic skill +6; Dark magic skill +9; "Mag.Atk.Bns."+2; "Fast Cast"+5 | BLM |
-| Bane Cape | 99 | BLM | Elem. magic skill +8; "Mag.Atk.Bns."+4 | BLM |
 | Chuparrosa Mantle | 97 | DRK |  | DRK |
 | Cichol's Mantle | 99 | WAR | DEX+20; Accuracy+20 Attack+20; "Dbl.Atk."+10; Phys. dmg. taken-10% |  |
 | Cichol's Mantle | 99 | WAR | STR+20; Accuracy+20 Attack+20; STR+10; Weapon skill damage +10%; Phys. dmg. taken-10% |  |
@@ -613,8 +597,9 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Moonlight Cape | 99 | All |  | BLM DNC DRK GEO PLD THF |
 | Nantosuelta's Cape | 99 | GEO | HP+60; Eva.+20 /Mag. Eva.+20; Mag. Acc.+10; Pet: "Regen"+10; Pet: "Regen"+5 | GEO |
 | Nexus Cape | 30 | All |  | DNC |
-| Null Shawl | 99 | All | Acc/R.Acc/M.Acc+50, Eva/M.Eva+50, Double Attack+7%, Store TP+7 (no augments; added 2026-12-09) | BLM DNC DRK GEO PLD RUN |
 | Niht Mantle | 99 | DRK | Attack+12; Dark magic skill +9; "Drain" and "Aspir" potency +22; Weapon skill damage +4% | DRK |
+| Niht Mantle | 99 | DRK | Attack+9; "Drain" and "Aspir" potency +22 | DRK |
+| Null Shawl | 99 | All |  | BLM DNC DRK GEO PLD RUN |
 | Ogma's Cape | 99 | RUN | DEX+20; Accuracy+20 Attack+20; DEX+10; "Dbl.Atk."+10; Phys. dmg. taken-10% | RUN |
 | Ogma's Cape | 99 | RUN | HP+60; Eva.+20 /Mag. Eva.+20; HP+20; Enmity+10; Spell interruption rate down-10% | RUN |
 | Ogma's Cape | 99 | RUN | HP+60; Eva.+20 /Mag. Eva.+20; Mag. Evasion+10; Enmity+10; Parrying rate+5% | RUN |
@@ -632,8 +617,8 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Tempered Cape +1 | 99 | WHM BLM RDM BRD SMN BLU PUP SCH GEO RUN |  | BLM GEO |
 | Tengu Shawl | 1 | All |  | DRK |
 | Toetapper Mantle | 99 | DNC | "Store TP"+1; "Dual Wield"+1; "Rev. Flourish"+25; Weapon skill damage +5% | DNC |
-| Toutatis's Cape | 99 | THF | DEX+20; Accuracy+20 Attack+20; Accuracy+10; "Store TP"+10; Damage taken-5% | BLM THF |
-| Toutatis's Cape | 99 | THF | DEX+20; Accuracy+20 Attack+20; DEX+10; Weapon skill damage +10% | BLM THF |
+| Toutatis's Cape | 99 | THF | DEX+20; Accuracy+20 Attack+20; Accuracy+10; "Store TP"+10; Damage taken-5% | THF |
+| Toutatis's Cape | 99 | THF | DEX+20; Accuracy+20 Attack+20; DEX+10; Weapon skill damage +10% | THF |
 | Weard Mantle | 99 | PLD | VIT+3; Enmity+5; Phalanx +4 | PLD |
 
 ## Waist (32)
@@ -642,17 +627,17 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 |---|---|---|---|---|
 | Asklepian Belt | 99 | WAR PLD DRK BST DRG |  | PLD |
 | Audumbla Sash | 99 | WAR MNK PLD NIN RUN |  | PLD |
-| Austerity Belt +1 | 99 | WHM BLM RDM PLD DRK SMN BLU SCH GEO RUN |  | BLM GEO |
+| Austerity Belt +1 | 99 | WHM BLM RDM PLD DRK SMN BLU SCH GEO RUN |  | GEO |
 | Casso Sash | 93 | All |  | DRK |
 | Chaac Belt | 99 | All |  | DNC DRK PLD RUN |
-| Cornelia's Belt | 99 | All |  |  |
+| Cornelia's Belt | 99 | All |  | GEO |
 | Creed Baudrier | 84 | PLD |  | PLD |
 | Eschan Stone | 99 | All |  | DNC DRK PLD RUN |
 | Fisherman's Belt | 1 | All |  |  |
 | Flume Belt +1 | 99 | 15 jobs |  | PLD RUN |
-| Fotia Belt | 87 | All |  | BLM DNC DRK GEO PLD RUN THF |
+| Fotia Belt | 87 | All |  | DNC DRK GEO PLD RUN THF |
 | Fucho-no-Obi | 99 | 13 jobs |  | BLM GEO PLD RUN |
-| Gishdubar Sash | 99 | All |  | DRK PLD RUN THF |
+| Gishdubar Sash | 99 | All |  | DRK GEO PLD RUN THF |
 | Grunfeld Rope | 99 | All |  | BLM GEO |
 | Hachirin-no-Obi | 71 | All |  | BLM GEO THF |
 | Ioskeha Belt +1 | 99 | WAR DRK SAM DRG RUN |  | DRK |
@@ -662,30 +647,29 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Key Ring Belt | 20 | THF |  | THF |
 | Latria Sash | 99 | 13 jobs |  | PLD |
 | Luminary Sash | 99 | 13 jobs |  | BLM GEO |
-| Null Belt | 99 | All |  |  |
-| Olseni Belt | 99 | All |  | DNC GEO |
+| Null Belt | 99 | All |  | BLM |
+| Olseni Belt | 99 | All |  | DNC |
 | Olympus Sash | 93 | All |  | RUN |
-| Orpheus's Sash | 99 | All |  | DNC DRK THF |
+| Orpheus's Sash | 99 | All |  | BLM DNC DRK GEO THF |
 | Plat. Mog. Belt | 99 | All |  | BLM DNC DRK THF |
 | Reiki Yotai | 99 | 15 jobs |  | THF |
 | Rumination Sash | 99 | 13 jobs |  |  |
-| Sailfi Belt +1 | 99 | 15 jobs | Path: A | DRK PLD |
-| Windbuffet Belt +1 | 99 | All |  | DRK RUN |
+| Sailfi Belt +1 | 99 | 15 jobs | Path: A | DNC DRK PLD |
+| Windbuffet Belt +1 | 99 | All |  | DNC DRK RUN |
 | Yamabuki-no-Obi | 99 | 13 jobs |  | BLM GEO RUN |
 
-## Legs (62)
+## Legs (60)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
 | Acro Breeches | 119 | WAR PLD DRK BST SAM DRG | Accuracy+22; "Store TP"+5; STR+6 DEX+6 |  |
-| Adaman Breeches | 73 | WAR DRK BST |  |  |
 | Angler's Hose | 15 | All |  |  |
 | Arch. Tonban +3 | 119 | BLM | Increases Elemental Magic debuff time and potency | BLM |
 | Assassin's Culottes | 74 | THF |  | THF |
 | Aurum Cuisses | 72 | WAR PLD DRK BST DRG |  |  |
 | Aya. Cosciales +2 | 119 | WHM RDM BRD BLU RUN |  | RUN |
-| Azimuth Tights +3 | 119 | GEO | MAB+58, M.Acc+63, Magic Damage+33, Dark Magic skill+30, MBD+15 (2026-12-15) | GEO |
-| Bagua Pants +3 | 119 | GEO | Enhances "Mending Halation" effect | BLM GEO |
+| Azimuth Tights +3 | 119 | GEO |  | GEO |
+| Bagua Pants +3 | 119 | GEO | Enhances "Mending Halation" effect | GEO |
 | Blood Cuisses | 73 | RDM PLD DRK RNG DRG BLU COR RUN | "Fast Cast"+4; Mag. Evasion+5; "Mag.Def.Bns."+3 |  |
 | Cab. Breeches +1 | 119 | PLD | Enhances "Invincible" effect |  |
 | Carmine Cuisses +1 | 119 | RDM PLD DRK RNG DRG BLU COR RUN | Accuracy+12; DEX+12; MND+20 | DRK PLD RUN |
@@ -705,9 +689,9 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Geomancy Pants +3 | 119 | GEO |  | GEO |
 | Gleti's Breeches | 119 | THF BST DRG BLU DNC | Path: A | DNC THF |
 | Hct. Subligar +1 | 73 | WAR THF PLD DRK BST BRD DRG RUN | Crit.hit rate+3; Pet: Accuracy+3 Pet: Rng. Acc.+3 |  |
-| Heath. Flanchard +3 | 119 | DRK |  |  |
+| Heath. Flanchard +3 | 119 | DRK |  | DRK |
 | Herculean Trousers | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN | Mag. Acc.+8 "Mag.Atk.Bns."+8; Weapon skill damage +3%; "Mag.Atk.Bns."+15 |  |
-| Horos Tights +4 | 119 | DNC | Weapon skill damage +12% (seen on Guildwork 2026-12-08) | DNC |
+| Horos Tights +4 | 119 | DNC | Enhances "Saber Dance" effect | DNC |
 | Ig. Flanchard +4 | 119 | DRK |  | DRK |
 | Ighwa Trousers | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN |  | THF |
 | Jadeite Chausses | 1 | All |  |  |
@@ -733,28 +717,26 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Taeon Tights | 119 | 12 jobs | Accuracy+20 Attack+20; "Cure" potency +3%; Phalanx +3 |  |
 | Teutates Subligar | 78 | 15 jobs |  |  |
 | Valorous Hose | 119 | WAR PLD DRK BST SAM DRG | Accuracy+22 Attack+22; "Store TP"+6; AGI+2; Accuracy+7; Attack+5 | PLD |
-| Volte Brais | 119 | WHM BLM RDM BRD SMN SCH GEO |  | BLM GEO |
+| Volte Brais | 119 | WHM BLM RDM BRD SMN SCH GEO |  | BLM |
 | Volte Brayettes | 119 | WAR PLD DRK |  | PLD |
 | Volte Hose | 119 | All |  | DNC DRK RUN |
 | Volte Tights | 119 | 17 jobs |  | DRK |
-| Wicce Chausses | 109 | BLM |  |  |
 | Ziamet Salvars | 1 | All |  |  |
 
-## Feet (60)
+## Feet (56)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
 | Acro Leggings | 119 | WAR PLD DRK BST SAM DRG | Accuracy+18 Attack+18; Weapon Skill Acc.+19; Weapon skill damage +3% |  |
-| Adaman Sollerets | 73 | WAR DRK BST |  |  |
 | Ahosi Leggings | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN |  | DNC |
 | Amm Greaves | 119 | WAR PLD DRK BST SAM NIN DRG | HP+50; VIT+10; Accuracy+15; Damage taken-2% | PLD |
 | Arch. Sabots +3 | 119 | BLM | Increases Aspir absorption amount | BLM |
 | Aurum Sabatons | 72 | WAR PLD DRK BST DRG |  |  |
-| Azimuth Gaiters +3 | 119 | GEO | Indicolure duration+30, DT-11%, MAB+50, M.Acc+60, Magic Damage+30 (2026-12-14) | GEO |
-| Bagua Sandals +3 | 119 | GEO | Enhances "Radial Arcana" effect | BLM GEO |
+| Azimuth Gaiters +3 | 119 | GEO |  | GEO |
+| Bagua Sandals +3 | 119 | GEO | Enhances "Radial Arcana" effect | GEO |
 | Cab. Leggings +3 | 119 | PLD | Enhances "Guardian" effect | PLD |
 | Carmine Greaves +1 | 119 | RDM PLD DRK RNG DRG BLU COR RUN | Accuracy+12; DEX+12; MND+20 | DRK |
-| Crier's Gaiters | 70 | MNK WHM BLM SMN SCH GEO |  |  |
+| Crier's Gaiters | 70 | MNK WHM BLM SMN SCH GEO |  | BLM |
 | Dream Boots +1 | 1 | All |  |  |
 | Erilaz Greaves +3 | 119 | RUN |  | RUN |
 | Fallen's So. +4 | 119 | DRK | Enhances "Desperate Blows" effect | DRK |
@@ -765,8 +747,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Gleti's Boots | 119 | THF BST DRG BLU DNC | Path: A | DNC THF |
 | Hct. Leggings +1 | 73 | WAR THF PLD DRK BST BRD DRG RUN | STR+3; Attack+2 |  |
 | Heath. Sollerets +3 | 119 | DRK |  | DRK |
-| Herculean Boots | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN | "Mag.Atk.Bns."+30; Mag. Acc.+5 "Mag.Atk.Bns."+5 | RUN THF |
-| Herculean Boots | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN | Pet: Haste+1; "Mag.Atk.Bns."+23; Accuracy+15 Attack+15; Mag. Acc.+20 "Mag.Atk.Bns."+20 | RUN THF |
+| Herculean Boots | 119 | MNK THF RNG NIN BLU COR PUP DNC RUN | Pet: Haste+1; "Mag.Atk.Bns."+23; Accuracy+15 Attack+15; Mag. Acc.+20 "Mag.Atk.Bns."+20 | RUN |
 | Horos T. Shoes +3 | 119 | DNC | Enhances "Closed Position" effect | DNC |
 | Jadeite Jambeaux | 1 | All |  |  |
 | Jhakri Pigaches +2 | 119 | BLM RDM BLU SCH GEO |  | BLM GEO |
@@ -777,14 +758,14 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Maxixi Toe Shoes +2 | 119 | DNC |  | DNC |
 | Medium's Sabots | 119 | WHM BLM RDM BRD SMN BLU SCH GEO | MP+30; MND+8; "Cure" potency +2% | BLM GEO |
 | Meg. Jam. +2 | 119 | THF BST RNG COR DNC RUN |  |  |
-| Nyame Sollerets | 119 | All | Path: B | BLM DNC DRK GEO RUN THF |
+| Nyame Sollerets | 119 | All | Path: B | BLM DNC DRK GEO RUN |
 | Odyssean Greaves | 119 | WAR PLD DRK | MND+1; Spell interruption rate down -11%; Accuracy+12 Attack+12 | DRK PLD |
 | Pill. Poulaines +3 | 119 | THF |  | THF |
 | Plun. Poulaines +4 | 119 | THF | Enhances "Assassin's Charge" effect | THF |
 | Ptn. Babouches +1 | 75 | PUP |  |  |
 | Pup. Babouches | 54 | PUP |  |  |
 | Rat. Sollerets +1 | 119 | DRK |  | DRK |
-| Runeist Bottes +3 | 119 | RUN |  |  |
+| Runeist Bottes +3 | 119 | RUN |  | RUN |
 | Sakpata's Leggings | 119 | WAR PLD DRK |  | DRK |
 | Skd. Jambeaux +1 | 99 | THF BST RNG COR DNC RUN |  | DNC |
 | Skulk. Poulaines +3 | 119 | THF |  | THF |
@@ -795,29 +776,35 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Talaria | 1 | All |  |  |
 | Thatch Boots | 1 | All |  |  |
 | Turms Leggings +1 | 119 | THF DNC RUN |  | RUN |
-| Valorous Greaves | 119 | WAR PLD DRK BST SAM DRG |  | PLD |
 | Valorous Greaves | 119 | WAR PLD DRK BST SAM DRG | Accuracy+29; "Dbl.Atk."+3; DEX+5; Attack+11 | PLD |
 | Volte Boots | 119 | All |  | DNC DRK RUN |
 | Volte Gaiters | 119 | WHM BLM RDM BRD SMN SCH GEO |  | BLM |
 | Volte Sollerets | 119 | WAR PLD DRK |  |  |
-| Volte Spats | 119 | 17 jobs |  |  |
+| Volte Spats | 119 | 17 jobs |  | THF |
 | Waders | 1 | All |  |  |
-| Wicce Sabots | 109 | BLM |  |  |
 | Ziamet Nails | 1 | All |  |  |
 
 ## Stored on storage slips (tracked by hand)
 
-The GearSwap export can't see slips, so pieces Holmes moves onto a slip are listed here.
+The GearSwap export can't see slips, so pieces moved onto a slip since the cleanup are listed here.
 
 | Item | Slip | Stored |
 |---|---|---|
 | Jhakri Coronal +2 | 23 | 2026-12-15 |
 | Jhakri Slops +1 | 23 | 2026-12-15 |
+| Flamma Korazin +2 | 23 | 2026-12-15 |
+| Sulevia's Mask +2 | 23 | 2026-12-15 |
+| Sulevia's Platemail +2 | 23 | 2026-12-15 |
 | Elite Royal Collar | 03 | 2026-12-15 |
+| Naji's Loop | 03 | 2026-12-15 |
+| Oshasha's Treatise | 03 | 2026-12-15 |
 | Charis Necklace | 08 | 2026-12-15 |
 | Faith Torque | 02 | 2026-12-15 |
-| Genbu's Shield | 02 | 2026-12-15 |
+| Adaman Mufflers | 02 | 2026-12-15 |
+| Adaman Breeches | 02 | 2026-12-15 |
+| Adaman Sollerets | 02 | 2026-12-15 |
+| Armada Celata | 02 | 2026-12-15 |
 
 ## Other items (non-equipment)
 
-1 Byne Bill, ??? Ear.: BLU +1, ??? Ear.: BRD +1, ??? Ear.: BST +1, ??? Ear.: COR +1, ??? Ear.: DRG +1, ??? Ear.: MNK +1, ??? Ear.: NIN +1, ??? Ear.: PLD +1, ??? Ear.: PUP +1, ??? Ear.: RDM +1, ??? Ear.: RNG +1, ??? Ear.: SAM +1, ??? Ear.: SCH +1, ??? Ear.: WHM +1, A. Voucher: Back, Ab.Abjuration: Bd., Abdhaljs Fiber, Abdhaljs Metal, Abdhaljs Needle, Abdhaljs Seal, Adaman Chain, Adaman Ingot ×3, Adaman Nugget, Adaman Ore ×2, Ala. Part I, Ala. Part III, Ala. Part IV, Alexandrite ×35, Arcane Flowerpot, Argyro Rivet, Ash Wood, Ashweed, Avidity Grimoire, Bastokan Flag, Beastmen's Seal, Beitetsu, Black Jadeite ×2, Black. I. Card, Blacksmith's Sign, Blksmth. Stall, Blue Peas ×2, Bonbori, Brigand's Chart, Bronze Ingot, Bronze Sheet, Bronzite, Byakko Scrap, Carpenter's Kit, Chameleon Yarn, Charcoal Cotton, Coconut Rusk, Compr. Sphere, Cotton Cloth, Cotton Thread, Damascus Ingot, Dark Crystal, Darkn. Sphere, Darksteel Chain, Darksteel Ingot ×6, Darksteel Ore ×3, Deton. Sphere, Diligence Grimoire, Disto. Sphere, Dream Coffer, Dst. Nugget, Durium Ore, Durium Sheet, Earth Cluster, Earth Crystal ×2, Egg Buffet, Eschalixir +2, Far East Hearth, Festival Dolls, Fetich Head, Fetich Torso, Fire Cluster, Fire Crystal, Fisherman's Sign, Fishermn. Stall, Fishing Hole Map, Fragm. Sphere, Fu's Scale, Fusion Sphere, Galley Kitchen, Genbu Scrap, Gil, Gin's Scale, Gold Beastcoin, Gold Ingot, Gold Ore, Gravi. Sphere, Green Curry, H. Kindred Crest, Harpsichord, Hatchet, Heavy Metal ×5, Heroism Aggregate, Heroism Crystal, Hexahedrite, Hiraishin, Holy Water, Hydro Oil ×2, H♂ Mannequin, Ice Crystal, Imp. Gold Piece, Impac. Sphere, Imperial Standard, Indur. Sphere, Iron Chain, Iron Ingot, Iron Nugget, Iron Ore, Iron Sheet ×3, Jeunoan Flag, Jo.Abjuration: Bd., Jusatsu, Kaginawa ×2, Kawahori-Ogi, Kei's Scale, Kin's Scale, Kindred's Crest, Kindred's Medal, Kindred's Seal, Kitron Macaron, Kodoku, Kyou's Scale, Linen Cloth, Lique. Sphere, Lizard Skin ×5, Lucky Egg, Lustreless Hide, Lustreless Wing, M Mannequin, M. Astral Detritus, M. Sheep Lth., Magian Specs., Mahogany Lbr. ×4, Makibishi, Mandragora Pot, Mastersmith Anvil, Maze Tabula M01, Mercury ×5, Miniature Airship, Miso Ramen, Mizu-Deppo, Mog Pell (Ochre), Mog Pell (Red), Mokujin, Moogle Amp., Murky Part I, Murky Part III, Mythril Ingot, Mythril Ore, O. Bronzepiece, Oak Lumber, Ocl. Sheet, Official Reflector, Old I. Card, Orblight, Orchestrion, P. BLM Card, P. COR Card, P. DNC Card, P. DRK Card, P. GEO Card, P. PLD Card, P. RUN Card, P. THF Card, Panacea ×2, Pearlsack, Pickaxe, Pirate's Chart, Platinum Ore, Pluton ×13, Pom-pom Fruit, Prishe Statue, Prism Powder, Pyre Crystal ×3, Ra'Kaz. Sapphire, Ra'Kaz. Starstone, Ram Leather, Ram Skin, Relic Iron, Remedy, Rever. Sphere, Riftborn Boulder ×8, Riftcinder, Riftdross, Rubber Harness, Rusted I. Card, S. Astral Detritus, S. Kindred Crest, Sairui-Ran, San d'Orian Flag, Sanjaku-Tenugui, Scintillant Ingot, Seiryu Scrap, Sh.Abjuration: Hd., Shard of Hope, Sheep Leather, Sickle, Silent Oil, Silk Cloth, Silk Thread, Silver Thread, Silver Voucher, Sin of Indignation, Sin of Indolence, Sin of Infatuation, Sin of Insolence, Sin of Intemper., Sin of Invidious., Skeleton Key, Steel Ingot, Steel Sheet, Stone Hearth, Storage Slip 01, Storage Slip 02, Storage Slip 03, Storage Slip 04, Storage Slip 05, Storage Slip 06, Storage Slip 07, Storage Slip 08, Storage Slip 10, Storage Slip 11, Storage Slip 13, Storage Slip 14, Storage Slip 15, Storage Slip 17, Storage Slip 19, Storage Slip 20, Storage Slip 22, Storage Slip 23, Sublime Sushi +1, Suzaku Scrap, Swamp Ore, T. Whiteshell, Taru Tot Toyset, Tellurium Ingot ×2, The Big One, Thief's Tools ×2, Timepiece, Tin Ore ×3, Toolbag (Moku), Trans. Sphere, Tropical Crepe, Trump Card, Trump Card Case, Tsurara, Tyger's Tail, Uchitake, Umbral Marrow, Ut. Gold Thread, Va.Abjuration: Hd., Vana'clock, Vanadium Ore, Vicuna Cloth ×2, Vile Elixir, Wastebasket, Water Crystal, Wh. Drag. Scale ×2, Wh. Serp. Leather, Wind Cluster, Wind Crystal, Windurstian Flag, Zinc Ore ×2
+1 Byne Bill, ??? Ear.: BLU +1, ??? Ear.: BRD +1, ??? Ear.: BST +1, ??? Ear.: COR +1, ??? Ear.: DRG +1, ??? Ear.: MNK +1, ??? Ear.: NIN +1, ??? Ear.: PLD +1, ??? Ear.: PUP +1, ??? Ear.: RDM +1, ??? Ear.: RNG +1, ??? Ear.: SAM +1, ??? Ear.: SCH +1, ??? Ear.: WHM +1, A. Voucher: Back, Ab.Abjuration: Bd., Abdhaljs Fiber, Abdhaljs Metal, Abdhaljs Needle, Abdhaljs Seal, Adaman Chain, Adaman Ingot ×3, Adaman Nugget, Adaman Ore ×2, Ala. Part I, Ala. Part III, Ala. Part IV, Alabaster Material, Alexandrite ×35, Arachne Thread, Arcane Flowerpot, Argyro Rivet, Ash Wood, Ashweed, Avidity Grimoire, Bastokan Flag, Beastmen's Medal, Beastmen's Seal, Beitetsu, Black Jadeite, Black. I. Card, Blacksmith's Sign, Blksmth. Stall, Blue Peas ×2, Bonbori, Brigand's Chart, Bronze Ingot, Bronze Sheet, Bronzite, Byakko Scrap, Carpenter's Kit, Chameleon Yarn, Charcoal Cotton, Coconut Rusk, Compr. Sphere, Cotton Cloth, Cotton Thread, Damascus Ingot, Dark Crystal, Darkn. Sphere, Darksteel Chain, Darksteel Ingot ×6, Darksteel Ore ×3, Delicious Puls, Demon's Medal, Deton. Sphere, Diligence Grimoire, Disto. Sphere, Dream Coffer, Dst. Nugget, Durium Ore, Durium Sheet, Duskcrawler, Earth Cluster, Earth Crystal ×2, Egg Buffet, Eschalixir +2, Eschite Ore, Far East Hearth, Festival Dolls, Fetich Head, Fetich Torso, Fiendish Skin, Fire Cluster, Fire Crystal, Fisherman's Sign, Fishermn. Stall, Fishing Hole Map, Fragm. Sphere, Fu's Scale, Fusion Sphere, Galley Kitchen, Genbu Scrap, Gil, Gin's Scale, Gold Beastcoin, Gold Ingot, Gold Ore, Gravi. Sphere, H. Kindred Crest, Harpsichord, Hatchet, Heavy Metal ×5, Heroism Crystal ×2, Hexahedrite, Hiraishin, Holy Water, Hydro Oil, H♂ Mannequin, Ice Crystal, Imp. Gold Piece, Impac. Sphere, Imperial Standard, Indur. Sphere, Iron Chain, Iron Ingot, Iron Nugget, Iron Ore, Iron Sheet ×3, Jeunoan Flag, Jo.Abjuration: Bd., Jusatsu, Kaginawa ×2, Kawahori-Ogi, Kei's Scale, Kin's Scale, Kindred's Crest, Kindred's Medal, Kindred's Seal, Kitron Macaron, Kodoku, Kyou's Scale, Linen Cloth, Lique. Sphere, Lizard Skin ×5, Lucky Egg, Lustreless Hide, Lustreless Wing, M Mannequin, M. Astral Detritus, Magian Specs., Mahogany Lbr. ×4, Makibishi, Mandragora Pot, Mars Orb, Mastersmith Anvil, Maze Tabula M01, Mercury ×5, Miniature Airship, Miso Ramen, Mizu-Deppo, Mog Pell (Ochre), Mog Pell (Red), Mokujin, Moogle Amp., Murky Material, Murky Part I, Murky Part II, Murky Part III, Murky Part IV, Mythril Ingot, Mythril Nugget, Mythril Ore, O. Bronzepiece, Oak Lumber, Ocl. Sheet, Official Reflector, Old I. Card, Orblight, Orchestrion, P. BLM Card, P. COR Card, P. DNC Card, P. DRK Card, P. GEO Card, P. PLD Card, P. RUN Card, P. THF Card, Panacea ×2, Pearlsack, Pickaxe, Pirate's Chart, Platinum Ore, Pluton ×14, Pom-pom Fruit, Prishe Statue, Prism Powder, Pyre Crystal ×3, Ra'Kaz. Sapphire ×2, Ra'Kaz. Starstone ×2, Ram Leather, Ram Skin, Relic Iron, Remedy, Rever. Sphere, Riftborn Boulder ×9, Riftcinder, Riftdross, Rubber Harness, Rusted I. Card, S. Astral Detritus, S. Kindred Crest, Sairui-Ran, San d'Orian Flag, Sanjaku-Tenugui, Scintillant Ingot, Seiryu Scrap, Sh.Abjuration: Hd., Shard of Hope, Sheep Leather, Sickle, Silent Oil, Silk Cloth, Silk Thread, Silver Thread, Silver Voucher, Sin of Indignation, Sin of Indolence, Sin of Infatuation, Sin of Insolence, Sin of Intemper., Sin of Invidious., Siren's Hair, Skeleton Key, Steel Ingot, Steel Sheet, Stone Hearth, Storage Slip 01, Storage Slip 02, Storage Slip 03, Storage Slip 04, Storage Slip 05, Storage Slip 06, Storage Slip 07, Storage Slip 08, Storage Slip 10, Storage Slip 11, Storage Slip 13, Storage Slip 14, Storage Slip 15, Storage Slip 17, Storage Slip 19, Storage Slip 20, Storage Slip 22, Storage Slip 23, Sublime Sushi +1, Suzaku Scrap, Swamp Ore, T. Whiteshell, Taru Tot Toyset, Tellurium Ingot, The Big One, Thief's Tools ×2, Timepiece, Tin Ore ×3, Toolbag (Moku), Torsoshard: COR, Trans. Sphere, Tropical Crepe, Trump Card, Trump Card Case, Tsurara, Tyger's Tail, Uchitake, Umbral Marrow, Ut. Gold Thread, Va.Abjuration: Hd., Vana'clock, Vanadium Ore, Vicuna Cloth, Vile Elixir, Voidtorso: WAR, Wastebasket, Water Crystal, Wh. Drag. Scale, Wh. Serp. Leather, Wind Cluster, Wind Crystal, Windurstian Flag, Zinc Ore ×2

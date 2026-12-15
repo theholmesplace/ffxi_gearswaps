@@ -105,7 +105,7 @@ function user_setup()
     state.HybridMode:options('Normal', 'DT')
     state.RangedMode:options('Normal', 'RAcc')
     state.WeaponskillMode:options('Normal', 'Acc', 'LowBuff')
-    state.IdleMode:options('Normal', 'DT', 'Refresh')
+    state.IdleMode:options('Normal') -- one idle set with DT capped (no separate DT idle)
 
     send_command('bind ^` gs c cycle treasuremode')
     send_command('bind !` input /ja "Flee" <me>')
@@ -197,7 +197,7 @@ function init_gear_sets()
     --Pillager's
     AF.Head		=	"Pill. Bonnet +3"
     AF.Body		=	"Pillager's Vest +3"
-    AF.Hands	=	"Rog. Armlets +1"
+    -- AF.Hands: Pill. Armlets not in your inventory export (maybe on a storage slip); not used by any set
     AF.Legs		=	"Pill. Culottes +3"
     AF.Feet		=	"Pill. Poulaines +3"
 
@@ -214,7 +214,7 @@ function init_gear_sets()
     EMPY.Hands		=	"Skulk. Armlets +3"
     EMPY.Legs		=	"Skulk. Culottes +3"
     EMPY.Feet		=	"Skulk. Poulaines +3"
-	EMPY.Ear		=	"Skulk. Earring +1"
+	EMPY.Ear		=	"Skulk. Earring +1"	-- right ear only (official text: "Right ear: Triple Attack+4%")
 
     -- Capes:
     -- Toutatis's and such
@@ -247,7 +247,7 @@ function init_gear_sets()
     sets.precast.JA['Flee'] = {feet=AF.Feet}
     sets.precast.JA['Hide'] = {body=AF.Body}
     sets.precast.JA['Conspirator'] = {body=EMPY.Body}
-    sets.precast.JA['Perfect Dodge'] = {body=RELIC.Hands}
+    sets.precast.JA['Perfect Dodge'] = {hands=RELIC.Hands} -- was body=, so the relic hands never went on
     sets.precast.JA['Feint'] = {legs=RELIC.Legs}
     sets.precast.JA['Despoil'] = {ammo="Barathrum", legs=EMPY.Legs, feet=EMPY.Feet}
 
@@ -300,10 +300,15 @@ function init_gear_sets()
 		waist={ name="Kentarch Belt +1", augments={'Path: A',}},
 		left_ear="Odr Earring",
         right_ear="Moonshade Earring",
-        left_ring="Regal Ring",
+        left_ring="Ephramad's Ring", -- PDL+10, Acc/Atk+20 (replaces Regal Ring)
         right_ring="Epaminondas's Ring",
         back=THFCape.WS
         } -- default set
+
+    -- Equipped over the WS set when Sneak Attack / Trick Attack is up (was missing, so nothing happened)
+    sets.precast.WS.Critical = {
+        ammo="Yetshila +1",
+        }
 
 
     sets.precast.WS['Rudra\'s Storm'] = set_combine(sets.precast.WS, {
@@ -363,31 +368,24 @@ function init_gear_sets()
 
     sets.resting = {}
 
+    -- One idle set, DT capped: DT-51 / PDT-60 / MDT-51
     sets.idle = {
-        ammo="Staunch Tathlum +1",
-        head="Turms Cap +1",
-        body="Gleti's Cuirass",
-        hands="Gleti's Gauntlets",
-        legs="Gleti's Breeches",
-        feet=AF.Feet,
-        neck="Bathy Choker +1",
-		waist="Plat. Mog. Belt", -- 3/3
-		back="Moonlight Cape",
-        ring1={name="Moonlight Ring", bag="wardrobe3"},
-        ring2={name="Murky Ring"}
-        }
-
-    sets.idle.DT = set_combine(sets.idle, {
-        ammo="Staunch Tathlum +1", --3/3
-        head="Nyame Helm", --7/7
-		body="Nyame Mail", --9/9
-        hands="Nyame Gauntlets", --7/7
-        legs="Nyame Flanchard", --8/8
-        feet="Nyame Sollerets", --7/7
-        neck="Warder's Charm +1",
+        ammo="Staunch Tathlum +1",  -- DT-3
+        head="Turms Cap +1",        -- Regen+7
+        body="Gleti's Cuirass",     -- PDT-9
+        hands=EMPY.Hands,           -- DT-11 (Skulk. Armlets +3)
+        legs=EMPY.Legs,             -- DT-13 (Skulk. Culottes +3)
+        feet=AF.Feet,               -- Movement speed +18%
+        neck="Bathy Choker +1",     -- Regen+3
         ear1="Eabani Earring",
         ear2="Sanare Earring",
-        })
+        waist="Plat. Mog. Belt",    -- DT-3
+        back="Moonlight Cape",      -- DT-6
+        ring1={name="Moonlight Ring", bag="wardrobe3"}, -- DT-5
+        ring2="Murky Ring",         -- DT-10
+        }
+
+    sets.idle.DT = sets.idle -- kept so old macros do not error
 
     sets.idle.Town = set_combine(sets.idle, {
         ammo="Barathrum",
@@ -395,8 +393,6 @@ function init_gear_sets()
 		body="Tidal Talisman",
 		hands="Turms Mittens +1",
         neck="Bathy Choker +1",
-		ring1="Trizek Ring",
-		ring2="Sheltered Ring",
         })
 
     ------------------------------------------------------------------------------------------------
@@ -422,24 +418,23 @@ function init_gear_sets()
         ammo="Aurgelmir Orb +1",
 		head=EMPY.Head,
         body=AF.Body,
-        hands="Gleti's Gauntlets",
-        legs="Gleti's Breeches",
+        hands=EMPY.Hands,           -- DT-11, Acc/Atk+62/72 (was Gleti's Gauntlets)
+        legs="Gleti's Breeches",    -- PDT-8
         feet=RELIC.Feet,
         neck="Asn. Gorget +2",
         left_ear="Sherida Earring",
-        right_ear="Dedition Earring", -- REPLACE WITH THF EARRING
-        ring1="Hetairoi Ring", -- REPLACE WITH VORGANCE QUEST RING
-        ring2="Gere Ring",
+        right_ear=EMPY.Ear,         -- TA+4%, Acc+14, STP+5 (was Dedition Earring, Acc-10)
+        left_ring={name="Moonlight Ring", bag="wardrobe3"}, -- DT-5, STP+5
+        right_ring="Gere Ring",
         back=THFCape.TP,
         waist="Reiki Yotai",
         }
 
     sets.engaged.LowAcc = set_combine(sets.engaged, {
-        ear2="Telos Earring",
+        left_ear="Telos Earring",
         })
 
     sets.engaged.MidAcc = set_combine(sets.engaged.LowAcc, {
-        ear1="Cessance Earring",
         waist="Kentarch Belt +1",
         })
 
@@ -455,7 +450,7 @@ function init_gear_sets()
 		body={ name="Rawhide Vest", augments={'HP+50','"Subtle Blow"+7','"Triple Atk."+2',}},
 		hands={ name="Herculean Gloves", augments={'Accuracy+23','"Triple Atk."+2','DEX+5','Attack+15',}},
 		legs="Ighwa Trousers",
-		feet={ name="Herculean Boots", augments={'Accuracy+23','"Triple Atk."+4','Attack+10',}},
+		feet="Volte Spats",         -- Subtle Blow+6 (the TA Herculean Boots are gone)
 		neck="Bathy Choker +1",
 		left_ear="Sherida Earring",
 		right_ear="Digni. Earring",
@@ -477,18 +472,14 @@ function init_gear_sets()
     ---------------------------------------- Hybrid Sets -------------------------------------------
     ------------------------------------------------------------------------------------------------
 
+    -- TP+DT toggle (Ctrl+F9): DT-51 with 3 Skulker's pieces for the set bonus
     sets.engaged.Hybrid = {
-		head="Nyame Helm",
-        --head="Malignance Chapeau", --6/6
-		body="Nyame Mail", --6/0
-        --body="Malignance Tabard", --9/9
-		hands="Nyame Gauntlets",
-        --hands="Malignance Gloves", --5/5
-		legs="Nyame Flanchard", --6/0
-        --legs="Malignance Tights", --7/7
-		feet="Nyame Sollerets",
-        --feet="Malignance Boots", --4/4
-        ring2="Murky Ring", --10/10
+        body="Duty Cyclas",         -- DT-7, DA+7
+        hands=EMPY.Hands,           -- DT-11
+        legs=EMPY.Legs,             -- DT-13
+        left_ring={name="Moonlight Ring", bag="wardrobe3"}, -- DT-5
+        right_ring="Murky Ring",    -- DT-10
+        back=THFCape.TP,            -- DT-5
         }
 
     sets.engaged.DT = set_combine(sets.engaged, sets.engaged.Hybrid)
@@ -505,8 +496,7 @@ function init_gear_sets()
 
     sets.buff.Doom = {
         --neck="Nicander's Necklace", --20
-        ring1={name="Eshmun's Ring", bag="wardrobe3"}, --20
-        ring2={name="Eshmun's Ring", bag="wardrobe5"}, --20
+        ring1="Eshmun's Ring", --20 (you own one; the second Eshmun's line could never equip)
         waist="Gishdubar Sash", --10
         }
 

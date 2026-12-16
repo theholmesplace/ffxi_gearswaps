@@ -137,6 +137,7 @@ hub_options_std = [[ \cs(255, 115, 0)Options: \cr
 \cs(128, 128, 128)${key_bind_matchsc}\cs(200, 200, 200)Match SC Element:\cr ${player_match_sc}
 \cs(128, 128, 128)${key_bind_lock_weapon} \cs(200, 200, 200)Lock Weapon:\cr ${toggle_lock_weapon}
 \cs(128, 128, 128)${key_bind_movespeed_lock}\cs(200, 200, 200)MoveSpeed Lock:\cr ${toggle_movespeed_lock}
+\cs(128, 128, 128)${key_bind_subtleblow}\cs(200, 200, 200)Subtle Blow:\cr ${toggle_subtleblow}
 ]]
 
 hub_job_std = [[ \cs(255, 115, 0)${player_job}: \cr             
@@ -153,7 +154,7 @@ hub_battle_std = [[ \cs(255, 115, 0)Battle: \cr
 
 -- LITE Mode
 hub_mode_lte = [[ \cs(255, 115, 0)     == Modes: \cr     \cs(128, 128, 128)${key_bind_idle} \cs(200, 200, 200)Idle:\cr \cs(125,125,255)${player_current_idle|Refresh}      \cs(128, 128, 128)${key_bind_casting} \cs(200, 200, 200)Casting:\cr \cs(125,125,255)${player_current_casting|Normal} ]]
-hub_options_lte = [[ \cs(255, 115, 0)      == Options: \cr   \cs(128, 128, 128)${key_bind_mburst} \cs(200, 200, 200)Magic Burst:\cr ${player_current_mb}   \cs(128, 128, 128)${key_bind_matchsc}\cs(200, 200, 200)Match SC Element:\cr ${player_match_sc}    \cs(128, 128, 128)${key_bind_lock_weapon} \cs(200, 200, 200)Lock Weapon:\cr ${toggle_lock_weapon}     \cs(128, 128, 128)${key_bind_movespeed_lock}\cs(200, 200, 200)MoveSpeed Lock:\cr ${toggle_movespeed_lock} ]]
+hub_options_lte = [[ \cs(255, 115, 0)      == Options: \cr   \cs(128, 128, 128)${key_bind_mburst} \cs(200, 200, 200)Magic Burst:\cr ${player_current_mb}   \cs(128, 128, 128)${key_bind_matchsc}\cs(200, 200, 200)Match SC Element:\cr ${player_match_sc}    \cs(128, 128, 128)${key_bind_lock_weapon} \cs(200, 200, 200)Lock Weapon:\cr ${toggle_lock_weapon}     \cs(128, 128, 128)${key_bind_movespeed_lock}\cs(200, 200, 200)MoveSpeed Lock:\cr ${toggle_movespeed_lock}     \cs(128, 128, 128)${key_bind_subtleblow}\cs(200, 200, 200)Subtle Blow:\cr ${toggle_subtleblow} ]]
 hub_job_lte = [[ \cs(255, 115, 0)      == ${player_job}: \cr     \cs(128, 128, 128)${key_bind_element_cycle} \cs(200, 200, 200)Element:\cr ${element_color|\\cs(0, 204, 204)}${toggle_element_cycle|Ice} \cr   \cs(128, 128, 128)${key_bind_geo_cycle} \cs(200, 200, 200)Geo-Spell:\cr \cs(125,125,255)${toggle_geo_cycle|Ice} \cr   \cs(128, 128, 128)${key_bind_indi_cycle} \cs(200, 200, 200)Indi-Spell:\cr \cs(125,125,255)${toggle_indi_cycle|Ice} \cr ]]
 hub_battle_lte = [[ \cs(255, 115, 0)       == Battle: \cr     \cs(200, 200, 200)Last SC:\cr ${last_sc_element_color}${last_sc|No SC yet} \cr  \cs(200, 200, 200)Burst Window:\cr ${last_sc_element_color}${burst_window|0} \cr      \cs(200, 200, 200)Cardinal Chant:\cr ${card_chant_color}${card_chant|No Target} \cr ]]
 
@@ -179,6 +180,7 @@ keybinds_off['key_bind_sc_level'] = '       '
 keybinds_off['key_bind_lock_weapon'] = '       '
 keybinds_off['key_bind_movespeed_lock'] = '        '
 keybinds_off['key_bind_matchsc'] = '        '
+keybinds_off['key_bind_subtleblow'] = '        '
 
 function validateTextInformation()
 
@@ -221,6 +223,12 @@ function validateTextInformation()
         main_text_hub.toggle_movespeed_lock =  const_off
     end
     
+    if subtleBlow.value then
+        main_text_hub.toggle_subtleblow = const_on
+    else
+        main_text_hub.toggle_subtleblow = const_off
+    end
+
     if keybinds.value then
         texts.update(main_text_hub, keybinds_on)
     else 
@@ -419,6 +427,7 @@ indicolure = M('Indi-Acumen', 'Indi-Attunement', 'Indi-Barrier', 'Indi-STR', 'In
 meleeing = M(true)
 mBurst = M(false)
 runspeed = M(false)
+subtleBlow = M(false)   -- //gs c toggle subtleblow: use sets.me.meleeSB / sets.pan.meleeSB when engaged
 keybinds = M(false)
 oldElement = elements.current
 mBurstOldValue = mBurst.value
@@ -576,7 +585,11 @@ function idle(pet)
     
     if meleeing and player.status=='Engaged' then
         -- We're both 'engaged' and 'meleeing' 
-        equip(sets[mode].melee) 
+        if subtleBlow.value and sets[mode].meleeSB then
+            equip(sets[mode].meleeSB)
+        else
+            equip(sets[mode].melee)
+        end
     else
         -- We're not meleeing
         equip(sets[mode].idle[idleModes.value])     
@@ -695,6 +708,12 @@ function self_command(command)
             elseif commandArgs[2] == 'runspeed' then
                 runspeed:toggle()
                 updateRunspeedGear(runspeed.value) 
+
+            elseif commandArgs[2] == 'subtleblow' or commandArgs[2] == 'sb' then
+                -- //gs c toggle subtleblow swaps the engaged sets for the Subtle Blow versions
+                subtleBlow:toggle()
+                windower.add_to_chat(8,'----- Subtle Blow melee set: '..(subtleBlow.value and 'ON' or 'OFF')..' -----')
+                idle(pet)
 
             elseif commandArgs[2] == 'idlemode' then
                 idleModes:cycle()

@@ -6,6 +6,7 @@
         gs c toggle melee               Toggle Melee mode on / off and locking of weapons
         gs c toggle mb                  Toggles Magic Burst Mode on / off.
         gs c toggle runspeed            Toggles locking on / off Geomancy Sandals +3
+        gs c toggle subtleblow          Toggles the Subtle Blow melee sets on / off (short form: gs c toggle sb). Macro: /console gs c toggle subtleblow
         gs c toggle idlemode            Toggles between Refresh and DT idle mode. Activating Sublimation JA will auto replace refresh set for sublimation set. DT set will superceed both.        
         gs c toggle regenmode           Toggles between Hybrid, Duration and Potency mode for regen set  
         gs c toggle nukemode            Toggles between Normal and Accuracy mode for midcast Nuking sets (MB included)  
@@ -110,6 +111,7 @@ keybinds_on['key_bind_geo_cycle'] = '(HOME + PgUP)'
 keybinds_on['key_bind_indi_cycle'] = '(End + PgDOWN)'
 keybinds_on['key_bind_lock_weapon'] = '(F12)'
 keybinds_on['key_bind_movespeed_lock'] = '(ALT-F9)'
+keybinds_on['key_bind_subtleblow'] = '       '   -- no key bound: use /console gs c toggle subtleblow
 
 
 -- Remember to unbind your keybinds on job change.
@@ -261,6 +263,25 @@ function get_sets()
         waist="Cornelia's Belt",
     }) 
     
+    -- Subtle Blow melee sets: toggled with //gs c toggle subtleblow (macro: /console gs c toggle subtleblow).
+    -- Subtle Blow lowers the TP the mob gains from your hits. Caps: Subtle Blow 50%, Subtle Blow II 50%, both together 75%.
+    -- You own no Subtle Blow II gear a GEO can wear, so these only use Subtle Blow (I).
+    -- No luopan: Bathy Choker +1 (11) + 2x Chirich Ring +1 (20) + Dignitary's Earring (5) + Isa Belt (5) = Subtle Blow 41.
+    -- DT: Nyame head/body/legs 24 + Azimuth Gloves 12 + Azimuth Gaiters 11 + Isa Belt 3 = DT-50 (cap), PDT-60 with Genmei.
+    -- Cost: Brutal Earring (Double Attack) and Cornelia's Belt (Haste+10%).
+    sets.me.meleeSB = set_combine(sets.me.melee,{
+        ear1="Dignitary's Earring",   -- Subtle Blow+5, Store TP+3, Acc+10 (replaces Brutal Earring)
+        waist="Isa Belt",             -- Subtle Blow+5, DT-3 (replaces Cornelia's Belt)
+    })
+
+    -- Luopan out: Bathy (11) + Chirich +1 (10) + Dignitary's (5) + Isa Belt (5) = Subtle Blow 31.
+    -- Murky Ring stays: swapping it for the second Chirich would give Subtle Blow 41 but drop DT to 43 (MDT under the cap).
+    -- DT: Nyame head/body/legs 24 + Azimuth Gaiters 11 + Azimuth Earring 5 + Murky 10 + Isa Belt 3 = DT-53, PDT-66 with Genmei and Mitaines.
+    sets.pan.meleeSB = set_combine(sets.pan.melee,{
+        ear1="Dignitary's Earring",   -- Subtle Blow+5 (replaces Telos Earring)
+        waist="Isa Belt",             -- Subtle Blow+5, DT-3 (replaces Cornelia's Belt)
+    })
+
     -- Weapon Skill sets
 	-- Example:
     -- No main/sub in WS sets: changing weapons during a weapon skill wipes your TP.

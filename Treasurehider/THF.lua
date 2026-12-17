@@ -495,11 +495,7 @@ function init_gear_sets()
 
     sets.buff['Ambush'] = {body=RELIC.Body}
 
-    sets.buff.Doom = {
-        neck="Nicander's Necklace", --20
-        ring1="Eshmun's Ring", --20 (you own one; the second Eshmun's line could never equip)
-        waist="Gishdubar Sash", --10
-        }
+    sets.buff.Doom = {}   -- Doom gear (Nicander's, Gishdubar, Purity, Eshmun's) is equipped and locked by Treasurehider-Doom.lua
 
     --sets.Reive = {neck="Ygnas's Resolve +1"}
     -- sets.CP = {back="Mecisto. Mantle"}
@@ -580,11 +576,8 @@ function job_buff_change(buff,gain)
 
     if buff == "doom" then
         if gain then
-            equip(sets.buff.Doom)
             send_command('@input /p Doom! Ahh!')
-             disable('ring1','ring2','waist')
         else
-            enable('ring1','ring2','waist')
             handle_equipping_gear(player.status)
         end
     end
@@ -730,6 +723,11 @@ end
 
 function job_self_command(cmdParams, eventArgs)
     gearinfo(cmdParams, eventArgs)
+    if cmdParams[1] and cmdParams[1]:lower() == 'behind' then
+        behind_alert = not behind_alert
+        add_to_chat(122, 'Behind-the-mob alert: ' .. (behind_alert and 'ON' or 'OFF'))
+        eventArgs.handled = true
+    end
 end
 
 function gearinfo(cmdParams, eventArgs)
@@ -814,6 +812,7 @@ function check_moving()
 end
 
 function check_gear()
+    if buffactive.doom then return end   -- Treasurehider-Doom.lua has the neck/waist/rings locked
     if no_swap_gear:contains(player.equipment.left_ring) then
         disable("ring1")
     else
@@ -856,3 +855,53 @@ end
 function set_lockstyle()
     send_command('wait 2; input /lockstyleset ' .. lockstyleset)
 end
+
+-------------------------------------------------------------------------------------------------------------------
+-- Behind-the-mob alert (for Sneak Attack / Trick Attack positioning)
+-- Prints a chat line when you move behind your current target, and another when you leave that spot.
+-- It only shows in your own chat log (nothing is sent to the server or party).
+-- Toggle with //gs c behind (or /console gs c behind in a macro). On by default.
+-- behind_arc is how wide the "behind" cone is, in degrees either side of the mob's back. 45 = a 90 degree cone.
+-------------------------------------------------------------------------------------------------------------------
+behind_alert = true
+behind_arc = 45
+local behind_state = false
+local behind_target = nil
+local behind_last_check = 0
+
+local function is_behind(me, mob)
+    -- FFXI facing: 0 = east, and a heading h points along (cos h, -sin h).
+    local fx, fy = math.cos(mob.facing), -math.sin(mob.facing)
+    local dx, dy = me.x - mob.x, me.y - mob.y
+    local dist = math.sqrt(dx*dx + dy*dy)
+    if dist == 0 then return false end
+    -- cosine of the angle between where the mob faces and where you are; -1 = directly behind it
+    local c = (fx*dx + fy*dy) / dist
+    return c <= -math.cos(math.rad(behind_arc))
+end
+
+windower.raw_register_event('prerender', function()
+    if not behind_alert then return end
+    local now = os.clock()
+    if now - behind_last_check < 0.25 then return end
+    behind_last_check = now
+
+    local mob = windower.ffxi.get_mob_by_target('t')
+    local me = windower.ffxi.get_mob_by_target('me')
+    if not mob or not me or not mob.is_npc or mob.hpp == 0 or mob.spawn_type ~= 16 then
+        behind_state, behind_target = false, nil
+        return
+    end
+    if mob.id ~= behind_target then
+        behind_state, behind_target = false, mob.id
+    end
+    local now_behind = is_behind(me, mob)
+    if now_behind ~= behind_state then
+        behind_state = now_behind
+        if now_behind then
+            windower.add_to_chat(207, '>>> BEHIND ' .. mob.name .. ' <<<')
+        else
+            windower.add_to_chat(123, '--- no longer behind ' .. mob.name .. ' ---')
+        end
+    end
+end)

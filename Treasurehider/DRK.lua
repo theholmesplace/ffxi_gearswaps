@@ -1030,11 +1030,8 @@ function job_buff_change(buff, gain)
 
     if buff == "doom" then
         if gain then
-            equip(sets.buff.Doom)
             send_command('@input /p Doomed.')
-             disable('neck','ring1','ring2','waist')
         else
-            enable('neck','ring1','ring2','waist')
             handle_equipping_gear(player.status)
         end
     end
@@ -1261,6 +1258,7 @@ function check_moving()
 end
 
 function check_gear()
+    if buffactive.doom then return end   -- Treasurehider-Doom.lua has the neck/waist/rings locked
     if no_swap_gear:contains(player.equipment.left_ring) then
         disable("ring1")
     else

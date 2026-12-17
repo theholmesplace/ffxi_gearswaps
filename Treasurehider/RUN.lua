@@ -780,12 +780,7 @@ function init_gear_sets()
 
 	sets.buff['Battuta'].Facing = {feet=RELIC.Feet,}
 
-	sets.buff.Doom = {
-        neck="Nicander's Necklace", --20
-        ring1={name="Purity Ring", bag="wardrobe"}, --7
-        ring2={name="Eshmun's Ring", bag="wardrobe5"}, --20
-        waist="Gishdubar Sash", --10
-        }
+	sets.buff.Doom = {}   -- Doom gear (Nicander's, Gishdubar, Purity, Eshmun's) is equipped and locked by Treasurehider-Doom.lua
 
 	sets.buff.sleep = {head="Frenzy Sallet"}
 
@@ -954,12 +949,9 @@ function job_buff_change(buff,gain, eventArgs)
 		end
 	elseif buff:lower()=='doom' then
         if gain then 
-            equip(sets.buff.Doom)   -- was sets.buff.doom (nil: lower-case d)
 			send_command('@input /p Doom! Ahh!')
-			disable('ring1' , 'ring2' , 'waist')
 			--add_to_chat(123, 'Doomed!!! Use Holy Waters!!!')
         elseif not gain then 
-		    enable('ring1' , 'ring2' , 'waist')
             handle_equipping_gear(player.status)
 		end
 --    if buff =="paralysis" then

@@ -435,11 +435,7 @@ function init_gear_sets()
     ---------------------------------------- Special Sets ------------------------------------------
     ------------------------------------------------------------------------------------------------
 
-    sets.buff.Doom = {
-        neck="Nicander's Necklace",
-        ring2="Eshmun's Ring",
-        waist="Gishdubar Sash",
-        }
+    sets.buff.Doom = {}   -- Doom gear (Nicander's, Gishdubar, Purity, Eshmun's) is equipped and locked by Treasurehider-Doom.lua
     sets.Obi = {waist="Hachirin-no-Obi"}
 end
 
@@ -481,11 +477,8 @@ end
 function job_buff_change(buff,gain)
     if buff == "doom" then
         if gain then
-            equip(sets.buff.Doom)
             send_command('@input /p Doom! Ahh!')
-            disable('ring2','waist','neck')
         else
-            enable('ring2','waist','neck')
             handle_equipping_gear(player.status)
         end
     end
@@ -591,6 +584,7 @@ function check_moving()
 end
 
 function check_gear()
+    if buffactive.doom then return end   -- Treasurehider-Doom.lua has the neck/waist/rings locked
     if no_swap_gear:contains(player.equipment.left_ring) then
         disable("ring1")
     else

@@ -648,12 +648,7 @@ function init_gear_sets()
     -- Custom buff sets
     --------------------------------------
 
-	sets.buff.Doom = {
-        neck="Nicander's Necklace", --20
-        ring1={name="Purity Ring", bag="wardrobe"}, --7
-        ring2={name="Eshmun's Ring", bag="wardrobe5"}, --20
-        waist="Gishdubar Sash", --10
-        }
+	sets.buff.Doom = {}   -- Doom gear (Nicander's, Gishdubar, Purity, Eshmun's) is equipped and locked by Treasurehider-Doom.lua
 
     sets.buff.Cover = {head="Reverence Coronet +1", body="Caballarius Surcoat +3"}
 end
@@ -736,11 +731,8 @@ function job_buff_change(buff,gain)
 
 	if buff == "doom" then
         if gain then
-            equip(sets.buff.Doom)
             send_command('@input /p Doom! Ahh!')
-             disable('ring1','ring2','waist')
         else
-            enable('ring1','ring2','waist')
             handle_equipping_gear(player.status)
         end
     end

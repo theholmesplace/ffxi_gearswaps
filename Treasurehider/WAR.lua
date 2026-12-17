@@ -1065,7 +1065,7 @@ function get_sets()
 	sets.Utility = {}
 	sets.Utility.Sleeping = {} -- Opo-opo Necklace not owned
 
-	sets.Utility.Doomed = {waist = "Gishdubar Sash", ring1 = "Eshmun's Ring"}
+	sets.Utility.Doomed = {}   -- Doom gear is equipped and locked by Treasurehider-Doom.lua
 	
 	sets.Utility.Phalanx ={
 	    ammo="Staunch Tathlum +1",

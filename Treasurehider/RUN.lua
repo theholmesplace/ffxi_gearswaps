@@ -43,6 +43,7 @@ function get_sets()
 
     -- Optional 
     include('Treasurehider-Globals.lua') -- I list all my Augmented gears in a sidecar file since it's shared across many jobs.
+    include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
 	
 	windower.register_event('zone change', function()
 	state.WarpMode:reset()
@@ -953,7 +954,7 @@ function job_buff_change(buff,gain, eventArgs)
 		end
 	elseif buff:lower()=='doom' then
         if gain then 
-            equip(sets.buff.doom)
+            equip(sets.buff.Doom)   -- was sets.buff.doom (nil: lower-case d)
 			send_command('@input /p Doom! Ahh!')
 			disable('ring1' , 'ring2' , 'waist')
 			--add_to_chat(123, 'Doomed!!! Use Holy Waters!!!')

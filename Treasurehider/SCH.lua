@@ -73,6 +73,7 @@ include('organizer-lib') -- Can remove this if you dont use organizer
 res = require('resources')
 texts = require('texts')
 include('Modes.lua')
+include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
 
 -- Define your modes: 
 -- You can add or remove modes in the table below, they will get picked up in the cycle automatically. 

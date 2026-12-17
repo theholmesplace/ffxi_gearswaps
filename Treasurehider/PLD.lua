@@ -11,6 +11,7 @@ function get_sets()
 
     -- Optional 
     include('Treasurehider-Globals.lua') -- I list all my Augmented gears in a sidecar file since it's shared across many jobs.
+    include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
 end
 
 -- Setup vars that are user-independent.  state.Buff vars initialized here will automatically be tracked.

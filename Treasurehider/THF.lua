@@ -62,6 +62,7 @@ function get_sets()
 
     -- Optional 
     include('Treasurehider-Globals.lua') -- I list all my Augmented gears in a sidecar file since it's shared across many jobs.
+    include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
 	
 	windower.register_event('zone change', function()
 	classes.CustomIdleGroups:clear()
@@ -495,7 +496,7 @@ function init_gear_sets()
     sets.buff['Ambush'] = {body=RELIC.Body}
 
     sets.buff.Doom = {
-        --neck="Nicander's Necklace", --20
+        neck="Nicander's Necklace", --20
         ring1="Eshmun's Ring", --20 (you own one; the second Eshmun's line could never equip)
         waist="Gishdubar Sash", --10
         }

@@ -36,6 +36,7 @@ function get_sets()
 
     -- Optional
     include('Treasurehider-Globals.lua')
+    include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
 end
 
 

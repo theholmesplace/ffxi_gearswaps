@@ -1,3 +1,4 @@
+include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
 --TP set toggle input: //gs c toggle TP set----1 Standard, 2 Solo, 3 Marches, 4 AccuracyLite, 5 AccuracyMax, 6 DT, 7 DTAccuracy--
 --Idle set toggle input: //gs c toggle Idle set----1 Standard, 2 DT--
 enmity_spells = S {"Provoke", "Animated Flourish"}

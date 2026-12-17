@@ -538,7 +538,7 @@ function init_gear_sets()
 		legs=EMPY.Legs,				-- DT 12 (EMPY 3 is 13)
 		feet=EMPY.Feet,				-- DT 11
 		neck="Loricate Torque +1",	-- DT 6
-		waist="Flume belt +1",		-- PDT 4
+		waist="Gishdubar Sash",		-- Refresh received lasts +20s (Flume's PDT-4 wasn't needed: PDT ~59 / MDT ~48 either way)
 		--waist="Engraved Belt", --Waking the Beast II (Full Moon Fountain - Use in engaged sets below too)
 		ear1="Tuisto earring",
 		ear2="Odnowa Earring +1",	-- DT 3 MDT 2

@@ -438,7 +438,7 @@ function init_gear_sets()
 	    legs="Souveran Diechlings +1",
 	    feet={ name="Souveran Schuhs +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
 	    neck="Loricate Torque +1",
-	    waist="Asklepian Belt",
+	    waist="Gishdubar Sash",	-- Refresh received lasts +20s (Asklepian Belt had no DT, only M.Eva+20)
 	    left_ear="Odnowa Earring +1",
 	    right_ear="Tuisto Earring",
 	    left_ring="Moonlight Ring",

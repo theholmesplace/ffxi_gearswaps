@@ -244,7 +244,7 @@ function get_sets()
     include('Treasurehider-Globals.lua')
 
     -- Leave weapons out of the idle and melee sets.
-    -- One idle set, DT capped (no separate DT idle): DT-51 / PDT-65 / MDT-56. Refresh: Homiliary 1 + Shamash 3 + Stikini 1.
+    -- One idle set, DT capped (no separate DT idle): DT-51 / PDT-61 / MDT-56. Refresh: Homiliary 1 + Shamash 3 + Stikini 1.
     sets.me.idle.refresh = {
         ammo        =   "Homiliary",            -- Refresh+1
         head        =   "Nyame Helm",           -- DT-7
@@ -253,7 +253,7 @@ function get_sets()
         legs        =   "Nyame Flanchard",      -- DT-8
         feet        =   "Nyame Sollerets",      -- DT-7
         neck        =   "Loricate Torque +1",   -- DT-6
-        waist       =   "Flume Belt +1",        -- PDT-4
+        waist       =   "Gishdubar Sash",       -- Refresh received lasts +20s (Flume's PDT-4 wasn't needed: still PDT-61 / MDT-56)
         left_ear    =   "Etiolation Earring",   -- MDT-3
         right_ear   =   "Odnowa Earring +1",    -- MDT-2
         left_ring   =   "Stikini Ring +1",      -- Refresh+1

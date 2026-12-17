@@ -523,7 +523,7 @@ function get_sets()
 	-- Nuking
     sets.midcast.nuking.normal = set_combine(sets.midcast.casting,{
 		main="Idris", -- Bunzi's Rod isn't owned, so the precast weapon was staying on
-		sub="Ammurapi Shield",
+		sub="Culminus",           -- M.Dmg+75 MAB+20: a little more damage than Ammurapi; acc modes keep Ammurapi
 		head="Azimuth Hood +3", -- MAB+51, Magic Damage+31, M.Acc+61 (vs Bagua Galero MAB+49)
 		body="Azimuth Coat +3",   -- MAB+59, M.Acc+64, Magic Damage+34, Elemental skill+28, INT+50, MBD II+5 (Amalric Doublet: no Magic Damage)
 		hands="Azimuth Gloves +3", -- MAB+52, M.Acc+62, Magic Damage+32, DT-12 (Amalric Gages: no Magic Damage, M.Acc only 20)
@@ -542,11 +542,13 @@ function get_sets()
 		-- Azimuth Tights +3 (MB damage+15) stays out: Ea Hat/Houppe/Slops + Mitaines + Locus already reach the 40% MB damage cap, and the Ea pieces add MB damage II+24, which has no cap
 	})
     sets.midcast.nuking.acc = set_combine(sets.midcast.nuking.normal,{
+		sub="Ammurapi Shield",    -- M.Acc+38 INT+13
 		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
 		ear2="Azimuth Earring +1",
 		ring2={name="Stikini Ring +1", bag="wardrobe5"},
     })
     sets.midcast.MB.acc = set_combine(sets.midcast.MB.normal, {
+		sub="Ammurapi Shield",
 		range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
 		ear2="Azimuth Earring +1",
     })

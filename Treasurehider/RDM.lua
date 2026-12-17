@@ -84,7 +84,7 @@ nukeModes = M('normal', 'acc')
 -- Defaults are the first in each list
 
 mainWeapon = M('Naegling', 'Mandau', 'Maxentius', 'Kraken Club') -- Crocea Mors not owned
-subWeapon = M('Genmei Shield', 'Ammurapi Shield', "Gleti's Knife", 'Ternion Dagger +1', 'Daybreak') -- Machaera +3 / Kaja Knife not owned
+subWeapon = M('Genmei Shield', 'Ammurapi Shield', 'Culminus', "Gleti's Knife", 'Ternion Dagger +1', 'Daybreak') -- Machaera +3 / Kaja Knife not owned
 ------------------------------------------------------------------------------------------------------
 
 ----------------------------------------------------------

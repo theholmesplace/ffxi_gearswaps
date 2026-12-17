@@ -368,8 +368,8 @@ function get_sets()
 	-- Nuking
     -- Free nuke. Based on the BG Wiki Community BLM Guide free-nuke set, using what you own.
     sets.midcast.nuking.normal = set_combine(sets.midcast.casting,{
-		main="Daybreak",				-- M.Dmg+241 MAB+40 M.Acc+40 (beats Septoptic +1: M.Dmg+124 MAB+16)
-		sub="Ammurapi Shield",			-- MAB+38 M.Acc+38 INT+13
+		main="Wizard's Rod",			-- M.Dmg+272 MAB+45 M.Acc+50 INT+40, M.Acc skill 269, burst bonus (beats Daybreak: M.Dmg+241 MAB+40 M.Acc+40)
+		sub="Culminus",					-- M.Dmg+75 MAB+20: a little more damage than Ammurapi; acc modes keep Ammurapi (M.Acc+38 INT+13)
 		ammo="Ghastly Tathlum +1",		-- Magic Damage+11
         head=EMPY.Head,	-- Wicce +3: MAB+51 M.Dmg+31 M.Acc+61 skill+35 DT-11
         body="Spaekona's Coat +3",		-- M.Dmg+48 M.Acc+55 and returns 2% of damage as MP (guide's free-nuke body)
@@ -395,6 +395,7 @@ function get_sets()
 		feet="Jhakri Pigaches +2",		-- MBD+7 to reach the cap
 	})
     sets.midcast.nuking.acc = set_combine(sets.midcast.nuking.normal,{
+		sub="Ammurapi Shield",			-- M.Acc+38 INT+13
 		ammo="Pemphredo Tathlum",
         head="Spaekona's Petasos +3",
         hands="Spaekona's Gloves +3",
@@ -404,6 +405,7 @@ function get_sets()
         waist="Null Belt",				-- M.Acc+30
     })
     sets.midcast.MB.acc = set_combine(sets.midcast.MB.normal, {
+		sub="Ammurapi Shield",
 		ammo="Pemphredo Tathlum",
         back="Null Shawl",
         waist="Null Belt",
@@ -411,7 +413,7 @@ function get_sets()
 
 	-- Enfeebling
 	sets.midcast.IntEnfeebling = set_combine(sets.midcast.casting,{
-		main="Gada",
+		main="Wizard's Rod",			-- M.Acc+50, M.Acc skill 269, INT+40 (Gada: M.Acc+20, skill 215, enfeebling skill+18)
 		sub="Ammurapi Shield",
 		ammo="Pemphredo Tathlum",
         head="Spaekona's Petasos +3",

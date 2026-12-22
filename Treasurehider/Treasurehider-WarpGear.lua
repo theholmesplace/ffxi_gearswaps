@@ -7,6 +7,7 @@
 local WARP_GEAR = S{
     "Warp Ring", "Dim. Ring (Dem)", "Dim. Ring (Holla)", "Dim. Ring (Mea)",     -- teleport rings
     "Maat's Cap",                                                               -- teleport: Ru'Lude Gardens
+    "Tavnazian Ring",                                                           -- teleport: Tavnazian Safehold
     "Tengu Shawl", "Guide Beret",
     "Trizek Ring", "Echad Ring", "Facility Ring", "Capacity Ring",              -- XP / CP rings
     "Reraise Hairpin", "Airmid's Gorget",

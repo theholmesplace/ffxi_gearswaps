@@ -37,17 +37,13 @@ function get_sets()
     -- Optional
     include('Treasurehider-Globals.lua')
     include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
+    include('Treasurehider-WarpGear.lua')   -- Warp Ring, Maat's Cap etc.: stay on when equipped by hand
 end
 
 
 -- Setup vars that are user-independent.  state.Buff vars initialized here will automatically be tracked.
 function job_setup()
     state.Buff['Triple Shot'] = buffactive['Triple Shot'] or false
-
-    no_swap_gear = S{"Warp Ring", "Dim. Ring (Dem)", "Dim. Ring (Holla)", "Dim. Ring (Mea)",
-              "Trizek Ring", "Echad Ring", "Facility Ring", "Capacity Ring",
-              "Reraise Earring", "Reraise Hairpin", "Airmid's Gorget",
-              "Warp Ring", "Maat's Cap"}
 
     elemental_ws = S{'Aeolian Edge', 'Leaden Salute', 'Wildfire'}
 
@@ -493,7 +489,6 @@ end
 -------------------------------------------------------------------------------------------------------------------
 
 function job_handle_equipping_gear(playerStatus, eventArgs)
-    check_gear()
     update_combat_form()
     determine_haste_group()
     check_moving()
@@ -582,33 +577,6 @@ function check_moving()
         end
     end
 end
-
-function check_gear()
-    if buffactive.doom then return end   -- Treasurehider-Doom.lua has the neck/waist/rings locked
-    if no_swap_gear:contains(player.equipment.left_ring) then
-        disable("ring1")
-    else
-        enable("ring1")
-    end
-    if no_swap_gear:contains(player.equipment.right_ring) then
-        disable("ring2")
-    else
-        enable("ring2")
-    end
-end
-
-windower.register_event('zone change',
-    function()
-        if no_swap_gear:contains(player.equipment.left_ring) then
-            enable("ring1")
-            equip(sets.idle)
-        end
-        if no_swap_gear:contains(player.equipment.right_ring) then
-            enable("ring2")
-            equip(sets.idle)
-        end
-    end
-)
 
 -- Select default macro book on initial load or subjob change.
 function select_default_macro_book()

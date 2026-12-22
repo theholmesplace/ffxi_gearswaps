@@ -22,6 +22,7 @@ end
 
 windower.register_event('gain buff', function(buff_id)
     if buff_id ~= DOOM then return end
+    doom_active = true          -- tells Treasurehider-WarpGear.lua to leave the neck and rings to us
     enable(DOOM_SLOTS)          -- in case something else had them locked
     equip(doom_set())
     disable(DOOM_SLOTS)
@@ -38,6 +39,7 @@ windower.register_event('lose buff', function(buff_id)
         end
         return
     end
+    doom_active = false
     enable(DOOM_SLOTS)
     add_to_chat(158, '*** Doom gone: neck, waist and rings unlocked ***')
     -- Put the right gear back for whatever you're doing now

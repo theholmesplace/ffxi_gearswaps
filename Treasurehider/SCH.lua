@@ -74,6 +74,7 @@ res = require('resources')
 texts = require('texts')
 include('Modes.lua')
 include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
+include('Treasurehider-WarpGear.lua')   -- Warp Ring, Maat's Cap etc.: stay on when equipped by hand
 
 -- Define your modes: 
 -- You can add or remove modes in the table below, they will get picked up in the cycle automatically. 

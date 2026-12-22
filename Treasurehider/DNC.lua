@@ -105,10 +105,6 @@ function job_setup()
 
     state.CP = M(false, "Capacity Points Mode")
 
-    no_swap_gear = S{"Warp Ring", "Dim. Ring (Dem)", "Dim. Ring (Holla)", "Dim. Ring (Mea)", "Maat's Cap",
-              "Guide Beret", "Trizek Ring", "Echad Ring", "Facility Ring", "Capacity Ring",
-              "Airmid's Gorget"}
-
     lockstyleset = 187
 end
 
@@ -231,6 +227,7 @@ function init_gear_sets()
     -- Optional 
     include('Treasurehider-Globals.lua') -- I list all my Augmented gears in a sidecar file since it's shared across many jobs. 
     include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
+    include('Treasurehider-WarpGear.lua')   -- Warp Ring, Maat's Cap etc.: stay on when equipped by hand
 
     -- JSE
     AF = {}         -- leave this empty
@@ -899,7 +896,6 @@ end
 -- Called by the 'update' self-command, for common needs.
 -- Set eventArgs.handled to true if we don't want automatic equipping of gear.
 function job_handle_equipping_gear(playerStatus, eventArgs)
-    check_gear()
     update_combat_form()
     determine_haste_group()
     check_moving()
@@ -1110,83 +1106,6 @@ function check_moving()
         end
     end
 end
-
-function check_gear()
-    if buffactive.doom then return end   -- Treasurehider-Doom.lua has the neck/waist/rings locked
-    if no_swap_gear:contains(player.equipment.head) then
-        disable("head")
-    else
-        enable("head")
-    end
-    if no_swap_gear:contains(player.equipment.neck) then
-        disable("neck")
-    else
-        enable("neck")
-    end
-    if no_swap_gear:contains(player.equipment.left_ear) then
-        disable("ear1")
-    else
-        enable("ear1")
-    end
-    if no_swap_gear:contains(player.equipment.right_ear) then
-        disable("ear2")
-    else
-        enable("ear2")
-    end
-    if no_swap_gear:contains(player.equipment.body) then
-        disable("body")
-    else
-        enable("body")
-    end
-    if no_swap_gear:contains(player.equipment.hands) then
-        disable("hands")
-    else
-        enable("hands")
-    end
-    if no_swap_gear:contains(player.equipment.left_ring) then
-        disable("ring1")
-    else
-        enable("ring1")
-    end
-    if no_swap_gear:contains(player.equipment.right_ring) then
-        disable("ring2")
-    else
-        enable("ring2")
-    end
-    if no_swap_gear:contains(player.equipment.back) then
-        disable("back")
-    else
-        enable("back")
-    end
-    if no_swap_gear:contains(player.equipment.waist) then
-        disable("waist")
-    else
-        enable("waist")
-    end
-    if no_swap_gear:contains(player.equipment.legs) then
-        disable("legs")
-    else
-        enable("legs")
-    end
-    if no_swap_gear:contains(player.equipment.feet) then
-        disable("feet")
-    else
-        enable("feet")
-    end
-end
-
-windower.register_event('zone change',
-    function()
-        if no_swap_gear:contains(player.equipment.left_ring) then
-            enable("ring1")
-            equip(sets.idle)
-        end
-        if no_swap_gear:contains(player.equipment.right_ring) then
-            enable("ring2")
-            equip(sets.idle)
-        end
-    end
-)
 
 -- Select default macro book on initial load or subjob change.
 function select_default_macro_book()

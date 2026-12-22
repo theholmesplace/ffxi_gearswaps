@@ -243,6 +243,7 @@ function get_sets()
 
     include('Treasurehider-Globals.lua')
     include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
+    include('Treasurehider-WarpGear.lua')   -- Warp Ring, Maat's Cap etc.: stay on when equipped by hand
 
     -- Leave weapons out of the idle and melee sets.
     -- One idle set, DT capped (no separate DT idle): DT-51 / PDT-61 / MDT-56. Refresh: Homiliary 1 + Shamash 3 + Stikini 1.

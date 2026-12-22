@@ -143,6 +143,7 @@ windower.send_command('wait 6;input /lockstyleset 181')
 -- Optional 
 include('Treasurehider-Globals.lua') -- I list all my Augmented gears in a sidecar file since it's shared across many jobs. 
 include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
+include('Treasurehider-WarpGear.lua')   -- Warp Ring, Maat's Cap etc.: stay on when equipped by hand
 
 -- Setup your Gear Sets below:
 function get_sets()

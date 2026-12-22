@@ -116,9 +116,6 @@ function job_setup()
     -- Offhand weapons used to activate DW mode
     swordList = S{"Naegling", "Sangarius +1", "Usonmunku", "Perun +1", "Tanmogayi"}
 
-    no_swap_gear = S{"Warp Ring", "Dim. Ring (Dem)", "Dim. Ring (Holla)", "Dim. Ring (Mea)", "Maat's Cap",
-              "Guide Beret", "Trizek Ring", "Echad Ring", "Facility Ring", "Capacity Ring", "Tengu Shawl"}
-
     get_combat_form()
     get_combat_weapon()
     update_melee_groups()
@@ -167,6 +164,7 @@ function init_gear_sets()
     -- Optional 
     include('Treasurehider-Globals.lua') -- I list all my Augmented gears in a sidecar file since it's shared across many jobs. 
     include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
+    include('Treasurehider-WarpGear.lua')   -- Warp Ring, Maat's Cap etc.: stay on when equipped by hand
 
     -- JSE
     AF = {}         -- leave this empty
@@ -873,7 +871,6 @@ end
 -- Can customize state or custom melee class values at this point.
 -- Set eventArgs.handled to true if we don't want any automatic gear equipping to be done.
 function job_handle_equipping_gear(status, eventArgs)
-    check_gear()
     check_moving()
 end
 -- Modify the default idle set after it was constructed.
@@ -1256,33 +1253,6 @@ function check_moving()
         end
     end
 end
-
-function check_gear()
-    if buffactive.doom then return end   -- Treasurehider-Doom.lua has the neck/waist/rings locked
-    if no_swap_gear:contains(player.equipment.left_ring) then
-        disable("ring1")
-    else
-        enable("ring1")
-    end
-    if no_swap_gear:contains(player.equipment.right_ring) then
-        disable("ring2")
-    else
-        enable("ring2")
-    end
-end
-
-windower.register_event('zone change',
-    function()
-        if no_swap_gear:contains(player.equipment.left_ring) then
-            enable("ring1")
-            equip(sets.idle)
-        end
-        if no_swap_gear:contains(player.equipment.right_ring) then
-            enable("ring2")
-            equip(sets.idle)
-        end
-    end
-)
 
 function select_default_macro_book()
     -- Default macro set/book

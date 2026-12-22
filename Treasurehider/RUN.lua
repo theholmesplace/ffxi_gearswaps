@@ -44,6 +44,7 @@ function get_sets()
     -- Optional 
     include('Treasurehider-Globals.lua') -- I list all my Augmented gears in a sidecar file since it's shared across many jobs.
     include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
+    include('Treasurehider-WarpGear.lua')   -- Warp Ring, Maat's Cap etc.: stay on when equipped by hand
 	
 	windower.register_event('zone change', function()
 	state.WarpMode:reset()
@@ -1179,6 +1180,13 @@ function display_rune_info(spell)
     runeinfo = rune_info[spell.english]
     if runeinfo then
         add_to_chat(158, '***'..spell.english..' : '..runeinfo.damage..' damage and '..runeinfo.resistance..' resistance.***')
+    end
+end
+
+-- WarpMode (Ctrl+Z) puts the ring on itself, so let go of it when the mode changes.
+function job_state_change(stateField, newValue, oldValue)
+    if stateField == state.WarpMode.description then
+        release_warp_gear()
     end
 end
 

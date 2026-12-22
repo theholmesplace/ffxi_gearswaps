@@ -1183,13 +1183,6 @@ function display_rune_info(spell)
     end
 end
 
--- WarpMode (Ctrl+Z) puts the ring on itself, so let go of it when the mode changes.
-function job_state_change(stateField, newValue, oldValue)
-    if stateField == state.WarpMode.description then
-        release_warp_gear()
-    end
-end
-
 function job_self_command(cmdParams, eventArgs)
 	if cmdParams[1]:lower() == 'rune' then
 		send_command('@input /ja '..state.Runes.value..' <me>')

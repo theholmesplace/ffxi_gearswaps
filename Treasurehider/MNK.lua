@@ -272,6 +272,7 @@ function init_gear_sets()
     sets.engaged.Acc = set_combine(sets.engaged, {
         head="Mummu Bonnet +2",     -- Acc44
         hands="Malignance Gloves",  -- Acc50
+        neck="Null Loop",           -- Acc50 DT5
         ear1="Telos Earring",
         ring2="Chirich Ring +1",
         waist="Null Belt",          -- Acc30
@@ -288,7 +289,7 @@ function init_gear_sets()
         }
 
     sets.engaged.DT = set_combine(sets.engaged, sets.engaged.Hybrid)
-    sets.engaged.Acc.DT = set_combine(sets.engaged.Acc, sets.engaged.Hybrid)
+    sets.engaged.Acc.DT = set_combine(sets.engaged.Acc, sets.engaged.Hybrid, {neck="Null Loop"}) -- Acc50; DT-49 instead of 50
 
     ------------------------------------------------------------------------------------------------
     ---------------------------------------- Special Sets ------------------------------------------

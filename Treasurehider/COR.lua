@@ -232,7 +232,7 @@ function init_gear_sets()
     -- Light Shot / Dark Shot only need to land
     sets.precast.CorsairShot['Light Shot'] = set_combine(sets.precast.CorsairShot, {
         feet="Malignance Boots",
-        neck="Sanctity Necklace",
+        neck="Null Loop",           -- MAcc50
         ring2="Kishar Ring",
         back="Null Shawl",          -- MAcc50
         waist="Null Belt",          -- MAcc30
@@ -384,16 +384,17 @@ function init_gear_sets()
         }
 
     sets.engaged.Acc = set_combine(sets.engaged, {
+        neck="Null Loop",           -- Acc50 DT5
         hands="Malignance Gloves",  -- Acc50
         ring1="Cacoethic Ring +1",
         waist="Null Belt",          -- Acc30
         })
 
-    -- Nyame head, Malignance hands, Loricate, Gelatinous, Murky: 7+8+5+6+4+6+7+10 = DT-53
+    -- Nyame head, Malignance hands, Null Loop, Gelatinous, Murky: 7+8+5+6+4+5+7+10 = DT-52
     sets.engaged.Hybrid = {
         head="Nyame Helm",
         hands="Malignance Gloves",
-        neck="Loricate Torque +1",
+        neck="Null Loop",           -- Acc50 DT5
         ring1="Gelatinous Ring +1",
         ring2="Murky Ring",
         }

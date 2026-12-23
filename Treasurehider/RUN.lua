@@ -420,7 +420,7 @@ function init_gear_sets()
 	sets.midcast['Dark Magic'] = {}
 	sets.midcast.Absorb = {
 		head=RELIC.Head,
-		neck="Sanctity Necklace",
+		neck="Null Loop",	-- M.Acc+50
 		body=RELIC.Body,
 		ear1="Enchanter's Earring +1",
 		ear2="Dignitary's Earring",
@@ -691,7 +691,7 @@ function init_gear_sets()
 	-- 51 PDT/ 37 MDT
 	sets.engaged.Lionheart.Hybrid = set_combine(sets.engaged.Lionheart, {
 		ammo="Yamarang",
-		neck="Combatant's Torque",
+		neck="Null Loop",	-- Acc+50 DT-5
 		waist="Kentarch Belt +1",
 		ear1="Telos Earring",
 		ear2="Sherida Earring",
@@ -738,7 +738,7 @@ function init_gear_sets()
 
 	sets.engaged.Epeolatry.Hybrid = set_combine(sets.engaged.Epeolatry, {
 		ammo="Yamarang",
-		neck="Combatant's Torque",
+		neck="Null Loop",	-- Acc+50 DT-5
 		waist="Kentarch Belt +1",
 		ear1="Telos Earring",
 		ear2="Sherida Earring",

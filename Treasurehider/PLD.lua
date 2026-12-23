@@ -609,7 +609,7 @@ function init_gear_sets()
 	    hands="Sulev. Gauntlets +2",
 	    legs={ name="Odyssean Cuisses", augments={'Accuracy+20','"Dbl.Atk."+4','Attack+13',}},
 	    feet="Flam. Gambieras +2",
-	    neck="Combatant's Torque",
+	    neck="Null Loop", -- Acc+50 DT-5
 	    waist={ name="Sailfi Belt +1", augments={'Path: A',}},
 	    right_ear="Telos Earring",
 	    left_ear="Cessance Earring",
@@ -635,7 +635,7 @@ function init_gear_sets()
         --back="Weard Mantle",waist="Zoran's Belt",legs="Carmine Cuisses +1",feet="Whirlpool Greaves"}
 
     sets.engaged.PDT = set_combine(sets.engaged, {body="Chev. Cuirass",feet="Cab. Leggings +3",neck="Loricate Torque +1",ring1="Murky Ring"})
-    sets.engaged.Acc.PDT = set_combine(sets.engaged.Acc, {body="Chev. Cuirass",neck="Loricate Torque +1",ring1="Murky Ring"})
+    sets.engaged.Acc.PDT = set_combine(sets.engaged.Acc, {body="Chev. Cuirass",neck="Null Loop",ring1="Murky Ring"})
     sets.engaged.Reraise = set_combine(sets.engaged, sets.Reraise)
     sets.engaged.Acc.Reraise = set_combine(sets.engaged.Acc, sets.Reraise)
 

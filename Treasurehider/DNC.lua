@@ -358,7 +358,7 @@ function init_gear_sets()
         hands=EMPY.Hands,
         legs=EMPY.Legs,
         feet=EMPY.Feet,
-        neck="Etoile Gorget +2",
+        neck="Null Loop",   -- M.Acc+50 (Etoile: M.Acc+25)
         ear1="Digni. Earring",
         ear2=EMPY.Ear2,
         ring1="Metamorph Ring +1",
@@ -630,8 +630,10 @@ function init_gear_sets()
     sets.engaged.MidAcc = set_combine(sets.engaged.LowAcc, {
         })
 
+    -- Etoile stays on the neck: with its rank 25 DEX+25 it is only ~6 accuracy behind Null Loop. DT mode puts Null Loop on.
     sets.engaged.HighAcc = set_combine(sets.engaged.MidAcc, {
         ammo="C. Palug Stone",
+        waist="Null Belt",          -- Acc+30
         })
 
     sets.engaged.STP = set_combine(sets.engaged, {
@@ -665,6 +667,8 @@ function init_gear_sets()
         })
 
     sets.engaged.DW.HighAcc = set_combine(sets.engaged.DW.MidAcc, {
+        ammo="C. Palug Stone",
+        waist="Null Belt",          -- Acc+30
         })
 
     sets.engaged.DW.STP = set_combine(sets.engaged.DW, {
@@ -681,6 +685,8 @@ function init_gear_sets()
         })
 
     sets.engaged.DW.HighAcc.LowHaste = set_combine(sets.engaged.DW.MidAcc.LowHaste, {
+        ammo="C. Palug Stone",
+        waist="Null Belt",          -- Acc+30
         })
 
     sets.engaged.DW.STP.LowHaste = set_combine(sets.engaged.DW.LowHaste, {
@@ -697,6 +703,8 @@ function init_gear_sets()
         })
 
     sets.engaged.DW.HighAcc.MidHaste = set_combine(sets.engaged.DW.MidAcc.MidHaste, {
+        ammo="C. Palug Stone",
+        waist="Null Belt",          -- Acc+30
         })
 
     sets.engaged.DW.STP.MidHaste = set_combine(sets.engaged.DW.MidHaste, {
@@ -713,6 +721,8 @@ function init_gear_sets()
         })
 
     sets.engaged.DW.HighAcc.HighHaste = set_combine(sets.engaged.DW.MidAcc.HighHaste, {
+        ammo="C. Palug Stone",
+        waist="Null Belt",          -- Acc+30
         })
 
     sets.engaged.DW.STP.HighHaste = set_combine(sets.engaged.DW.HighHaste, {
@@ -729,6 +739,8 @@ function init_gear_sets()
         })
 
     sets.engaged.DW.HighAcc.MaxHaste = set_combine(sets.engaged.DW.MidAcc.MaxHaste, {
+        ammo="C. Palug Stone",
+        waist="Null Belt",          -- Acc+30
         })
 
     sets.engaged.DW.STP.MaxHaste = set_combine(sets.engaged.DW.MaxHaste, {
@@ -739,10 +751,10 @@ function init_gear_sets()
     ------------------------------------------------------------------------------------------------
 
     -- DT overlay for magic-heavy moments: the TP set already sits near the 50% physical cap,
-    -- so these 3 swaps add magic DT.  Result: physical 50% (capped) / magic 44%
+    -- so these 3 swaps add magic DT.  Result: physical 50% (capped) / magic 43%
     -- For more magic DT: ring1="Murky Ring" (-10, replaces Gere) -> magic 50% (capped)
     sets.engaged.Hybrid = {
-        neck="Loricate Torque +1",  -- DT-6   (replaces Etoile: Acc+25)
+        neck="Null Loop",           -- DT-5 Acc+50 HP+50 (Loricate is DT-6 with no accuracy)
         ear2="Alabaster Earring",   -- DT-5   (replaces Telos)
         hands=EMPY.Hands,           -- DT-11  Maculele Bangles +3 (replaces Gleti's Gauntlets, PDT-7)
         }

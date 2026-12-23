@@ -290,15 +290,15 @@ function get_sets()
         back        =   RDMCape.TP,
     }
     sets.me.melee.accdw = set_combine(sets.me.melee.normaldw,{
-        neck        =   "Sanctity Necklace",
+        neck        =   "Null Loop",            -- Acc+50 DT-5
         right_ear   =   "Mache Earring +1",
         waist       =   "Kentarch Belt +1",
     })
-    -- TP+DT toggle (F8): DT-52
+    -- TP+DT toggle (F8): DT-51
     sets.me.melee.dtdw = set_combine(sets.me.melee.normaldw,{
         legs        =   "Nyame Flanchard",      -- DT-8
         feet        =   "Nyame Sollerets",      -- DT-7
-        neck        =   "Loricate Torque +1",   -- DT-6
+        neck        =   "Null Loop",            -- DT-5 Acc+50
         right_ring  =   "Murky Ring",           -- DT-10
     })
     sets.me.melee.mdtdw = sets.me.melee.dtdw
@@ -470,7 +470,7 @@ function get_sets()
     })
     sets.midcast.nuking.acc = set_combine(sets.midcast.nuking.normal, {
         body        =   "Jhakri Robe +2",
-        neck        =   "Erra Pendant",         -- M.Acc+17
+        neck        =   "Null Loop",            -- M.Acc+50
         right_ear   =   "Digni. Earring",
     })
     sets.midcast.MB.acc = set_combine(sets.midcast.nuking.acc, {
@@ -487,7 +487,7 @@ function get_sets()
         hands       =   EMPY.Hands,             -- Enfeebling skill, DT
         legs        =   "Chironic Hose",        -- M.Acc+28, Enfeebling skill +13
         feet        =   RELIC.Feet,             -- Enfeebling skill and effect
-        neck        =   "Erra Pendant",         -- M.Acc+17
+        neck        =   "Null Loop",            -- M.Acc+50
         waist       =   "Luminary Sash",        -- M.Acc+10, MND+10
         left_ear    =   "Regal Earring",
         right_ear   =   "Digni. Earring",       -- M.Acc+10

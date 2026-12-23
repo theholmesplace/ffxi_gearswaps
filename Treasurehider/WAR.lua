@@ -236,7 +236,7 @@ function get_sets()
 	sets.TP.AccuracyFull = {
 		ammo = "Coiste Bodhar",
 		head = Acc_Head,
-		neck = "Combatant's Torque", -- Subtlety Spectacles not owned
+		neck = "Null Loop", -- Acc+50 DT-5
 		left_ear = "Dignitary's earring",
 		right_ear = "Telos earring",
 		body = TP_Body,
@@ -257,7 +257,7 @@ function get_sets()
 		hands="Sakpata's Gauntlets",
 		legs="Sakpata's Cuisses",
 		feet="Sakpata's Leggings",
-		neck="Combatant's Torque", -- War. Beads +2 not owned
+		neck="Null Loop", -- Acc+50 DT-5
 		waist="Ioskeha Belt +1",
 		left_ear="Telos Earring",
 		right_ear="Hearty Earring",
@@ -309,7 +309,7 @@ function get_sets()
 		hands="Sakpata's Gauntlets",
 		legs="Sakpata's Cuisses",
 		feet="Sakpata's Leggings",
-		neck="Combatant's Torque", -- War. Beads +2 not owned
+		neck="Null Loop", -- Acc+50 DT-5: magic DT 50% (cap)
 		--waist="Ioskeha Belt +1",
 		waist = "Sailfi Belt +1",
 		right_ear="Boii Earring +2",
@@ -328,7 +328,7 @@ function get_sets()
 		hands="Sakpata's Gauntlets",
 		legs="Sakpata's Cuisses",
 		feet="Sakpata's Leggings",
-		neck="Combatant's Torque", -- War. Beads +2 not owned
+		neck="Null Loop", -- Acc+50 DT-5
 		waist="Ioskeha Belt +1",
 		left_ear="Telos Earring",
 		right_ear="Schere Earring",

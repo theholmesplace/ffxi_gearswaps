@@ -565,7 +565,7 @@ function get_sets()
         hands="Azimuth Gloves +3",    -- M.Acc+62, Enfeebling skill+28, DT-12 (see MND set note)
         legs="Geomancy Pants +3",
         feet="Geomancy Sandals +3",
-        neck="Bagua Charm +2",
+        neck="Null Loop",         -- M.Acc+50 (Bagua Charm: M.Acc+30, its other stats are for the luopan)
 		ear1="Barkarole Earring",
 		ear2="Azimuth Earring +1",
         ring1={name="Stikini Ring +1", bag="wardrobe4"},
@@ -582,7 +582,7 @@ function get_sets()
         hands="Azimuth Gloves +3",    -- M.Acc+62 + Enfeebling skill+28 + DT-12. Outweighs Geomancy Mitaines (M.Acc+48) plus the one Geomancy set-bonus step you give up
         legs="Geomancy Pants +3",
         feet="Geomancy Sandals +3",
-        neck="Erra Pendant",
+        neck="Null Loop",         -- M.Acc+50 (Erra Pendant: M.Acc+17, its other stats are for dark magic)
         ear1="Regal Earring",
 		ear2="Azimuth Earring +1",
         ring1={name="Stikini Ring +1", bag="wardrobe4"},

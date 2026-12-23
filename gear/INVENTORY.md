@@ -258,7 +258,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Wicce Petasos +2 | 119 | BLM |  |  |
 | Ziamet Khud | 1 | All |  |  |
 
-## Neck (32)
+## Neck (33)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -284,6 +284,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Loricate Torque +1 | 99 | All | Path: A | BLM DNC GEO PLD RUN |
 | Moonlight Necklace | 99 | WAR MNK PLD NIN RUN |  | PLD RUN |
 | Nicander's Necklace | 99 | All |  | PLD RUN |
+| Null Loop | 99 | All |  | DNC GEO PLD RUN |
 | Pentalagus Charm | 99 | THF |  | THF |
 | Portafurnace | 1 | All |  |  |
 | Rep. Plat. Medal | 99 | All |  | GEO |

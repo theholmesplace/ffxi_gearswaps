@@ -144,6 +144,7 @@ function user_setup()
     --send_command('bind ^` gs c toggle LastResortMode')
 
     state.Auto_Kite = M(false, 'Auto_Kite')
+    moving = false      -- set by the movement watcher at the bottom of this file
 
     select_default_macro_book()
 end
@@ -1244,13 +1245,45 @@ function update_melee_groups()
     end
 end
 
+-------------------------------------------------------------------------------------------------------------------
+-- Auto movement gear: sets.Kiting (Carmine Cuisses +1) goes on when you start running while not engaged,
+-- and your normal idle set comes back when you stop. It watches your position, so GearInfo isn't needed.
+-- F10/F11 defense modes win: their legs stay on while you move. The Kiting toggle still works as before.
+-------------------------------------------------------------------------------------------------------------------
 function check_moving()
-    if state.DefenseMode.value == 'None'  and state.Kiting.value == false then
-        if state.Auto_Kite.value == false and moving then
-            state.Auto_Kite:set(true)
-        elseif state.Auto_Kite.value == true and moving == false then
-            state.Auto_Kite:set(false)
-        end
+    state.Auto_Kite:set(moving and state.DefenseMode.value == 'None' and state.Kiting.value == false)
+end
+
+local automove_sent = false
+local automove_last = nil
+local automove_clock = 0
+
+windower.raw_register_event('prerender', function()
+    local now = os.clock()
+    if now - automove_clock < 0.25 then return end
+    automove_clock = now
+    local me = windower.ffxi.get_mob_by_target('me')
+    if not me then automove_last = nil return end
+    local is_moving = false
+    if automove_last then
+        local dx, dy = me.x - automove_last.x, me.y - automove_last.y
+        is_moving = (dx * dx + dy * dy) > 0.01
+    end
+    automove_last = {x = me.x, y = me.y}
+    if is_moving ~= automove_sent then
+        automove_sent = is_moving
+        windower.send_command('gs c automove ' .. (is_moving and 'on' or 'off'))
+    end
+end)
+
+-- Handles 'gs c automove on/off' from the watcher above. Everything else goes to Mote's own commands.
+function job_self_command(cmdParams, eventArgs)
+    if cmdParams[1] ~= 'automove' then return end
+    eventArgs.handled = true
+    moving = (cmdParams[2] == 'on')
+    -- Mid-cast or mid-WS, aftercast puts the right set on; engaged gear doesn't depend on movement.
+    if player.status == 'Idle' and not midaction() then
+        handle_equipping_gear(player.status)
     end
 end
 

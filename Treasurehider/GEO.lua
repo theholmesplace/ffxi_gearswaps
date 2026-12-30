@@ -3,7 +3,7 @@
         Custom commands:
     
         Toggle Function: 
-        gs c toggle melee               Toggle Melee mode on / off and locking of weapons
+        gs c toggle melee               Locks / unlocks weapon, shield and bell together so you keep TP (F12). HUD: Lock Weapon
         gs c toggle mb                  Toggles Magic Burst Mode on / off.
         gs c toggle runspeed            Toggles locking on / off Geomancy Sandals +3
         gs c toggle subtleblow          Toggles the Subtle Blow melee sets on / off (short form: gs c toggle sb). Macro: /console gs c toggle subtleblow
@@ -144,6 +144,24 @@ windower.send_command('wait 6;input /lockstyleset 181')
 include('Treasurehider-Globals.lua') -- I list all my Augmented gears in a sidecar file since it's shared across many jobs. 
 include('Treasurehider-Doom.lua')   -- Doom: auto-lock Nicander's Necklace + Gishdubar Sash until it's gone
 include('Treasurehider-WarpGear.lua')   -- Warp Ring, Maat's Cap etc.: stay on when equipped by hand
+
+-- Shield follows the weapon: any time the main slot is locked, the shield is locked too, because swapping either one wipes TP.
+-- F12 (gs c toggle melee) already locks main, sub and range together. This also covers locking only the weapon, e.g. //gs disable main.
+-- The shield unlocks by itself once the main slot is unlocked. The flag lives on gearswap so it survives //gs reload, like the lock does.
+local equip_before_shield_lock = equip
+function equip(...)
+    local locks, slots = gearswap.disable_table, gearswap.slot_map
+    if locks[slots.main] then
+        if not locks[slots.sub] then
+            disable('sub')
+            gearswap.geo_shield_held = true
+        end
+    elseif gearswap.geo_shield_held then
+        gearswap.geo_shield_held = nil
+        enable('sub')
+    end
+    return equip_before_shield_lock(...)
+end
 
 -- Setup your Gear Sets below:
 function get_sets()

@@ -3,7 +3,7 @@
 Snapshot from the GearSwap export of 2026-12-15 (3:21 PM) (all bags GearSwap can see: inventory, wardrobes, safe, storage, locker, satchel, sack, case).
 Items stored on **Porter Moogle storage slips are not included** — you own 18 slips, so older AF/Relic/Empyrean pieces may be there.
 
-Equipment: **712** pieces (707 distinct). Machine-readable copy: [`inventory.csv`](inventory.csv).
+Equipment: **713** pieces (708 distinct). Machine-readable copy: [`inventory.csv`](inventory.csv).
 
 Columns: **iLv** = item level (for weapons that share a name across upgrade stages, such as Relic, Mythic and Empyrean weapons, this shows the highest stage); **Jobs** = who can equip it; **Main LUAs** = which of your main-job LUAs reference it (blank = none of DRK/GEO/DNC/THF/RUN/PLD/BLM use it).
 
@@ -183,7 +183,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Yamarang | 99 | THF NIN DNC RUN |  | DNC RUN THF |
 | Yetshila +1 | 99 | WAR RDM THF DRK NIN COR RUN |  | THF |
 
-## Head (70)
+## Head (71)
 
 | Item | iLv | Jobs | Augments / path | Main LUAs |
 |---|---|---|---|---|
@@ -230,6 +230,7 @@ Columns: **iLv** = item level (for weapons that share a name across upgrade stag
 | Midras's Helm +1 | 1 | All |  |  |
 | Mummu Bonnet +2 | 119 | MNK THF RNG NIN COR DNC |  | DNC THF |
 | Nocturnus Helm | 75 | WAR PLD DRK BST SAM DRG |  |  |
+| Null Masque | 119 | All |  | BLM DNC DRK GEO PLD RUN |
 | Nyame Helm | 119 | All | Path: C | BLM DNC DRK GEO RUN THF |
 | Odyssean Helm | 119 | WAR PLD DRK | STR+10; MND+3; Weapon skill damage +8%; Accuracy+16 Attack+16 | PLD |
 | Pill. Bonnet +3 | 119 | THF |  | THF |

@@ -536,7 +536,7 @@ function init_gear_sets()
     -- Idle sets
     sets.idle = {
         ammo="Staunch Tathlum +1",
-        head="Sakpata's Helm",
+        head="Null Masque",    -- DT-10 Refresh+1 Regen+3 (Sakpata: DT-7)
         neck="Sanctity Necklace",
         ear1="Infused Earring",
         ear2="Alabaster Earring",
@@ -557,7 +557,7 @@ function init_gear_sets()
     sets.defense.PDT = {
         ammo="Seething Bomblet +1",
         neck="Abyssal Bead Necklace +2",
-        head="Sakpata's Helm", -- no haste
+        head="Null Masque",    -- DT-10, haste 10% (Sakpata: DT-7, haste 4%)
         body="Sakpata's Plate", -- 3% haste
         hands="Sakpata's Gauntlets",
         legs="Sakpata's Cuisses", -- 5% haste
@@ -569,7 +569,7 @@ function init_gear_sets()
     sets.defense.MDT = set_combine(sets.defense.PDT, {})
 
     sets.idle.Weak = set_combine(sets.defense.PDT, {
-        head="Nyame Helm",
+        head="Null Masque",    -- DT-10
         body="Nyame Mail",
         hands="Volte Moufles",
         ring1="Paguroidea Ring",

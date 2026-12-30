@@ -160,20 +160,20 @@ function get_sets()
 	-- sets starting with sets.pan means you DO have a luopan currently out.
 
     -- Your idle set when you DON'T have a luopan out
-    -- DT: PDT-57 (Genmei 10, Hood 12, Nyame 8, Loricate 6, Azimuth ear 5, Murky 10, Moonlight 6), MDT-50 (same minus Genmei, plus Etiolation 3). Both at the 50 cap.
+    -- DT: PDT-60 (Genmei 10, Null Masque 10, Nyame 8, Loricate 6, Alabaster 5, Azimuth ear 5, Murky 10, Moonlight 6), MDT-50 (same minus Genmei). Both at the 50 cap.
     -- Nyame legs kept for their Defense, Evasion, VIT and Magic Evasion.
-    -- Refresh: Azimuth Coat +4, Bagua Mitaines, Stikini +1. Gishdubar: received Refresh lasts longer.
+    -- Refresh: Null Masque +1, Azimuth Coat +4, Bagua Mitaines, Stikini +1. Gishdubar: received Refresh lasts longer.
     sets.me.idle.normal = {
         main="Idris",
         sub="Genmei Shield",          -- PDT-10
         range="Dunna",            -- keep the bell on in every set: an ammo here would knock Dunna off
-        head="Azimuth Hood +3",       -- DT-12 (slot was empty)
+        head="Null Masque",    -- DT-10 Refresh+1 Regen+3 (Azimuth Hood: DT-12; Alabaster makes up the DT)
         body="Azimuth Coat +3",       -- Refresh+4 (Shamash Robe: Refresh+3, PDT-10; PDT is over the cap without it)
         hands="Bagua Mitaines +4",    -- Refresh (+2 at +3)
         legs="Nyame Flanchard",       -- DT-8, DEF/Evasion/VIT/Magic Evasion
         feet="Geomancy Sandals +3",   -- Movement speed +18% (slot was empty)
         neck="Loricate Torque +1",    -- DT-6 (Bagua Charm does nothing without a luopan)
-        ear1="Etiolation Earring",    -- MDT
+        ear1="Alabaster Earring",     -- DT-5 HP+100 (was Etiolation, MDT-3)
         ear2="Azimuth Earring +1",    -- DT-5
         ring1="Murky Ring",           -- DT-10
         ring2={name="Stikini Ring +1", bag="wardrobe5"}, -- Refresh+1 (Gelatinous PDT is over cap here)
@@ -272,6 +272,7 @@ function get_sets()
     -- DT: Nyame head/body/legs 24 + Azimuth Gloves 12 + Azimuth Gaiters 11 + Isa Belt 3 = DT-50 (cap), PDT-60 with Genmei.
     -- Cost: Brutal Earring (Double Attack) and Cornelia's Belt (Haste+10%).
     sets.me.meleeSB = set_combine(sets.me.melee,{
+        head="Null Masque",           -- Haste+10% (Nyame: 6%): wins back some of the haste lost with Cornelia's Belt. DT-10, Acc+50
         ear1="Dignitary's Earring",   -- Subtle Blow+5, Store TP+3, Acc+10 (replaces Brutal Earring)
         waist="Isa Belt",             -- Subtle Blow+5, DT-3 (replaces Cornelia's Belt)
     })
@@ -280,6 +281,7 @@ function get_sets()
     -- Murky Ring stays: swapping it for the second Chirich would give Subtle Blow 41 but drop DT to 43 (MDT under the cap).
     -- DT: Nyame head/body/legs 24 + Azimuth Gaiters 11 + Azimuth Earring 5 + Murky 10 + Isa Belt 3 = DT-53, PDT-66 with Genmei and Mitaines.
     sets.pan.meleeSB = set_combine(sets.pan.melee,{
+        head="Null Masque",           -- Haste+10% (Nyame: 6%), DT-10, Acc+50
         ear1="Dignitary's Earring",   -- Subtle Blow+5 (replaces Telos Earring)
         waist="Isa Belt",             -- Subtle Blow+5, DT-3 (replaces Cornelia's Belt)
     })

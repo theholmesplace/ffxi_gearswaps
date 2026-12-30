@@ -454,7 +454,7 @@ function init_gear_sets()
 	    main="Burtgang",
 	    sub="Aegis",
 	    ammo="Staunch Tathlum +1",
-	    head="Volte Salade",
+	    head="Null Masque",    -- DT-10, Refresh+1 Regen+3
 	    body="Reverence Surcoat +3",
 	    hands="Souveran Handschuhs +1",
 	    legs={ name="Carmine Cuisses +1", augments={'Accuracy+12','DEX+12','MND+20',}},
@@ -468,7 +468,7 @@ function init_gear_sets()
 	    back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Occ. inc. resist. to stat. ailments+10',}},}
     
     sets.idle.Weak = {ammo="Staunch Tathlum +1",
-        head="Reverence Coronet +2",neck="Unmoving Collar +1",ear1="Creed Earring",ear2="Bloodgem Earring",
+        head="Null Masque",neck="Unmoving Collar +1",ear1="Creed Earring",ear2="Bloodgem Earring",
         body="Sacro Breastplate",hands="Reverence Gauntlets +1",ring1="Sheltered Ring",ring2="Meridian Ring",
         back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Occ. inc. resist. to stat. ailments+10',}},
 		waist="Flume Belt +1",legs="Carmine Cuisses +1",feet="Reverence Leggings +1"}
@@ -546,7 +546,7 @@ function init_gear_sets()
 	}
     sets.defense.Charm = {
 		ammo="Staunch Tathlum +1",
-	    head="Volte Salade",
+	    head="Null Masque",    -- DT-10 (Volte: PDT-3 MDT-7)
 	    body="Rev. Surcoat +3",
 	    hands="Macabre Gauntlets +1",
 	    legs="Souveran Diechlings +1",
@@ -565,7 +565,7 @@ function init_gear_sets()
 		main="Burtgang",
 	    sub="Aegis",
 	    ammo="Staunch Tathlum +1",
-	    head="Volte Salade",
+	    head="Null Masque",    -- DT-10 (Volte: PDT-3 MDT-7)
 	    body="Rev. Surcoat +3",
 	    hands="Volte Moufles",
 	    legs="Volte Brayettes",
@@ -587,7 +587,7 @@ function init_gear_sets()
 		main="Burtgang",
 		sub="Aegis",
 		ammo="Staunch Tathlum +1",
-	    head="Volte Salade",
+	    head="Null Masque",    -- DT-10 Acc+50 Haste+10% HP+100 Refresh+1 (Volte: PDT-3 MDT-7 Acc+37 Haste+6% HP+68)
 	    body="Rev. Surcoat +3",
 	    hands="Volte Moufles",
 	    legs="Volte Brayettes",
@@ -604,7 +604,7 @@ function init_gear_sets()
 		
     sets.engaged.Acc = {
 		ammo="Ginsen",
-	    head="Hjarrandi Helm",
+	    head="Null Masque",    -- Acc+50 Haste+10% DT-10 (Hjarrandi: Acc+41, no haste)
 	    body="Valorous Mail",
 	    hands="Sulev. Gauntlets +2",
 	    legs={ name="Odyssean Cuisses", augments={'Accuracy+20','"Dbl.Atk."+4','Attack+13',}},

@@ -547,7 +547,7 @@ function init_gear_sets()
 
     sets.idle = {
         ammo="Staunch Tathlum +1",  --3/3
-        head="Turms Cap +1",
+        head="Null Masque",    -- 10/10, Regen+3 Regain+2 (Turms: Regen+7 Regain+5, no DT)
         body="Gleti's Cuirass",     --9/0
         hands="Gleti's Gauntlets",  --8/8
         legs="Gleti's Breeches",    --8/0
@@ -558,7 +558,7 @@ function init_gear_sets()
         ring1={name="Chirich Ring +1", bag="wardrobe3"},
         ring2={name="Chirich Ring +1", bag="wardrobe5"},
         back="Solemnity Cape",      --4/4
-        }                           --45/23
+        }                           --~57/28: physical capped
 
     sets.idle.DT = set_combine(sets.idle, {
         head="Nyame helm",      --7/7

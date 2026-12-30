@@ -123,7 +123,7 @@ function get_sets()
 	sets.Idle.Standard = {
 		--ammo = "Staunch Tathlum +1",
 		ammo ="Aurgelmir Orb +1",
-		head="Sakpata's Helm", -- Null Masque not owned
+		head="Null Masque",    -- DT-10 Regen+3 Regain+2
 		neck = "Warder's Charm +1",
 		right_ear = "Eabani earring",
 		left_ear = "Infused Earring",
@@ -142,7 +142,7 @@ function get_sets()
 		neck = "Loricate Torque +1",
 		right_ear = "Eabani earring",
 		left_ear = "Hearty Earring",
-		head="Sakpata's Helm", -- Null Masque not owned
+		head="Null Masque",    -- DT-10 Regen+3 Regain+2
 		body="Sakpata's Plate",
 		hands="Sakpata's Gauntlets",
 		legs="Sakpata's Cuisses",
@@ -252,7 +252,7 @@ function get_sets()
 
 	sets.TP.DT = {
 		ammo="Staunch Tathlum +1",
-		head="Sakpata's Helm",
+		head="Null Masque",    -- DT-10: magic DT 51% (cap; was 48). Haste+10%
 		body="Sakpata's Plate",
 		hands="Sakpata's Gauntlets",
 		legs="Sakpata's Cuisses",
@@ -458,7 +458,7 @@ function get_sets()
 
 	sets.Break = {
 		ammo="Pemphredo Tathlum",
-		head="Sakpata's Helm", -- Null Masque not owned
+		head="Null Masque",    -- M.Acc+50 (Sakpata: M.Acc+40)
 		body=EMPY.Body,
 		hands=EMPY.Hands,
 		legs=EMPY.Legs,

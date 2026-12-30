@@ -340,9 +340,9 @@ function init_gear_sets()
     ----------------------------------------- Idle Sets --------------------------------------------
     ------------------------------------------------------------------------------------------------
 
-    -- Nyame x5 (38) + Murky (10) + Gelatinous +1 (7) = DT-55
+    -- Null Masque (10) + Nyame x4 (31) + Murky (10) + Gelatinous +1 (PDT7, MDT+1) = PDT-58 / MDT-50 (before Flume and Odnowa)
     sets.idle = {
-        head="Nyame Helm",          -- DT7
+        head="Null Masque",    -- DT10 Regen3 Regain2 (Nyame: DT7)
         body="Nyame Mail",          -- DT9
         hands="Nyame Gauntlets",    -- DT7
         legs="Nyame Flanchard",     -- DT8
@@ -384,15 +384,16 @@ function init_gear_sets()
         }
 
     sets.engaged.Acc = set_combine(sets.engaged, {
+        head="Null Masque",         -- Acc50 DT10 (Adhemar has no Accuracy)
         neck="Null Loop",           -- Acc50 DT5
         hands="Malignance Gloves",  -- Acc50
         ring1="Cacoethic Ring +1",
         waist="Null Belt",          -- Acc30
         })
 
-    -- Nyame head, Malignance hands, Null Loop, Gelatinous, Murky: 7+8+5+6+4+5+7+10 = DT-52
+    -- Null Masque, Malignance hands, Null Loop, Gelatinous, Murky: 10+8+5+6+4+5+7+10 = PDT-55
     sets.engaged.Hybrid = {
-        head="Nyame Helm",
+        head="Null Masque",    -- DT10 Acc50 (Nyame: DT7 Acc40)
         hands="Malignance Gloves",
         neck="Null Loop",           -- Acc50 DT5
         ring1="Gelatinous Ring +1",

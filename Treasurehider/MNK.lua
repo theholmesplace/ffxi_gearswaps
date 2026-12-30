@@ -225,10 +225,10 @@ function init_gear_sets()
     ----------------------------------------- Idle Sets --------------------------------------------
     ------------------------------------------------------------------------------------------------
 
-    -- Nyame x5 (38) + Murky (10) + Gelatinous +1 (7) = DT-55
+    -- Null Masque (10) + Nyame x4 (31) + Staunch (3) + Murky (10) + Gelatinous +1 (PDT7, MDT+1) = PDT-61 / MDT-53 (before Odnowa)
     sets.idle = {
         ammo="Staunch Tathlum +1",
-        head="Nyame Helm",          -- DT7
+        head="Null Masque",    -- DT10 Regen3 Regain2 (Nyame: DT7)
         body="Nyame Mail",          -- DT9
         hands="Nyame Gauntlets",    -- DT7
         legs="Nyame Flanchard",     -- DT8
@@ -278,10 +278,10 @@ function init_gear_sets()
         waist="Null Belt",          -- Acc30
         })
 
-    -- Head/legs Nyame, Malignance hands, Loricate, Murky, Staunch: Duty 7 + Malignance 9 + Nyame 15 + 6 + 10 + 3 = DT-50
+    -- Null Masque, Nyame legs, Malignance hands, Loricate, Murky, Staunch: 10 + 8 + Duty 7 + Malignance 9 + 6 + 10 + 3 = DT-53
     sets.engaged.Hybrid = {
         ammo="Staunch Tathlum +1",  -- DT3
-        head="Nyame Helm",          -- DT7
+        head="Null Masque",    -- DT10 Acc50 (Nyame: DT7 Acc40)
         hands="Malignance Gloves",  -- DT5
         legs="Nyame Flanchard",     -- DT8
         neck="Loricate Torque +1",  -- DT6
@@ -289,7 +289,7 @@ function init_gear_sets()
         }
 
     sets.engaged.DT = set_combine(sets.engaged, sets.engaged.Hybrid)
-    sets.engaged.Acc.DT = set_combine(sets.engaged.Acc, sets.engaged.Hybrid, {neck="Null Loop"}) -- Acc50; DT-49 instead of 50
+    sets.engaged.Acc.DT = set_combine(sets.engaged.Acc, sets.engaged.Hybrid, {neck="Null Loop"}) -- Acc50; DT-52
 
     ------------------------------------------------------------------------------------------------
     ---------------------------------------- Special Sets ------------------------------------------

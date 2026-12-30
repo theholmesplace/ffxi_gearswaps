@@ -419,7 +419,7 @@ function init_gear_sets()
 
 	sets.midcast['Dark Magic'] = {}
 	sets.midcast.Absorb = {
-		head=RELIC.Head,
+		head="Null Masque",    -- M.Acc+50 (Futhark: M.Acc+37)
 		neck="Null Loop",	-- M.Acc+50
 		body=RELIC.Body,
 		ear1="Enchanter's Earring +1",
@@ -534,13 +534,13 @@ function init_gear_sets()
     sets.idle = {					-- DT 49 PDT 8 MDT 2 HP 3458
 		sub="Mensch strap +1",		-- PDT 5
 		ammo="Yamarang",
-		head="Nyame helm",			-- DT 7
+		head="Null Masque",    -- DT 10, Refresh+1 Regen+3
 		body=EMPY.Body,
 		hands="Nyame Gauntlets",	-- DT 7
 		legs=EMPY.Legs,				-- DT 12 (EMPY 3 is 13)
 		feet=EMPY.Feet,				-- DT 11
 		neck="Loricate Torque +1",	-- DT 6
-		waist="Gishdubar Sash",		-- Refresh received lasts +20s (Flume's PDT-4 wasn't needed: PDT ~59 / MDT ~48 either way)
+		waist="Gishdubar Sash",		-- Refresh received lasts +20s (Flume's PDT-4 wasn't needed: PDT ~62 / MDT ~51 with Null Masque)
 		--waist="Engraved Belt", --Waking the Beast II (Full Moon Fountain - Use in engaged sets below too)
 		ear1="Tuisto earring",
 		ear2="Odnowa Earring +1",	-- DT 3 MDT 2
@@ -573,7 +573,7 @@ function init_gear_sets()
 
 	sets.defense.PDT = {
 		ammo="Staunch Tathlum +1", --3/3
-		head=RELIC.Head, --6/0
+		head="Null Masque",    -- 10/10
 		body="Nyame Mail", --9/9
 		hands="Kurys Gloves", --2/0
 		legs=EMPY.Legs, --12/12
@@ -589,7 +589,7 @@ function init_gear_sets()
 
 	sets.defense.MDT = {
 		ammo="Staunch Tathlum +1",
-		head="Turms Cap +1",
+		head="Null Masque",    -- 10/10 (Turms has no DT)
 		body="Nyame Mail",
 		hands="Turms Mittens +1",
 		legs="Nyame Flanchard",
@@ -606,7 +606,7 @@ function init_gear_sets()
 	-- 3205~ HP/ 54 DT/ 62 PDT/ 53 MDT
 	sets.defense.DT = {
 		ammo="Staunch Tathlum +1", --3/3
-		head="Nyame Helm", --7/7
+		head="Null Masque",    -- 10/10
 		body="Nyame Mail", --9/9
 		hands="Turms Mittens +1",
 		legs="Nyame Flanchard", --8/8
@@ -625,7 +625,7 @@ function init_gear_sets()
 		main="Epeolatry",
 		sub="Refined Grip +1",
 		ammo="Staunch Tathlum +1",
-		head="Nyame Helm",
+		head="Null Masque",    -- DT 10
 		neck="Loricate Torque +1",
 		ear1="Erilaz Earring +2",
 		ear2="Tuisto Earring",
@@ -642,7 +642,7 @@ function init_gear_sets()
 		main="Epeolatry",
 		sub="Refined Grip +1",
 		ammo="Yamarang",
-		head="Nyame Helm",
+		head="Null Masque",    -- DT 10, Evasion+100
 		neck="Loricate Torque +1",
 		ear1="Erilaz Earring +2",
 		ear2="Tuisto Earring",
@@ -658,6 +658,7 @@ function init_gear_sets()
 
 	-- 2639HP/ 24 DT/ 35 PDT/ 28 MDT/ 522+40+15 MEVA/ 118 INT/ 133 MND
 	sets.defense.Resist = set_combine(sets.defense.DT, {
+		head="Nyame Helm",	-- M.Eva+123 (Null Masque: M.Eva+100)
 		ammo="Yamarang",
 		neck="Warder's Charm +1",
 		ring1="Purity Ring",
@@ -674,7 +675,7 @@ function init_gear_sets()
     sets.engaged.Lionheart = {
 		sub="Utu Grip",
 		ammo="Staunch Tathlum +1",
-		head="Nyame Helm",
+		head="Null Masque",    -- DT 10, Acc+50, Haste+10%
 		body="Nyame Mail",
 		hands="Turms Mittens +1",
 		legs="Nyame Flanchard",
@@ -721,7 +722,7 @@ function init_gear_sets()
 	sets.engaged.Epeolatry = {		-- DT 49 PDT 22 MDT 2 HP 3458
 		sub="Mensch strap +1",		-- PDT 5
 		ammo="Yamarang",
-		head="Nyame helm",			-- DT 7
+		head="Null Masque",    -- DT 10, Acc+50, Haste+10%
 		body=EMPY.Body,
 		hands="Turms Mittens +1",	-- DT 7
 		legs=EMPY.Legs,				-- DT 12 (EMPY 3 is 13)

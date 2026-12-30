@@ -173,13 +173,13 @@ function get_sets()
     sets.me.idle = {}			-- leave this empty
 
     -- Your idle set
-    -- PDT-62 / MDT-52 with Wicce head; both capped at 50. Refresh: Shamash 3, Volte Gloves 1, Volte Gaiters 1, Stikini 1, Contemplator 1-2.
+    -- PDT-61 / MDT-51 with Null Masque; both capped at 50. Refresh: Null Masque 1, Shamash 3, Volte Gloves 1, Volte Gaiters 1, Stikini 1, Contemplator 1-2.
     -- Old normal set was only PDT-36 / MDT-26; the DT mode is folded in here (Defending Ring is in the Mog Locker).
     sets.me.idle.normal = {
         main="Contemplator +1",			-- Refresh+1~2 (Unity)
         sub="Mensch Strap +1",			--5/0
         ammo="Staunch Tathlum +1",		--3/3
-        head=EMPY.Head,	--11/11 Wicce +3
+        head="Null Masque",    -- DT-10 Refresh+1 Regen+3 (Wicce head: DT-11, no Refresh)
         body="Shamash Robe",			--10/0, Refresh+3
         hands="Volte Gloves",			-- Refresh+1
         legs="Nyame Flanchard",			--8/8 (replaces Volte Brais Refresh+1; needed for MDT)
@@ -190,7 +190,7 @@ function get_sets()
         ring1="Murky Ring",				--10/10
         ring2={name="Stikini Ring +1", bag="wardrobe5"},	-- Refresh+1
         back="Moonlight Cape",			--6/6
-        waist="Gishdubar Sash"			-- Refresh received lasts +20s (Plat. Mog. Belt's DT-3 wasn't needed: still PDT-62 / MDT-52)
+        waist="Gishdubar Sash"			-- Refresh received lasts +20s (Plat. Mog. Belt's DT-3 wasn't needed: still over both caps)
     }
 
 	sets.me.idle.sublimation = set_combine(sets.me.idle.normal,{

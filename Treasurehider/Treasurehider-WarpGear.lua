@@ -28,13 +28,15 @@ local WARP_GEAR = S{
     "Shadow Lord Shirt",                    -- Castle Zvahl Keep
     "Custom Gilet +1",                      -- Purgonorgo Isle
     "Wyrmking Suit +1",                     -- Riverne - Site #A01
+    -- Feet
+    "Talaria",                              -- movement speed
     -- Weapons
     "Rounsey Wand",                         -- Chocobo Circuit
     "Artemis's Bow +1",                     -- Ro'Maeve
     "Cobra Staff", "Fourth Staff", "Ram Staff",     -- Retrace: Windurst / Bastok / San d'Oria
 }
-local WARP_SLOTS = {'main', 'sub', 'range', 'head', 'neck', 'body', 'ring1', 'ring2', 'back'}
-local ALL_SLOTS = {'main', 'sub', 'range', 'ammo', 'head', 'neck', 'body', 'hands', 'ring1', 'ring2', 'back', 'legs'}
+local WARP_SLOTS = {'main', 'sub', 'range', 'head', 'neck', 'body', 'ring1', 'ring2', 'back', 'feet'}
+local ALL_SLOTS = {'main', 'sub', 'range', 'ammo', 'head', 'neck', 'body', 'hands', 'ring1', 'ring2', 'back', 'legs', 'feet'}
 
 -- Swapping these other slots could knock the item off, so they're held too.
 local SLOT_PARTNER = {main='sub', sub='main', range='ammo'}
@@ -51,6 +53,8 @@ local RELEASE_SECONDS = 15   -- then the same item locks again if you put it bac
 
 local listed = {}     -- lower-case name = exact name, because gear sets don't always match the game's capitals
 for name in pairs(WARP_GEAR) do listed[name:lower()] = name end
+
+local gearswap_enable = enable
 
 local function check_warp_gear()
     local doomed = doom_active or buffactive.doom
@@ -82,7 +86,7 @@ local function check_warp_gear()
             end
         elseif locked[slot] then
             locked[slot] = nil
-            enable(slot)
+            gearswap_enable(slot)
         end
     end
 end
@@ -112,6 +116,19 @@ function equip(...)
     check_warp_gear()
     note_sets(...)
     return gearswap_equip(...)
+end
+
+-- enable() also equips whatever was waiting for that slot, so a job file unlocking its own slots (RUN after a stun,
+-- the run-speed toggle on BLM/GEO/SCH) would knock the item off. Skip the slots held here; check_warp_gear unlocks them.
+function enable(...)
+    local slots = type(...) == 'table' and (...) or {...}
+    local doomed = doom_active or buffactive.doom
+    local free = {}
+    for _, key in ipairs(slots) do
+        local slot = SLOT_ALIAS[key] or key
+        if not locked[slot] or (doomed and DOOM_USES:contains(slot)) then free[#free + 1] = key end
+    end
+    return gearswap_enable(free)
 end
 
 windower.register_event('zone change', function()
